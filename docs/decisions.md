@@ -14,7 +14,8 @@ Claude Code, not API calls made by DocMind itself. The machine has a GeForce RTX
 - Sparse / BM25: FastEmbed `Qdrant/bm25` (tiny, CPU).
 - Reranker: `BAAI/bge-reranker-v2-m3` through **FastEmbed's ONNX cross-encoder** (CPU, no torch);
   the int8 variant is the fallback if it is too slow.
-- LLM: Qwen 3 via Ollama on the host. Containers reach it at `host.docker.internal:11434`.
+- LLM: `qwen3.5:9b` via Ollama on the host (already downloaded; 5.6 GB, runs 100% on GPU at
+  about 38 tokens/s with a 4k context). `think: false` keeps answers fast and JSON clean. Containers reach it at `host.docker.internal:11434`.
 - `baseline`, `hybrid`, `hybrid_rerank` are now all free local ablations; `hybrid_rerank` is the
   default (`DOCMIND_CONFIG`). `configs/local.yaml` is removed (it duplicated `hybrid_rerank`), and
   the paid stack (OpenAI embeddings, Cohere rerank, Claude Haiku) moved to `configs/api.yaml`.
@@ -24,7 +25,7 @@ Claude Code, not API calls made by DocMind itself. The machine has a GeForce RTX
 **Why.** Zero running cost, and still a strong "no vendor lock-in" story: the paid providers stay
 behind the same interfaces and can be compared in eval with one config switch.
 
-**Trade-offs.** Qwen 3 8B answers are weaker and slower than Haiku; CPU reranking of 30
+**Trade-offs.** Qwen 3.5 9B answers are weaker and slower than Haiku; CPU reranking of 30
 candidates takes a few seconds. The eval judge (E4) should still be a different model from the
 generator; with no paid API that means a different local model (decide in group E).
 
@@ -33,3 +34,10 @@ generator; with no paid API that means a different local model (decide in group 
 Other local stacks already use 5432 and 8000, so compose maps DocMind Postgres to host port
 **5433** and the API to **8001** (overridable via `DOCMIND_*_PORT`). Inside Docker the services
 still use 5432 / 8000.
+
+## 2026-12-21 — Model caches on D:
+
+C: has about 6 GB free. Ollama models stay in `D:\Ollama\models` (the user's existing
+`OLLAMA_MODELS`). Hugging Face / FastEmbed downloads go to `HF_HOME` (default
+`.cache/huggingface` inside the project on D:, mounted into containers). Code passes
+`cache_dir=settings.hf_home` explicitly rather than relying on the process environment.

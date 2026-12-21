@@ -16,7 +16,7 @@ _(điền sau khi chạy `make compare`)_
 ## Quick start
 ```bash
 cp .env.example .env
-ollama pull bge-m3 && ollama pull qwen3:8b   # model local, miễn phí
+ollama pull bge-m3 && ollama pull qwen3.5:9b   # model local, miễn phí
 docker compose up --build
 curl http://localhost:8001/health      # API
 open http://localhost:8501             # Streamlit UI

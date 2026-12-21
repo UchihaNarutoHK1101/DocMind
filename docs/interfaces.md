@@ -24,7 +24,7 @@ applied as a Qdrant filter inside every query and every hybrid prefetch. Admins 
 ## Protocols and stubs, by owner
 
 ### Group B — ingestion (B1–B6)
-- `scripts/build_corpus.py`, `data/sample_corpus/<HR|Finance|Engineering|public>/*` (B1)
+- `scripts/build_corpus.py`, `data/sample_corpus/docs/<hr|finance|engineering|public>/*` + `manifest.json` + `qa_seeds.jsonl` (B1; folder names map case-insensitively to `DEPARTMENTS`)
 - `ingestion/parsers/*`: `Parser.parse(data, filename) -> ParsedDocument`, `parser_for(mime)` (B2)
 - `ingestion/chunker.py`: `count_tokens`, `chunk_document(doc, DocumentMeta, ChunkingConfig) -> list[Chunk]` (B3)
 - `retrieval/embedder.py`: `Embedder`, `SparseEncoder`, `SparseVector`, `build_embedder`, `build_sparse_encoder` (B4)
@@ -70,7 +70,7 @@ applied as a Qdrant filter inside every query and every hybrid prefetch. Admins 
 |---|---|---|
 | Dense embedding | `bge-m3` (1024-d) | Ollama on the host (`OLLAMA_BASE_URL`; containers use `host.docker.internal:11434`) |
 | Sparse | `Qdrant/bm25` | FastEmbed, in-process |
-| Reranker | `BAAI/bge-reranker-v2-m3` | FastEmbed ONNX cross-encoder, CPU, cached in `MODEL_CACHE_DIR` |
-| LLM | `qwen3:8b` | Ollama on the host |
+| Reranker | `BAAI/bge-reranker-v2-m3` | FastEmbed ONNX cross-encoder, CPU, cached in `HF_HOME` (pass `cache_dir=settings.hf_home`) |
+| LLM | `qwen3.5:9b` (`think: false`, `num_ctx` 8192) | Ollama on the host, 100% GPU on the RTX 4060 |
 
 Paid alternatives (OpenAI, Cohere, Claude) live in `configs/api.yaml` behind the same protocols.

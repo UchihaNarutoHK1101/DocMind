@@ -1,7 +1,9 @@
 """Local folder connector for the sample corpus (tasks B1/B5). Owner: group B.
 
-Layout: ``<root>/<HR|Finance|Engineering|public>/<file.pdf|docx|md>``. The first folder is
-the department name; ``public`` means visibility = public.
+Layout (from ``scripts/build_corpus.py``): ``<root>/docs/<hr|finance|engineering|public>/<file>``
+with ``.pdf``, ``.docx`` or ``.md`` files. The folder maps case-insensitively to
+``docmind.types.DEPARTMENTS``; ``public`` means visibility = public. ``manifest.json`` next to
+``docs/`` carries per-document metadata.
 """
 
 from __future__ import annotations

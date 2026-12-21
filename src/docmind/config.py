@@ -42,7 +42,9 @@ class Settings(BaseSettings):
     jwt_expire_minutes: int = 12 * 60
 
     ollama_base_url: str = "http://localhost:11434"
-    model_cache_dir: str = ".cache/models"
+    # Hugging Face / FastEmbed model cache. Keep it off C: (relative = inside the project, on D:).
+    # Pass it as cache_dir explicitly: pydantic does not export .env values to os.environ.
+    hf_home: str = ".cache/huggingface"
 
     # Paid providers: optional, only needed by the configs that use them.
     anthropic_api_key: SecretStr | None = None
@@ -142,6 +144,8 @@ class LLMConfig(_Strict):
     model: str
     temperature: float = Field(default=0.0, ge=0.0, le=2.0)
     max_tokens: int = Field(default=1024, gt=0)
+    num_ctx: int = Field(default=8192, gt=0)  # Ollama context window
+    think: bool = False  # Qwen 3.x reasoning mode; off for speed and clean JSON
     timeout_s: float = Field(default=120.0, gt=0)
 
 

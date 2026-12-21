@@ -16,14 +16,14 @@ x-app: &app
     DATABASE_URL: postgresql+psycopg://docmind:docmind@postgres:5432/docmind
     QDRANT_URL: http://qdrant:6333
     OLLAMA_BASE_URL: ${OLLAMA_DOCKER_URL:-http://host.docker.internal:11434}
-    MODEL_CACHE_DIR: /app/.cache/models
+    HF_HOME: /app/.cache/huggingface
     API_BASE_URL: http://api:8000
   extra_hosts:
     - "host.docker.internal:host-gateway"
   volumes:
     - ./src:/app/src
     - ./configs:/app/configs
-    - ./.cache/models:/app/.cache/models
+    - ./.cache/huggingface:/app/.cache/huggingface
     - ./data:/app/data
 
 services:

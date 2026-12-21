@@ -17,7 +17,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 # Department names used by the seed users, the sample corpus folders and the eval sets.
 DEPARTMENTS: tuple[str, ...] = ("HR", "Finance", "Engineering")
-PUBLIC_FOLDER = "public"  # data/sample_corpus/public/* -> visibility = public
+PUBLIC_FOLDER = "public"  # data/sample_corpus/docs/public/* -> visibility = public
 
 # Namespace for deterministic chunk ids (uuid5). Never change it: ids are Qdrant point ids.
 CHUNK_ID_NAMESPACE = uuid.UUID("6f0c7b52-4a7e-4e43-9d0e-2b1a0d6c9e11")
