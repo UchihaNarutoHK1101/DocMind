@@ -229,7 +229,7 @@ Mỗi task cỡ 30 đến 90 phút, đủ nhỏ để giao từng cái cho Claud
 - [x] A2. `docker-compose.yml`: postgres, qdrant, api, worker, ui; healthcheck
 - [x] A3. `config.py` nạp YAML + `.env`, chọn config bằng `DOCMIND_CONFIG`
 - [x] A4. Model SQLAlchemy + migration Alembic đầu tiên
-- A5. `ci.yml`: lint, mypy, unit test
+- [x] A5. `ci.yml`: lint, mypy, unit test
 
 **B. Ingestion (P0)**
 
