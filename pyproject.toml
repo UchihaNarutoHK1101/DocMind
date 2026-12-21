@@ -24,6 +24,7 @@ dependencies = [
     "httpx",
     "google-api-python-client",
     "google-auth",
+    "python-multipart>=0.0.37",
 ]
 
 [project.optional-dependencies]

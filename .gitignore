@@ -39,3 +39,6 @@ models_cache/
 # DocMind
 qdrant_storage/
 ollama/
+
+# API uploads
+data/uploads/
