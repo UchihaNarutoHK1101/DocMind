@@ -225,7 +225,7 @@ Mỗi task cỡ 30 đến 90 phút, đủ nhỏ để giao từng cái cho Claud
 
 **A. Nền tảng (P0)**
 
-- A1. Khởi tạo repo theo cấu trúc trên, `pyproject.toml` với uv, ruff, mypy, pytest
+- [x] A1. Khởi tạo repo theo cấu trúc trên, `pyproject.toml` với uv, ruff, mypy, pytest
 - A2. `docker-compose.yml`: postgres, qdrant, api, worker, ui; healthcheck
 - A3. `config.py` nạp YAML + `.env`, chọn config bằng `DOCMIND_CONFIG`
 - A4. Model SQLAlchemy + migration Alembic đầu tiên

@@ -32,7 +32,7 @@ ui = ["streamlit"]
 eval = ["ragas", "pandas", "matplotlib"]
 
 [dependency-groups]
-dev = ["pytest", "pytest-asyncio", "ruff", "mypy"]
+dev = ["pytest", "pytest-asyncio", "ruff", "mypy", "types-pyyaml"]
 
 [build-system]
 requires = ["hatchling"]
@@ -56,4 +56,6 @@ mypy_path = "src"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["src"]
+pythonpath = ["src", "."]
+asyncio_default_fixture_loop_scope = "function"
+markers = ["integration: needs Postgres/Qdrant from docker compose"]
