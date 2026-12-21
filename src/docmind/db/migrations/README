@@ -1,0 +1,1 @@
+Alembic migrations. New one: uv run alembic revision --autogenerate -m '<msg>'; apply: make migrate.
