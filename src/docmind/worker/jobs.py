@@ -48,6 +48,7 @@ class IngestPayload(BaseModel):
     department_id: int | None
     visibility: str = "department"
     title: str | None = None  # optional; defaults to the parsed title
+    force: bool = False  # re-index even if unchanged (e.g. after an embedding model change)
 
 
 class DeletePayload(BaseModel):
@@ -210,6 +211,7 @@ class IngestionHandlers:
                 department_id=p.department_id,
                 visibility=visibility,
                 title=p.title,
+                force=p.force,
             )
         )
 

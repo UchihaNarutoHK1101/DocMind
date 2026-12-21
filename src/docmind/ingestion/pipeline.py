@@ -52,6 +52,7 @@ class IngestRequest:
     department_id: int | None
     visibility: Visibility = "department"
     title: str | None = None  # defaults to the parsed title
+    force: bool = False  # skip the "unchanged" short-cut (re-embed after a model change)
 
 
 @dataclass(frozen=True)
@@ -106,7 +107,7 @@ class IngestionPipeline:
             .with_for_update()
         ).one_or_none()
 
-        if doc is not None and self._is_unchanged(doc, req, content_hash):
+        if doc is not None and not req.force and self._is_unchanged(doc, req, content_hash):
             self.session.commit()  # release the row lock
             return IngestResult(doc.id, "unchanged", doc.version, self._chunk_count(doc.id))
 

@@ -18,6 +18,7 @@ router = APIRouter(prefix="/admin", tags=["admin"])
 
 class ReindexRequest(BaseModel):
     document_id: uuid.UUID | None = None  # None: every stored document
+    force: bool = True  # re-embed even if the file is unchanged
 
 
 class ReindexResponse(BaseModel):
@@ -57,6 +58,7 @@ def reindex(body: ReindexRequest, admin: AdminDep, session: SessionDep) -> Reind
             source_id=d.source_id, external_id=d.external_id,
             filename=d.storage_path.replace("\\", "/").rsplit("/", 1)[-1],
             storage_path=d.storage_path, department_id=d.department_id, visibility=d.visibility,
+            force=body.force,
         )  # fmt: skip
         job_ids.append(jobs.enqueue(session, JobType.INGEST, payload).id)
     session.add(

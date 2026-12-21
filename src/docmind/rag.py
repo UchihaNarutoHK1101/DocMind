@@ -95,7 +95,7 @@ class RagService:
             api_key=s.qdrant_api_key.get_secret_value() if s.qdrant_api_key else None,
         )
         sparse = build_sparse_encoder(cfg.sparse, s) if cfg.sparse else None
-        store = QdrantVectorStore(client, cfg.collection_name)
+        store = QdrantVectorStore(client, cfg.collection_name, rrf_k=cfg.retrieval.rrf_k)
         return Retriever(cfg.retrieval, build_embedder(cfg.embedder, s), sparse, store)
 
     # ------------------------------------------------------------------ retrieval
