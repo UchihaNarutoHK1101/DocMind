@@ -19,7 +19,12 @@ def rrf_fuse[K: Hashable](rankings: Sequence[Sequence[K]], k: int = 60) -> list[
 
     Returns (item, score) sorted by score desc; ties keep first-seen order.
     """
-    raise NotImplementedError("C1")
+    scores: dict[K, float] = {}
+    for ranking in rankings:
+        for rank, item in enumerate(ranking, start=1):
+            scores[item] = scores.get(item, 0.0) + 1.0 / (k + rank)
+    # sorted() is stable, so equal scores keep first-seen (dict insertion) order.
+    return sorted(scores.items(), key=lambda kv: kv[1], reverse=True)
 
 
 class Retriever:
@@ -37,4 +42,23 @@ class Retriever:
 
     def retrieve(self, query: str, principal: Principal) -> list[ScoredChunk]:
         """Return up to ``cfg.fusion_k`` ACL-filtered candidates (input to the reranker)."""
-        raise NotImplementedError("C1")
+        query = query.strip()
+        if not query:
+            return []
+        mode = self.cfg.mode
+        if mode == "dense":
+            return self.store.search_dense(
+                self.embedder.embed_query(query), principal, self.cfg.fusion_k
+            )
+        if self.sparse is None:
+            raise ValueError(f"retrieval.mode={mode!r} needs a sparse encoder")
+        sparse_vec = self.sparse.embed_query(query)
+        if mode == "sparse":
+            return self.store.search_sparse(sparse_vec, principal, self.cfg.fusion_k)
+        return self.store.search_hybrid(
+            self.embedder.embed_query(query),
+            sparse_vec,
+            principal,
+            prefetch_k=self.cfg.prefetch_k,
+            limit=self.cfg.fusion_k,
+        )
