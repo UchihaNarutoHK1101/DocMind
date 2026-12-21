@@ -1,0 +1,9 @@
+name: baseline
+retrieval:
+  mode: dense
+  top_k: 5
+embedder: openai_small
+reranker: none
+llm:
+  provider: anthropic
+  model: claude-haiku-5-5

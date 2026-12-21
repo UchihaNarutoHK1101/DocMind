@@ -1,0 +1,12 @@
+name: hybrid_rerank
+retrieval:
+  mode: hybrid
+  fusion_k: 30
+  top_k: 5
+embedder: openai_small
+reranker: cohere_multilingual
+guard:
+  min_rerank_score: 0.3   # TODO: chọn bằng eval
+llm:
+  provider: anthropic
+  model: claude-haiku-5-5

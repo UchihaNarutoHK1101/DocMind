@@ -1,0 +1,10 @@
+name: hybrid
+retrieval:
+  mode: hybrid   # dense + bm25, RRF
+  fusion_k: 30
+  top_k: 5
+embedder: openai_small
+reranker: none
+llm:
+  provider: anthropic
+  model: claude-haiku-5-5

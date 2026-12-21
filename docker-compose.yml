@@ -1,0 +1,56 @@
+# DocMind — `docker compose up --build`; offline: `docker compose --profile local up`
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: docmind
+      POSTGRES_PASSWORD: docmind
+      POSTGRES_DB: docmind
+    ports: ["5432:5432"]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docmind"]
+      interval: 5s
+      retries: 10
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports: ["6333:6333"]
+    volumes: [qdrant_storage:/qdrant/storage]
+
+  api:
+    build: .
+    command: uv run uvicorn docmind.api.main:app --host 0.0.0.0 --port 8000 --reload
+    env_file: .env
+    ports: ["8000:8000"]
+    volumes: ["./src:/app/src", "./configs:/app/configs", "hf_cache:/root/.cache"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      qdrant: {condition: service_started}
+
+  worker:
+    build: .
+    command: uv run python -m docmind.worker.jobs
+    env_file: .env
+    volumes: ["./src:/app/src", "./configs:/app/configs", "hf_cache:/root/.cache"]
+    depends_on: [api]
+
+  ui:
+    build: .
+    command: uv run streamlit run ui/app.py --server.port 8501 --server.address 0.0.0.0
+    env_file: .env
+    ports: ["8501:8501"]
+    volumes: ["./ui:/app/ui"]
+    depends_on: [api]
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local"]
+    ports: ["11434:11434"]
+    volumes: [ollama:/root/.ollama]
+
+volumes:
+  pgdata:
+  qdrant_storage:
+  hf_cache:
+  ollama:

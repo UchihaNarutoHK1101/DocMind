@@ -1,0 +1,13 @@
+name: eval
+on:
+  pull_request:
+    paths: ["src/docmind/retrieval/**", "src/docmind/generation/**", "configs/**"]
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    if: false   # TODO (nhóm task E): bật khi có golden set + secrets
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --extra eval
+      - run: uv run python eval/run_eval.py --config configs/hybrid_rerank.yaml --limit 15

@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+*.pem
+service_account*.json
+credentials*.json
+
+# Node
+node_modules/
+.next/
+out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data / artifacts
+storage/
+*.log
+.cache/
+models_cache/
+
+# DocMind
+qdrant_storage/
+ollama/
