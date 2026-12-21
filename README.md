@@ -16,11 +16,12 @@ _(điền sau khi chạy `make compare`)_
 ## Quick start
 ```bash
 cp .env.example .env
+ollama pull bge-m3 && ollama pull qwen3:8b   # model local, miễn phí
 docker compose up --build
-curl http://localhost:8000/health      # API
+curl http://localhost:8001/health      # API
 open http://localhost:8501             # Streamlit UI
 ```
-Chạy offline toàn bộ bằng model mở: `docker compose --profile local up` với `configs/local.yaml`.
+Mặc định mọi model chạy local (Ollama + FastEmbed), không cần API key. Dùng API trả phí: `DOCMIND_CONFIG=configs/api.yaml`.
 
 ## Cấu trúc
 `src/docmind/{ingestion,retrieval,generation,worker,db,observability,api}`, `ui/`, `eval/`, `configs/`. Chi tiết trong PLAN.md › Cấu trúc thư mục repo.

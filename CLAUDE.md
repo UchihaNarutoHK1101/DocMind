@@ -4,15 +4,15 @@ RAG nội bộ: hybrid search (dense + BM25, RRF) → reranker → Claude trả 
 Nguồn sự thật: `PLAN.md` (kiến trúc, data model, danh sách task A/B/C/..., lịch). Đọc phần liên quan trước khi làm.
 
 ## Trạng thái
-Repo mới là **scaffold**: các module chỉ có docstring + TODO. Giao việc theo mã task trong PLAN.md (ví dụ "làm A1–A5").
+Nhóm A xong. Interface dùng chung đã chốt: đọc `docs/interfaces.md` trước khi làm B/C/D/E (ai sở hữu module nào, file nào frozen). Stub có dạng `raise NotImplementedError("<task>")`.
+Profile mặc định `configs/hybrid_rerank.yaml` chạy 100% model local miễn phí (bge-m3 + Qwen qua Ollama trên máy host, bge-reranker-v2-m3 qua FastEmbed); API trả phí nằm ở `configs/api.yaml`.
 
 ## Lệnh
-> Phiên đầu tiên: chuyển `setup/Makefile.txt` → `Makefile` và `setup/github-workflows/*.yml` → `.github/workflows/`, rồi xóa `setup/` (xem `setup/README.md`).
-
-- `make dev` — `docker compose up --build` (api, worker, ui, postgres, qdrant)
-- `make local` — thêm profile `local` (ollama) cho chế độ offline
-- `make test` — `uv run pytest`
-- `make lint` — `uv run ruff check . && uv run mypy src`
+- `make up-db` — chỉ postgres (host port 5433) + qdrant (6333)
+- `make dev` — `docker compose up --build` (api ở http://localhost:8001, ui 8501, worker, postgres, qdrant)
+- `make local` — thêm container ollama (profile `local`); mặc định dùng Ollama trên máy host
+- `make test` — `uv run pytest` (`make test-unit`, `make test-int`; integration cần `make up-db` + `make migrate`)
+- `make lint` — `ruff check`, `ruff format --check`, `mypy src`; `make fmt` để sửa
 - `make migrate` — `uv run alembic upgrade head`
 - `make eval CONFIG=hybrid_rerank` — chạy `eval/run_eval.py --config configs/<tên>.yaml`
 - `make compare` — `eval/compare.py` gộp kết quả thành bảng Markdown
