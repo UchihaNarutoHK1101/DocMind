@@ -1,9 +1,22 @@
+# E1/E2 baseline: dense only, no reranker. All models local and free.
 name: baseline
+description: dense-only retrieval, no rerank
+embedder:
+  provider: ollama        # bge-m3 served by Ollama, GPU if available
+  model: bge-m3
+  dim: 1024
+  key: bge_m3             # -> Qdrant collection chunks__bge_m3
 retrieval:
   mode: dense
+  prefetch_k: 30
+  fusion_k: 30
   top_k: 5
-embedder: openai_small
-reranker: none
+reranker:
+  provider: none
+guard:
+  min_dense_score: null   # TODO(E7): pick by eval
 llm:
-  provider: anthropic
-  model: claude-haiku-5-5
+  provider: ollama        # Ollama on the host (OLLAMA_BASE_URL)
+  model: qwen3:8b
+  temperature: 0.0
+  max_tokens: 1024

@@ -1,0 +1,31 @@
+# Optional paid-provider profile. Needs OPENAI_API_KEY, COHERE_API_KEY, ANTHROPIC_API_KEY.
+name: api
+description: hybrid + Cohere rerank + Claude Haiku (paid APIs)
+embedder:
+  provider: openai
+  model: text-embedding-3-small
+  dim: 1536
+  key: oai_small          # -> Qdrant collection chunks__oai_small
+sparse:
+  provider: fastembed
+  model: Qdrant/bm25
+retrieval:
+  mode: hybrid
+  prefetch_k: 30
+  fusion_k: 30
+  rrf_k: 60
+  top_k: 5
+reranker:
+  provider: cohere
+  model: rerank-multilingual-v3.0
+guard:
+  min_rerank_score: 0.3   # TODO(E7): pick by eval
+llm:
+  provider: anthropic
+  model: claude-haiku-5-5
+  temperature: 0.0
+  max_tokens: 1024
+# USD per 1M tokens. TODO(D4): fill from each provider's current pricing page.
+pricing:
+  text-embedding-3-small: {input_per_mtok: 0.0}
+  claude-haiku-5-5: {input_per_mtok: 0.0, output_per_mtok: 0.0}

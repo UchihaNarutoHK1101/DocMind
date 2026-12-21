@@ -1,12 +1,28 @@
+# Production default: dense + BM25 (RRF) -> bge-reranker-v2-m3 -> Qwen via Ollama.
+# Everything runs locally and costs nothing. Paid equivalent: configs/api.yaml.
 name: hybrid_rerank
+description: dense + BM25 with RRF, local cross-encoder rerank
+embedder:
+  provider: ollama        # bge-m3 served by Ollama, GPU if available
+  model: bge-m3
+  dim: 1024
+  key: bge_m3             # -> Qdrant collection chunks__bge_m3
+sparse:
+  provider: fastembed
+  model: Qdrant/bm25
 retrieval:
   mode: hybrid
+  prefetch_k: 30
   fusion_k: 30
+  rrf_k: 60
   top_k: 5
-embedder: openai_small
-reranker: cohere_multilingual
+reranker:
+  provider: fastembed     # ONNX on CPU; use BAAI/bge-reranker-v2-m3-int8 if too slow
+  model: BAAI/bge-reranker-v2-m3
 guard:
-  min_rerank_score: 0.3   # TODO: chọn bằng eval
+  min_rerank_score: 0.3   # TODO(E7): pick by eval
 llm:
-  provider: anthropic
-  model: claude-haiku-5-5
+  provider: ollama        # Ollama on the host (OLLAMA_BASE_URL)
+  model: qwen3:8b
+  temperature: 0.0
+  max_tokens: 1024
