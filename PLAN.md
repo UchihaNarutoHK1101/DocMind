@@ -236,9 +236,9 @@ Mỗi task cỡ 30 đến 90 phút, đủ nhỏ để giao từng cái cho Claud
 - B1. Script tạo corpus mẫu 40 tài liệu, 3 phòng ban + 1 nhóm public
 - [x] B2. Parser PDF (PyMuPDF, giữ số trang), DOCX, Markdown
 - [x] B3. Chunker theo heading, 300–600 token, overlap 50, lưu `heading_path` và trang
-- B4. Interface `Embedder` + bản OpenAI; sparse BM25 bằng FastEmbed
-- B5. Pipeline idempotent theo `content_hash`, xóa chunk cũ khi tài liệu đổi
-- B6. Worker job SKIP LOCKED, retry backoff, trạng thái `dead` sau 5 lần
+- [x] B4. Interface `Embedder` + bản OpenAI; sparse BM25 bằng FastEmbed
+- [x] B5. Pipeline idempotent theo `content_hash`, xóa chunk cũ khi tài liệu đổi
+- [x] B6. Worker job SKIP LOCKED, retry backoff, trạng thái `dead` sau 5 lần
 
 **C. Retrieval và trả lời (P0)**
 

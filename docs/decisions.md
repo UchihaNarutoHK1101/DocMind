@@ -46,3 +46,20 @@ C: has about 6 GB free. Ollama models stay in `D:\Ollama\models` (the user's exi
 
 kien picked `BAAI/bge-reranker-v2-m3-int8` (0.6 GB, quantized ONNX) over the full model (2.3 GB):
 faster on CPU with a small quality loss. E2/E4 can still compare it with the full model.
+
+## 2026-12-21 — Chunking: sections are never merged across a top-level heading
+
+**Context.** B3 asks for 300–600-token chunks that never cross a top-level heading. In the sample
+corpus each `##` section is only 40–150 tokens, so both rules cannot hold at once.
+
+**Choice.** The heading rule wins: "top-level" is the shallowest heading below the document
+title, small sub-sections are merged under their parent until `min_tokens`, long sections are
+split at `max_tokens` with `overlap_tokens` of overlap. On the sample corpus this gives 195 chunks
+(median ~55 tokens), one per section plus one preamble chunk (title + issuer/version line) per
+document. Token counts are words + punctuation, not a model tokenizer.
+
+**Why.** Every chunk then cites one section and (almost always) one page, which is what the gold
+labels (document, pages) measure. Merging sections would make chunks longer but citations vaguer.
+
+**Trade-offs.** Small chunks give the reranker and the LLM less context per hit; `top_k` may need
+to be higher. E5 (chunk-size experiment) should compare this with merged fixed-size chunks.
