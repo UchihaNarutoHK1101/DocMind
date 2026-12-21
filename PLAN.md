@@ -258,12 +258,12 @@ Mỗi task cỡ 30 đến 90 phút, đủ nhỏ để giao từng cái cho Claud
 
 **E. Eval (P0)**
 
-- E1. `golden_vi.jsonl`: 60 câu (question, reference_answer, relevant_chunk_ids, department, loại câu)
-- E2. `unanswerable.jsonl`: 15 câu không có trong corpus hoặc thuộc phòng ban khác
-- E3. Metric retrieval: recall@5, recall@10, MRR, nDCG@10
-- E4. RAGAS faithfulness, context recall, context precision, answer relevancy; judge = model khác model sinh
-- E5. `compare.py` xuất bảng Markdown + biểu đồ PNG; cache kết quả để CI rẻ
-- E6. `eval.yml` chạy bản 20 câu trên mỗi PR
+- [x] E1. `golden_vi.jsonl`: 60 câu (question, reference_answer, relevant_chunk_ids, department, loại câu)
+- [x] E2. `unanswerable.jsonl`: 15 câu không có trong corpus hoặc thuộc phòng ban khác
+- [x] E3. Metric retrieval: recall@5, recall@10, MRR, nDCG@10
+- [x] E4. RAGAS faithfulness, context recall, context precision, answer relevancy; judge = model khác model sinh
+- [x] E5. `compare.py` xuất bảng Markdown + biểu đồ PNG; cache kết quả để CI rẻ
+- [x] E6. `eval.yml` chạy bản 20 câu trên mỗi PR
 
 **F. Deploy và đóng gói (P0)**
 

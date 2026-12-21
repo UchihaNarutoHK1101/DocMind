@@ -1,0 +1,15 @@
+{"id": "nic-01", "question": "Công ty có chương trình cổ phiếu thưởng ESOP cho nhân viên không?", "department": "HR", "reason": "not_in_corpus"}
+{"id": "nic-02", "question": "Thực tập sinh được trả trợ cấp bao nhiêu mỗi tháng?", "department": "HR", "reason": "not_in_corpus"}
+{"id": "nic-03", "question": "Công ty có tài trợ thẻ tập gym cho nhân viên không?", "department": "HR", "reason": "not_in_corpus"}
+{"id": "nic-04", "question": "Thưởng Tết năm 2026 là mấy tháng lương?", "department": "HR", "reason": "not_in_corpus"}
+{"id": "nic-05", "question": "Công ty có hỗ trợ nhân viên vay tiền mua nhà không?", "department": "Finance", "reason": "not_in_corpus"}
+{"id": "nic-06", "question": "Thủ tục xin visa cho chuyến công tác nước ngoài gồm những bước nào?", "department": "Finance", "reason": "not_in_corpus"}
+{"id": "nic-07", "question": "Chỉ số NPS mục tiêu của khách hàng năm 2026 là bao nhiêu?", "department": "Finance", "reason": "not_in_corpus"}
+{"id": "nic-08", "question": "Hệ thống CRM nội bộ của công ty là phần mềm nào?", "department": "Engineering", "reason": "not_in_corpus"}
+{"id": "nic-09", "question": "Khách hàng PNPay được hoàn tiền thế nào khi giao dịch bị lỗi?", "department": "Engineering", "reason": "not_in_corpus"}
+{"id": "nic-10", "question": "Công ty có chương trình nghỉ dài hạn sabbatical cho kỹ sư không?", "department": "Engineering", "reason": "not_in_corpus"}
+{"id": "acl-01-bao-cao-tai-chinh-q3-2026#1", "question": "Doanh thu quý 3/2026 là bao nhiêu?", "department": "HR", "reason": "other_department"}
+{"id": "acl-02-khung-luong-2026#1", "question": "Khung lương Senior (L4) khối Kỹ thuật là bao nhiêu?", "department": "Engineering", "reason": "other_department"}
+{"id": "acl-03-sao-luu-va-khoi-phuc#1", "question": "RPO và RTO của hệ thống cấp 1 là bao nhiêu?", "department": "Finance", "reason": "other_department"}
+{"id": "acl-04-ke-hoach-ngan-sach-2027#2", "question": "Ngân sách hạ tầng đám mây năm 2027 là bao nhiêu?", "department": "HR", "reason": "other_department"}
+{"id": "acl-05-quy-trinh-hoan-ung-chi-phi#2", "question": "Ai phê duyệt khoản hoàn ứng 12 triệu đồng?", "department": "Engineering", "reason": "other_department"}
