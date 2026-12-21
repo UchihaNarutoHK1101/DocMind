@@ -1,4 +1,4 @@
-# Production default: dense + BM25 (RRF) -> bge-reranker-v2-m3 -> Qwen via Ollama.
+# Production default: dense + BM25 (RRF) -> bge-reranker-v2-m3 (int8) -> Qwen via Ollama.
 # Everything runs locally and costs nothing. Paid equivalent: configs/api.yaml.
 name: hybrid_rerank
 description: dense + BM25 with RRF, local cross-encoder rerank
@@ -17,8 +17,8 @@ retrieval:
   rrf_k: 60
   top_k: 5
 reranker:
-  provider: fastembed     # ONNX on CPU; use BAAI/bge-reranker-v2-m3-int8 if too slow
-  model: BAAI/bge-reranker-v2-m3
+  provider: fastembed     # ONNX on CPU; full-precision: BAAI/bge-reranker-v2-m3 (2.3 GB)
+  model: BAAI/bge-reranker-v2-m3-int8   # 0.6 GB, faster on CPU
 guard:
   min_rerank_score: 0.3   # TODO(E7): pick by eval
 llm:

@@ -41,3 +41,8 @@ C: has about 6 GB free. Ollama models stay in `D:\Ollama\models` (the user's exi
 `OLLAMA_MODELS`). Hugging Face / FastEmbed downloads go to `HF_HOME` (default
 `.cache/huggingface` inside the project on D:, mounted into containers). Code passes
 `cache_dir=settings.hf_home` explicitly rather than relying on the process environment.
+
+## 2026-12-21 — int8 reranker by default
+
+kien picked `BAAI/bge-reranker-v2-m3-int8` (0.6 GB, quantized ONNX) over the full model (2.3 GB):
+faster on CPU with a small quality loss. E2/E4 can still compare it with the full model.

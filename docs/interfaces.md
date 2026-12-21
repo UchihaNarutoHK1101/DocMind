@@ -70,7 +70,7 @@ applied as a Qdrant filter inside every query and every hybrid prefetch. Admins 
 |---|---|---|
 | Dense embedding | `bge-m3` (1024-d) | Ollama on the host (`OLLAMA_BASE_URL`; containers use `host.docker.internal:11434`) |
 | Sparse | `Qdrant/bm25` | FastEmbed, in-process |
-| Reranker | `BAAI/bge-reranker-v2-m3` | FastEmbed ONNX cross-encoder, CPU, cached in `HF_HOME` (pass `cache_dir=settings.hf_home`) |
+| Reranker | `BAAI/bge-reranker-v2-m3-int8` | FastEmbed ONNX cross-encoder, CPU, cached in `HF_HOME` (pass `cache_dir=settings.hf_home`) |
 | LLM | `qwen3.5:9b` (`think: false`, `num_ctx` 8192) | Ollama on the host, 100% GPU on the RTX 4060 |
 
 Paid alternatives (OpenAI, Cohere, Claude) live in `configs/api.yaml` behind the same protocols.
