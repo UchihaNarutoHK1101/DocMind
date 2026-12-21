@@ -244,8 +244,8 @@ Mỗi task cỡ 30 đến 90 phút, đủ nhỏ để giao từng cái cho Claud
 
 - [x] C1. Qdrant hybrid query (prefetch dense + sparse, RRF) với filter phân quyền
 - [x] C2. Interface `Reranker` + Cohere + bge-reranker-v2-m3
-- C3. Prompt trả lời có citation, output theo schema `Answer`
-- C4. Guard từ chối: điểm rerank cao nhất < ngưỡng hoặc `answerable=False`
+- [x] C3. Prompt trả lời có citation, output theo schema `Answer`
+- [x] C4. Guard từ chối: điểm rerank cao nhất < ngưỡng hoặc `answerable=False`
 - [x] C5. Test: user phòng A không bao giờ nhận chunk phòng B (property test với nhiều câu hỏi)
 
 **D. API, UI, quan sát (P0)**
