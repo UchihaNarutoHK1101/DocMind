@@ -253,8 +253,8 @@ Mỗi task cỡ 30 đến 90 phút, đủ nhỏ để giao từng cái cho Claud
 - [x] D1. Auth JWT, seed 6 user (2 mỗi phòng, 1 admin)
 - [x] D2. `/chat` streaming SSE, lưu `messages` kèm latency, cost, trace_id
 - [x] D3. `/documents` upload + liệt kê theo quyền; `/admin/reindex`
-- D4. Langfuse span cho retrieve, rerank, generate; tính chi phí theo bảng giá trong config
-- D5. Streamlit: đăng nhập, chat, bấm citation xem đoạn gốc + trang, nút 👍/👎
+- [x] D4. Langfuse span cho retrieve, rerank, generate; tính chi phí theo bảng giá trong config
+- [x] D5. Streamlit: đăng nhập, chat, bấm citation xem đoạn gốc + trang, nút 👍/👎
 
 **E. Eval (P0)**
 

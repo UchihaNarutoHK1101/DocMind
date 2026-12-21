@@ -27,19 +27,14 @@ from docmind.generation.schemas import (
     TokenEvent,
     Usage,
 )
-from docmind.observability.tracing import NoopTracer, Tracer
+from docmind.observability.tracing import Tracer, build_tracer, compute_cost
 from docmind.retrieval.hybrid import Retriever
 from docmind.retrieval.reranker import Reranker, build_reranker
 from docmind.types import Principal, ScoredChunk
 
 
 def _cost(config: AppConfig, model: str, usage: Usage) -> float:
-    price = config.pricing.get(model)
-    if price is None:
-        return 0.0
-    return (
-        usage.prompt_tokens * price.input_per_mtok + usage.completion_tokens * price.output_per_mtok
-    ) / 1_000_000
+    return compute_cost(config.pricing, model, usage.prompt_tokens, usage.completion_tokens)
 
 
 class _Clock:
@@ -77,7 +72,7 @@ class RagService:
         """
         self.config = config
         self.settings = settings
-        self.tracer: Tracer = tracer or NoopTracer()
+        self.tracer: Tracer = tracer or build_tracer(settings)
         self.retriever = retriever or self._build_retriever()
         self.reranker = reranker or build_reranker(config.reranker, settings)
         self.llm = llm or build_llm(config.llm, settings)
