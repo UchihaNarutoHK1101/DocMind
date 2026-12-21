@@ -1,13 +1,82 @@
 name: eval
+# Retrieval-quality gate (task E6): index the sample corpus with the local models, run the
+# 20-question CI subset in retrieval mode (no LLM, no paid API) and fail when recall/MRR/nDCG
+# drop more than 0.05 below the committed baseline, or when any ACL leak shows up.
 on:
   pull_request:
-    paths: ["src/docmind/retrieval/**", "src/docmind/generation/**", "configs/**"]
+    paths:
+      - "src/docmind/retrieval/**"
+      - "src/docmind/ingestion/**"
+      - "src/docmind/rag.py"
+      - "configs/**"
+      - "eval/**"
+  workflow_dispatch:
+
+concurrency:
+  group: eval-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  eval:
+  retrieval-subset:
     runs-on: ubuntu-latest
-    if: false   # TODO (nhóm task E): bật khi có golden set + secrets
+    timeout-minutes: 40
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: docmind
+          POSTGRES_PASSWORD: docmind
+          POSTGRES_DB: docmind
+        ports: ["5433:5432"]
+        options: >-
+          --health-cmd "pg_isready -U docmind" --health-interval 5s --health-retries 20
+      qdrant:
+        image: qdrant/qdrant:v1.20.4
+        ports: ["6333:6333"]
+    env:
+      DATABASE_URL: postgresql+psycopg://docmind:docmind@localhost:5433/docmind
+      QDRANT_URL: http://localhost:6333
+      OLLAMA_BASE_URL: http://localhost:11434
+      HF_HOME: ${{ github.workspace }}/.cache/huggingface
+      CONFIG: configs/hybrid_rerank.yaml
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
-      - run: uv sync --extra eval
-      - run: uv run python eval/run_eval.py --config configs/hybrid_rerank.yaml --limit 15
+        with:
+          enable-cache: true
+      - run: uv python install 3.12
+      - run: uv sync --frozen --extra eval
+      - name: cache Hugging Face models (BM25, reranker)
+        uses: actions/cache@v4
+        with:
+          path: .cache/huggingface
+          key: hf-${{ hashFiles('configs/*.yaml') }}
+      - name: cache Ollama models
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama/models
+          key: ollama-bge-m3
+      - name: start Ollama and pull bge-m3
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          (ollama serve > /tmp/ollama.log 2>&1 &)
+          for i in $(seq 1 30); do curl -sf localhost:11434/api/tags && break; sleep 1; done
+          ollama pull bge-m3
+      - name: migrate and index the sample corpus
+        run: |
+          uv run alembic upgrade head
+          uv run python scripts/ingest_folder.py --config "$CONFIG"
+      - name: retrieval eval on the CI subset
+        run: |
+          uv run python eval/run_eval.py --config "$CONFIG" --mode retrieval \
+            --ids eval/datasets/ci_ids.txt --out-dir eval/results/ci
+      - name: compare with the committed baseline
+        if: hashFiles('eval/results/ci_baseline.json') != ''
+        run: |
+          uv run python eval/compare.py --baseline eval/results/ci_baseline.json \
+            --candidate "$(ls -t eval/results/ci/*.json | head -1)" --max-drop 0.05
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: eval/results/ci/
