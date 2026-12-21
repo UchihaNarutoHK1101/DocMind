@@ -1,0 +1,2519 @@
+{
+  "company": "Công ty Cổ phần Công nghệ Phương Nam (Phương Nam Tech)",
+  "generator": "scripts/build_corpus.py",
+  "num_documents": 40,
+  "by_department": {
+    "hr": 11,
+    "finance": 11,
+    "engineering": 11,
+    "public": 7
+  },
+  "by_format": {
+    "pdf": 14,
+    "docx": 13,
+    "md": 13
+  },
+  "num_qa_seeds": 95,
+  "documents": [
+    {
+      "doc_id": "so-tay-nhan-vien",
+      "path": "docs/hr/so-tay-nhan-vien.pdf",
+      "title": "Sổ tay nhân viên Phương Nam Tech",
+      "department": "hr",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-01-05",
+      "version": "3.2",
+      "owner": "Phòng Nhân sự",
+      "sha256": "713ae1021db3b7bd28b29852ea858ebc199b528f60b942d7ddf127cb365b689b",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Giới thiệu sổ tay",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Thời gian làm việc",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Trang phục và văn hóa",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Kênh liên lạc nội bộ",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "so-tay-nhan-vien#1",
+          "doc_id": "so-tay-nhan-vien",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Giờ làm việc chính thức của công ty là mấy giờ?",
+          "answer": "Từ 8 giờ 30 đến 17 giờ 30, thứ Hai đến thứ Sáu, nghỉ trưa 12 giờ đến 13 giờ.",
+          "evidence": "Giờ làm việc chính thức từ 8 giờ 30 đến 17 giờ 30",
+          "section": "2. Thời gian làm việc",
+          "page": 2
+        },
+        {
+          "id": "so-tay-nhan-vien#2",
+          "doc_id": "so-tay-nhan-vien",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Làm thêm giờ vào ngày lễ được tính bao nhiêu phần trăm lương?",
+          "answer": "300% lương giờ.",
+          "evidence": "vào ngày lễ Tết tính 300% lương giờ",
+          "section": "2. Thời gian làm việc",
+          "page": 2
+        },
+        {
+          "id": "so-tay-nhan-vien#3",
+          "doc_id": "so-tay-nhan-vien",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Giá trị cốt lõi của công ty gồm những gì?",
+          "answer": "Chính trực, Khách hàng là trung tâm, Học hỏi liên tục và Cùng nhau thắng.",
+          "evidence": "Chính trực, Khách hàng là trung tâm, Học hỏi liên tục và Cùng nhau thắng",
+          "section": "3. Trang phục và văn hóa",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-nghi-phep",
+      "path": "docs/hr/chinh-sach-nghi-phep.docx",
+      "title": "Chính sách nghỉ phép năm 2026",
+      "department": "hr",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-01-02",
+      "version": "2.0",
+      "owner": "Phòng Nhân sự",
+      "sha256": "b7edc91b49b3b662fa554d67a76f116f6bd152e30c13bef421b8aca849f9b898",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Phạm vi áp dụng",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Số ngày phép năm",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Chuyển phép sang năm sau",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Các loại nghỉ khác",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "5. Quy trình xin nghỉ",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-nghi-phep#1",
+          "doc_id": "chinh-sach-nghi-phep",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Nhân viên chính thức có bao nhiêu ngày phép năm?",
+          "answer": "12 ngày phép năm có hưởng lương, cộng thêm 1 ngày sau mỗi 5 năm làm việc liên tục.",
+          "evidence": "được hưởng 12 ngày phép năm có hưởng lương",
+          "section": "2. Số ngày phép năm",
+          "page": null
+        },
+        {
+          "id": "chinh-sach-nghi-phep#2",
+          "doc_id": "chinh-sach-nghi-phep",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Phép năm chưa dùng hết có được chuyển sang năm sau không?",
+          "answer": "Có, tối đa 5 ngày và phải dùng trước ngày 31/3 năm sau.",
+          "evidence": "phải được sử dụng trước ngày 31/3 của năm sau",
+          "section": "3. Chuyển phép sang năm sau",
+          "page": null
+        },
+        {
+          "id": "chinh-sach-nghi-phep#3",
+          "doc_id": "chinh-sach-nghi-phep",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Xin nghỉ 4 ngày thì phải đăng ký trước bao lâu?",
+          "answer": "Ít nhất 2 tuần và được quản lý trực tiếp phê duyệt.",
+          "evidence": "phải đăng ký trước ít nhất 2 tuần",
+          "section": "5. Quy trình xin nghỉ",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-tuyen-dung",
+      "path": "docs/hr/quy-trinh-tuyen-dung.md",
+      "title": "Quy trình tuyển dụng và giới thiệu ứng viên",
+      "department": "hr",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-03-10",
+      "version": "1.4",
+      "owner": "Bộ phận Tuyển dụng",
+      "sha256": "5c6bc86b460f04262069542b10ffcfd2bc1322c50f133900d00aa655a6077ab8",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Yêu cầu tuyển dụng",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Các vòng phỏng vấn",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Thư mời nhận việc",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Chương trình giới thiệu ứng viên",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-tuyen-dung#1",
+          "doc_id": "quy-trinh-tuyen-dung",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Thưởng giới thiệu ứng viên Senior là bao nhiêu?",
+          "answer": "10.000.000 đồng, trả sau khi ứng viên hoàn thành thử việc.",
+          "evidence": "| Senior, Lead | 10.000.000 đồng |",
+          "section": "4. Chương trình giới thiệu ứng viên",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-tuyen-dung#2",
+          "doc_id": "quy-trinh-tuyen-dung",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Quy trình phỏng vấn gồm mấy vòng?",
+          "answer": "4 vòng: sàng lọc hồ sơ, phỏng vấn điện thoại với HR, phỏng vấn chuyên môn, phỏng vấn văn hóa.",
+          "evidence": "Quy trình chuẩn gồm 4 vòng",
+          "section": "2. Các vòng phỏng vấn",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-tuyen-dung#3",
+          "doc_id": "quy-trinh-tuyen-dung",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Thời gian thử việc của vị trí quản lý là bao lâu?",
+          "answer": "180 ngày.",
+          "evidence": "trừ vị trí quản lý là 180 ngày",
+          "section": "3. Thư mời nhận việc",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-lam-viec-tu-xa",
+      "path": "docs/hr/chinh-sach-lam-viec-tu-xa.pdf",
+      "title": "Chính sách làm việc kết hợp (hybrid) và từ xa",
+      "department": "hr",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-02-15",
+      "version": "1.1",
+      "owner": "Phòng Nhân sự",
+      "sha256": "96acb8b6f3f2f6ae1633a441363ac3bbde5f13dfaf5b6104c309a46643ff733f",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Mô hình làm việc kết hợp",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Giờ cộng tác bắt buộc",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Phụ cấp làm việc từ xa",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Làm việc từ xa dài hạn",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-lam-viec-tu-xa#1",
+          "doc_id": "chinh-sach-lam-viec-tu-xa",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Mỗi tuần được làm việc từ xa mấy ngày?",
+          "answer": "Tối đa 2 ngày mỗi tuần; thứ Ba và thứ Năm bắt buộc có mặt tại văn phòng.",
+          "evidence": "làm việc từ xa tối đa 2 ngày mỗi tuần",
+          "section": "1. Mô hình làm việc kết hợp",
+          "page": 1
+        },
+        {
+          "id": "chinh-sach-lam-viec-tu-xa#2",
+          "doc_id": "chinh-sach-lam-viec-tu-xa",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Phụ cấp internet khi làm việc từ xa là bao nhiêu?",
+          "answer": "300.000 đồng mỗi tháng.",
+          "evidence": "Phụ cấp internet: 300.000 đồng mỗi tháng",
+          "section": "3. Phụ cấp làm việc từ xa",
+          "page": 3
+        },
+        {
+          "id": "chinh-sach-lam-viec-tu-xa#3",
+          "doc_id": "chinh-sach-lam-viec-tu-xa",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Có được làm việc từ nước ngoài không?",
+          "answer": "Không, vì lý do bảo mật dữ liệu khách hàng.",
+          "evidence": "Làm việc từ nước ngoài không được phép",
+          "section": "4. Làm việc từ xa dài hạn",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-onboarding",
+      "path": "docs/hr/quy-trinh-onboarding.docx",
+      "title": "Quy trình hội nhập nhân viên mới (onboarding)",
+      "department": "hr",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-01-20",
+      "version": "2.3",
+      "owner": "Phòng Nhân sự",
+      "sha256": "6f736ee0bb6df16de54fe5833efa2656cf58e4ce79e561f7f2f7358d2f764c98",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Trước ngày đầu tiên",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Ngày đầu tiên",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Tuần đầu tiên",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Đánh giá thử việc",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-onboarding#1",
+          "doc_id": "quy-trinh-onboarding",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Nhân viên mới phải hoàn thành những khóa học bắt buộc nào?",
+          "answer": "An toàn thông tin, Quy tắc ứng xử và Phòng chống quấy rối, trong vòng 5 ngày làm việc.",
+          "evidence": "An toàn thông tin, Quy tắc ứng xử và Phòng chống quấy rối",
+          "section": "3. Tuần đầu tiên",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-onboarding#2",
+          "doc_id": "quy-trinh-onboarding",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Buddy hỗ trợ nhân viên mới trong bao lâu?",
+          "answer": "Trong 60 ngày đầu.",
+          "evidence": "để hỗ trợ trong 60 ngày đầu",
+          "section": "1. Trước ngày đầu tiên",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "danh-gia-hieu-suat",
+      "path": "docs/hr/danh-gia-hieu-suat.md",
+      "title": "Quy trình đánh giá hiệu suất và điều chỉnh lương",
+      "department": "hr",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-04-01",
+      "version": "1.0",
+      "owner": "Phòng Nhân sự",
+      "sha256": "dde7b194d25dece3ce4dd9b39442fabbea22a782ab181e9682cf27bd892e1088",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Chu kỳ đánh giá",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Thang đánh giá",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Điều chỉnh lương theo kết quả",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Khiếu nại kết quả",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "danh-gia-hieu-suat#1",
+          "doc_id": "danh-gia-hieu-suat",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Đánh giá hiệu suất diễn ra mấy lần một năm?",
+          "answer": "2 lần, vào tháng 6 và tháng 12.",
+          "evidence": "2 lần mỗi năm, vào tháng 6 và tháng 12",
+          "section": "1. Chu kỳ đánh giá",
+          "page": null
+        },
+        {
+          "id": "danh-gia-hieu-suat#2",
+          "doc_id": "danh-gia-hieu-suat",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Nhân viên đạt mức 4 được tăng lương bao nhiêu?",
+          "answer": "Từ 8% đến 11%.",
+          "evidence": "Mức 4: tăng lương từ 8% đến 11%.",
+          "section": "3. Điều chỉnh lương theo kết quả",
+          "page": null
+        },
+        {
+          "id": "danh-gia-hieu-suat#3",
+          "doc_id": "danh-gia-hieu-suat",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Nhận mức đánh giá 2 thì sao?",
+          "answer": "Tham gia kế hoạch cải thiện hiệu suất (PIP) 60 ngày và không tăng lương trong kỳ.",
+          "evidence": "kế hoạch cải thiện hiệu suất (PIP) trong 60 ngày",
+          "section": "2. Thang đánh giá",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-phuc-loi",
+      "path": "docs/hr/chinh-sach-phuc-loi.pdf",
+      "title": "Chính sách phúc lợi nhân viên 2026",
+      "department": "hr",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-01-10",
+      "version": "4.0",
+      "owner": "Phòng Nhân sự",
+      "sha256": "c97eac2518145b4d9285b39ca7bcdba99d98a5fdb4f3f320b7eb54ede34c6064",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Bảo hiểm sức khỏe",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Khám sức khỏe định kỳ",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Các khoản hỗ trợ",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Hoạt động gắn kết",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-phuc-loi#1",
+          "doc_id": "chinh-sach-phuc-loi",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Hạn mức bảo hiểm nội trú là bao nhiêu?",
+          "answer": "200 triệu đồng mỗi năm.",
+          "evidence": "Hạn mức nội trú 200 triệu đồng mỗi năm",
+          "section": "1. Bảo hiểm sức khỏe",
+          "page": 1
+        },
+        {
+          "id": "chinh-sach-phuc-loi#2",
+          "doc_id": "chinh-sach-phuc-loi",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Khám sức khỏe định kỳ vào tháng mấy?",
+          "answer": "Tháng 9, có thể khám bù trong tháng 10.",
+          "evidence": "mỗi năm một lần vào tháng 9",
+          "section": "2. Khám sức khỏe định kỳ",
+          "page": 2
+        },
+        {
+          "id": "chinh-sach-phuc-loi#3",
+          "doc_id": "chinh-sach-phuc-loi",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Ngân sách teambuilding của mỗi nhóm là bao nhiêu?",
+          "answer": "300.000 đồng mỗi người mỗi quý.",
+          "evidence": "ngân sách teambuilding 300.000 đồng mỗi người mỗi quý",
+          "section": "4. Hoạt động gắn kết",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-dinh-dao-tao",
+      "path": "docs/hr/quy-dinh-dao-tao.docx",
+      "title": "Quy định về đào tạo và phát triển",
+      "department": "hr",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-02-01",
+      "version": "1.2",
+      "owner": "Phòng Nhân sự",
+      "sha256": "ce406cc5374023407b9c268c850686b6eee1a80cbaf19c3dbd6badb986ca5556",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Ngân sách đào tạo cá nhân",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Đăng ký khóa học",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Cam kết làm việc",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Chương trình nội bộ",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-dinh-dao-tao#1",
+          "doc_id": "quy-dinh-dao-tao",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Ngân sách đào tạo mỗi nhân viên là bao nhiêu một năm?",
+          "answer": "8.000.000 đồng mỗi năm, không cộng dồn.",
+          "evidence": "ngân sách đào tạo 8.000.000 đồng mỗi năm",
+          "section": "1. Ngân sách đào tạo cá nhân",
+          "page": null
+        },
+        {
+          "id": "quy-dinh-dao-tao#2",
+          "doc_id": "quy-dinh-dao-tao",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Khóa học trên 20 triệu thì phải cam kết gì?",
+          "answer": "Cam kết làm việc tối thiểu 12 tháng sau khi hoàn thành, nghỉ sớm phải hoàn trả theo tỷ lệ.",
+          "evidence": "cam kết làm việc tối thiểu 12 tháng",
+          "section": "3. Cam kết làm việc",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-nghi-viec",
+      "path": "docs/hr/quy-trinh-nghi-viec.md",
+      "title": "Quy trình nghỉ việc và bàn giao",
+      "department": "hr",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-05-12",
+      "version": "1.1",
+      "owner": "Phòng Nhân sự",
+      "sha256": "0ba05c9fe7f51e0ab239c2fc2f2b89340ae0359f3ab411e942cfb7b2cb720a12",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Thời hạn báo trước",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Bàn giao công việc",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Phỏng vấn nghỉ việc",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Quyết toán",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-nghi-viec#1",
+          "doc_id": "quy-trinh-nghi-viec",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Nghỉ việc với hợp đồng không xác định thời hạn phải báo trước bao lâu?",
+          "answer": "Ít nhất 45 ngày.",
+          "evidence": "Hợp đồng không xác định thời hạn: báo trước ít nhất 45 ngày",
+          "section": "1. Thời hạn báo trước",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-nghi-viec#2",
+          "doc_id": "quy-trinh-nghi-viec",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Sau khi nghỉ việc bao lâu thì nhận được lương quyết toán?",
+          "answer": "Trong vòng 14 ngày kể từ ngày nghỉ việc.",
+          "evidence": "được thanh toán trong vòng 14 ngày kể từ ngày nghỉ việc",
+          "section": "4. Quyết toán",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "khung-luong-2026",
+      "path": "docs/hr/khung-luong-2026.pdf",
+      "title": "Khung lương theo cấp bậc năm 2026 (MẬT)",
+      "department": "hr",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-01-03",
+      "version": "1.0",
+      "owner": "Giám đốc Nhân sự Phạm Ngọc Lan",
+      "sha256": "feaa3966b3a48d2d4468663ac6254bafff4c3111656ef5868bd6a5d04a4e1a4f",
+      "num_pages": 3,
+      "sections": [
+        {
+          "heading": "1. Nguyên tắc",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Khung lương khối Kỹ thuật (đồng/tháng, gross)",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Khung lương khối Vận hành",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "qa": [
+        {
+          "id": "khung-luong-2026#1",
+          "doc_id": "khung-luong-2026",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Khung lương Senior (L4) khối Kỹ thuật là bao nhiêu?",
+          "answer": "Từ 33.000.000 đến 50.000.000 đồng/tháng, điểm giữa 42.000.000.",
+          "evidence": "| L4 - Senior | 33.000.000 | 42.000.000 | 50.000.000 |",
+          "section": "2. Khung lương khối Kỹ thuật (đồng/tháng, gross)",
+          "page": 2
+        },
+        {
+          "id": "khung-luong-2026#2",
+          "doc_id": "khung-luong-2026",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Quỹ tăng lương năm 2026 là bao nhiêu?",
+          "answer": "7% tổng quỹ lương.",
+          "evidence": "Quỹ tăng lương năm 2026 được phê duyệt ở mức 7% tổng quỹ lương",
+          "section": "3. Khung lương khối Vận hành",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-tac-ung-xu",
+      "path": "docs/hr/quy-tac-ung-xu.docx",
+      "title": "Quy tắc ứng xử và phòng chống quấy rối nơi làm việc",
+      "department": "hr",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2025-11-01",
+      "version": "2.1",
+      "owner": "Phòng Nhân sự",
+      "sha256": "8747fa1ad8e2394d08cc9888dc96099ff3d577dcbac8f7ef2326769487beac7d",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Nguyên tắc chung",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Xung đột lợi ích",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Phòng chống quấy rối",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Xử lý vi phạm",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-tac-ung-xu#1",
+          "doc_id": "quy-tac-ung-xu",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Có được nhận quà từ đối tác không?",
+          "answer": "Không nhận quà trên 1.000.000 đồng; quà vượt mức phải báo cáo và nộp lại cho Hành chính.",
+          "evidence": "có giá trị trên 1.000.000 đồng",
+          "section": "1. Nguyên tắc chung",
+          "page": null
+        },
+        {
+          "id": "quy-tac-ung-xu#2",
+          "doc_id": "quy-tac-ung-xu",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Báo cáo quấy rối thì bao lâu được phản hồi?",
+          "answer": "Ban Đạo đức phản hồi trong 2 ngày làm việc và hoàn tất điều tra trong 30 ngày.",
+          "evidence": "phản hồi trong vòng 2 ngày làm việc, hoàn tất điều tra trong vòng 30 ngày",
+          "section": "3. Phòng chống quấy rối",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-hoan-ung-chi-phi",
+      "path": "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf",
+      "title": "Quy trình hoàn ứng chi phí (expense reimbursement)",
+      "department": "finance",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-02-20",
+      "version": "3.0",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "3785c31ecacc07167ab4cf6b8299d981401f1b19ebedae65e9a4016eb563b01c",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Phạm vi",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Hồ sơ hoàn ứng",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Thẩm quyền phê duyệt",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Thanh toán",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-hoan-ung-chi-phi#1",
+          "doc_id": "quy-trinh-hoan-ung-chi-phi",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Hạn nộp đề nghị hoàn ứng chi phí là bao lâu?",
+          "answer": "Trong vòng 30 ngày kể từ ngày phát sinh chi phí.",
+          "evidence": "trong vòng 30 ngày kể từ ngày phát sinh chi phí",
+          "section": "2. Hồ sơ hoàn ứng",
+          "page": 2
+        },
+        {
+          "id": "quy-trinh-hoan-ung-chi-phi#2",
+          "doc_id": "quy-trinh-hoan-ung-chi-phi",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Ai phê duyệt khoản hoàn ứng 12 triệu đồng?",
+          "answer": "Trưởng phòng (khoản từ 5 đến 20 triệu đồng).",
+          "evidence": "| Từ 5.000.000 đến 20.000.000 đồng | Trưởng phòng |",
+          "section": "3. Thẩm quyền phê duyệt",
+          "page": 3
+        },
+        {
+          "id": "quy-trinh-hoan-ung-chi-phi#3",
+          "doc_id": "quy-trinh-hoan-ung-chi-phi",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Khi nào nhận được tiền hoàn ứng?",
+          "answer": "Chuyển khoản hai lần mỗi tháng, ngày 15 và ngày cuối tháng.",
+          "evidence": "vào ngày 15 và ngày cuối tháng",
+          "section": "4. Thanh toán",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-cong-tac-phi",
+      "path": "docs/finance/chinh-sach-cong-tac-phi.docx",
+      "title": "Chính sách công tác phí trong nước và quốc tế",
+      "department": "finance",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-02-20",
+      "version": "2.2",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "ac4b779abc4b589cec2e75ab00a8eb61668266f2403011cd4a57efe3efd68570",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Phê duyệt chuyến công tác",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Phụ cấp lưu trú (per diem)",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Khách sạn",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Phương tiện di chuyển",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-cong-tac-phi#1",
+          "doc_id": "chinh-sach-cong-tac-phi",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Phụ cấp lưu trú công tác trong nước là bao nhiêu?",
+          "answer": "400.000 đồng mỗi ngày.",
+          "evidence": "| Trong nước | 400.000 đồng |",
+          "section": "2. Phụ cấp lưu trú (per diem)",
+          "page": null
+        },
+        {
+          "id": "chinh-sach-cong-tac-phi#2",
+          "doc_id": "chinh-sach-cong-tac-phi",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Trần tiền khách sạn khi công tác Hà Nội là bao nhiêu?",
+          "answer": "Tối đa 1.200.000 đồng mỗi đêm.",
+          "evidence": "Hà Nội và TP. Hồ Chí Minh: tối đa 1.200.000 đồng mỗi đêm",
+          "section": "3. Khách sạn",
+          "page": null
+        },
+        {
+          "id": "chinh-sach-cong-tac-phi#3",
+          "doc_id": "chinh-sach-cong-tac-phi",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Bay đi châu Âu có được ngồi premium economy không?",
+          "answer": "Có, chuyến bay trên 6 giờ được đặt hạng phổ thông đặc biệt.",
+          "evidence": "Chuyến bay có thời gian bay trên 6 giờ",
+          "section": "4. Phương tiện di chuyển",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-mua-sam",
+      "path": "docs/finance/quy-trinh-mua-sam.md",
+      "title": "Quy trình mua sắm hàng hóa và dịch vụ",
+      "department": "finance",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-03-01",
+      "version": "1.3",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "6fa3e372d3414a7c3ebb0cefa70060749e4fd39be052565d249c86ec7eb5c959",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Đề nghị mua sắm",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Yêu cầu báo giá",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Đơn đặt hàng",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Nghiệm thu",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-mua-sam#1",
+          "doc_id": "quy-trinh-mua-sam",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Mua thiết bị 50 triệu cần bao nhiêu báo giá?",
+          "answer": "Tối thiểu 3 báo giá từ các nhà cung cấp khác nhau.",
+          "evidence": "tối thiểu 3 báo giá từ các nhà cung cấp khác nhau",
+          "section": "2. Yêu cầu báo giá",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-mua-sam#2",
+          "doc_id": "quy-trinh-mua-sam",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Không có PO thì có được thanh toán không?",
+          "answer": "Không, không có đơn đặt hàng (PO) thì không được thanh toán.",
+          "evidence": "không có PO thì không được thanh toán",
+          "section": "3. Đơn đặt hàng",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "bao-cao-tai-chinh-q3-2026",
+      "path": "docs/finance/bao-cao-tai-chinh-q3-2026.pdf",
+      "title": "Báo cáo kết quả kinh doanh quý 3 năm 2026 (nội bộ)",
+      "department": "finance",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-10-15",
+      "version": "1.0",
+      "owner": "Giám đốc Tài chính Lê Thu Hà",
+      "sha256": "eba1dbebe32e1de1ff4c3104560dc9d78deee6858bf709b91d9162ab0fd2d583",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Tóm tắt",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Doanh thu theo mảng",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Chi phí",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Dòng tiền và triển vọng",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "bao-cao-tai-chinh-q3-2026#1",
+          "doc_id": "bao-cao-tai-chinh-q3-2026",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Doanh thu quý 3/2026 là bao nhiêu?",
+          "answer": "48,6 tỷ đồng, tăng 18% so với cùng kỳ.",
+          "evidence": "Doanh thu quý 3/2026 đạt 48,6 tỷ đồng",
+          "section": "1. Tóm tắt",
+          "page": 1
+        },
+        {
+          "id": "bao-cao-tai-chinh-q3-2026#2",
+          "doc_id": "bao-cao-tai-chinh-q3-2026",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Mảng nào tăng trưởng nhanh nhất trong quý 3?",
+          "answer": "Nền tảng thanh toán PNPay, tăng 41%.",
+          "evidence": "| Nền tảng thanh toán PNPay | 14,8 | 41% |",
+          "section": "2. Doanh thu theo mảng",
+          "page": 2
+        },
+        {
+          "id": "bao-cao-tai-chinh-q3-2026#3",
+          "doc_id": "bao-cao-tai-chinh-q3-2026",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Chi phí cloud quý 3 vượt ngân sách bao nhiêu?",
+          "answer": "Vượt 8%, tổng 2,3 tỷ đồng.",
+          "evidence": "vượt ngân sách quý 8%",
+          "section": "3. Chi phí",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "ke-hoach-ngan-sach-2027",
+      "path": "docs/finance/ke-hoach-ngan-sach-2027.docx",
+      "title": "Kế hoạch ngân sách năm 2027",
+      "department": "finance",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-11-28",
+      "version": "0.9",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "9a0a104c3622064ee03bff477ffeb7ec6a296965b867a44bf4f5297aabbe2ce5",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Mục tiêu tài chính 2027",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Phân bổ chi phí hoạt động",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Kế hoạch nhân sự",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Quy trình điều chỉnh ngân sách",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "ke-hoach-ngan-sach-2027#1",
+          "doc_id": "ke-hoach-ngan-sach-2027",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Mục tiêu doanh thu năm 2027 là bao nhiêu?",
+          "answer": "235 tỷ đồng.",
+          "evidence": "Mục tiêu doanh thu năm 2027 là 235 tỷ đồng",
+          "section": "1. Mục tiêu tài chính 2027",
+          "page": null
+        },
+        {
+          "id": "ke-hoach-ngan-sach-2027#2",
+          "doc_id": "ke-hoach-ngan-sach-2027",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Ngân sách hạ tầng đám mây năm 2027 là bao nhiêu?",
+          "answer": "11 tỷ đồng.",
+          "evidence": "| Hạ tầng đám mây | 11 |",
+          "section": "2. Phân bổ chi phí hoạt động",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-dinh-thanh-toan-nha-cung-cap",
+      "path": "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md",
+      "title": "Quy định thanh toán cho nhà cung cấp",
+      "department": "finance",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-03-01",
+      "version": "1.0",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "f934b4fe668d9f11024c73c3e83017656706804bd9e0186c348b264acf735964",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Điều khoản thanh toán chuẩn",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Lịch thanh toán",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Hồ sơ thanh toán",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Tạm ứng cho nhà cung cấp",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-dinh-thanh-toan-nha-cung-cap#1",
+          "doc_id": "quy-dinh-thanh-toan-nha-cung-cap",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Công ty thanh toán cho nhà cung cấp vào ngày nào?",
+          "answer": "Thứ Năm hằng tuần; hồ sơ phải nhận trước 12 giờ thứ Ba.",
+          "evidence": "vào thứ Năm hằng tuần",
+          "section": "2. Lịch thanh toán",
+          "page": null
+        },
+        {
+          "id": "quy-dinh-thanh-toan-nha-cung-cap#2",
+          "doc_id": "quy-dinh-thanh-toan-nha-cung-cap",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Điều khoản thanh toán mặc định là gì?",
+          "answer": "Net 30, trong vòng 30 ngày kể từ ngày nhận hóa đơn hợp lệ.",
+          "evidence": "Điều khoản thanh toán mặc định là Net 30",
+          "section": "1. Điều khoản thanh toán chuẩn",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-quan-ly-tai-san",
+      "path": "docs/finance/chinh-sach-quan-ly-tai-san.pdf",
+      "title": "Chính sách quản lý tài sản cố định và công cụ dụng cụ",
+      "department": "finance",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2025-12-15",
+      "version": "1.5",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "fff75481d384ae1e317d5b2f9729df7c72005c3dc67905acb956b4ac9ca546be",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Phân loại tài sản",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Thời gian khấu hao",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Kiểm kê",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Thanh lý",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-quan-ly-tai-san#1",
+          "doc_id": "chinh-sach-quan-ly-tai-san",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Laptop được khấu hao trong bao lâu?",
+          "answer": "3 năm.",
+          "evidence": "| Laptop, máy tính để bàn | 3 năm |",
+          "section": "2. Thời gian khấu hao",
+          "page": 2
+        },
+        {
+          "id": "chinh-sach-quan-ly-tai-san#2",
+          "doc_id": "chinh-sach-quan-ly-tai-san",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Laptop hết khấu hao được xử lý thế nào?",
+          "answer": "Ưu tiên bán lại cho nhân viên đang dùng với giá 10% nguyên giá sau khi IT xóa dữ liệu.",
+          "evidence": "với giá 10% nguyên giá",
+          "section": "4. Thanh lý",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-khoa-so-cuoi-thang",
+      "path": "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx",
+      "title": "Quy trình khóa sổ kế toán cuối tháng",
+      "department": "finance",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-01-15",
+      "version": "2.0",
+      "owner": "Kế toán trưởng Võ Thị Mai",
+      "sha256": "20aaacacfdf11d9d8b07afbef98e48d4356505ed12dcf02028b283d76e2a5233",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Lịch khóa sổ",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Các bước chính",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Yêu cầu với các bộ phận",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-khoa-so-cuoi-thang#1",
+          "doc_id": "quy-trinh-khoa-so-cuoi-thang",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Sổ kế toán tháng được khóa khi nào?",
+          "answer": "Chậm nhất ngày làm việc thứ 5 của tháng kế tiếp.",
+          "evidence": "chậm nhất vào ngày làm việc thứ 5 của tháng kế tiếp",
+          "section": "1. Lịch khóa sổ",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-khoa-so-cuoi-thang#2",
+          "doc_id": "quy-trinh-khoa-so-cuoi-thang",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Các bộ phận phải gửi hóa đơn trước ngày nào?",
+          "answer": "Trước ngày 25 của tháng.",
+          "evidence": "trước ngày 25 để được ghi nhận đúng kỳ",
+          "section": "3. Yêu cầu với các bộ phận",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "huong-dan-xuat-hoa-don",
+      "path": "docs/finance/huong-dan-xuat-hoa-don.md",
+      "title": "Hướng dẫn thông tin xuất hóa đơn cho công ty",
+      "department": "finance",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-01-02",
+      "version": "1.0",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "bfe9a8b29a70e947913b2a0e4bd815a256b61ab9e499c2bf18206905bda0ef43",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Thông tin xuất hóa đơn",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Kiểm tra hóa đơn",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Thời hạn",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "huong-dan-xuat-hoa-don#1",
+          "doc_id": "huong-dan-xuat-hoa-don",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Mã số thuế của công ty để xuất hóa đơn là gì?",
+          "answer": "0319990001.",
+          "evidence": "Mã số thuế: 0319990001",
+          "section": "1. Thông tin xuất hóa đơn",
+          "page": null
+        },
+        {
+          "id": "huong-dan-xuat-hoa-don#2",
+          "doc_id": "huong-dan-xuat-hoa-don",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Hóa đơn gửi về email nào?",
+          "answer": "invoice@phuongnam-tech.example.",
+          "evidence": "invoice@phuongnam-tech.example",
+          "section": "1. Thông tin xuất hóa đơn",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-tam-ung",
+      "path": "docs/finance/chinh-sach-tam-ung.pdf",
+      "title": "Chính sách tạm ứng cho nhân viên",
+      "department": "finance",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-02-20",
+      "version": "1.2",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "79d85a49be78c94d2ea9a3f47cf6c7b25d93c7b59c7ba779c1252cd946085bc9",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Trường hợp được tạm ứng",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Hạn mức tạm ứng",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Quyết toán tạm ứng",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Hoàn trả chênh lệch",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-tam-ung#1",
+          "doc_id": "chinh-sach-tam-ung",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Mỗi lần được tạm ứng tối đa bao nhiêu?",
+          "answer": "20.000.000 đồng; trên mức này cần CFO phê duyệt.",
+          "evidence": "Mỗi lần tạm ứng tối đa 20.000.000 đồng",
+          "section": "2. Hạn mức tạm ứng",
+          "page": 2
+        },
+        {
+          "id": "chinh-sach-tam-ung#2",
+          "doc_id": "chinh-sach-tam-ung",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Tạm ứng công tác phải quyết toán trong bao lâu?",
+          "answer": "Trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác.",
+          "evidence": "trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác",
+          "section": "3. Quyết toán tạm ứng",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "bao-cao-chi-phi-cloud-2026",
+      "path": "docs/finance/bao-cao-chi-phi-cloud-2026.docx",
+      "title": "Báo cáo chi phí hạ tầng đám mây 10 tháng năm 2026",
+      "department": "finance",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-11-10",
+      "version": "1.0",
+      "owner": "Phòng Tài chính - Kế toán phối hợp nhóm Platform",
+      "sha256": "8ad87c3d63a8613c658ed757a1272a8eb5d589627763ec7329dbefa397f8c076",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Tổng quan",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Chi phí theo dịch vụ",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Nguyên nhân vượt chi",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Kế hoạch tối ưu",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "bao-cao-chi-phi-cloud-2026#1",
+          "doc_id": "bao-cao-chi-phi-cloud-2026",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Mục tiêu giảm chi phí cloud năm 2027 là bao nhiêu?",
+          "answer": "Giảm 15% chi phí hằng tháng từ quý 1/2027.",
+          "evidence": "Mục tiêu giảm 15% chi phí hằng tháng",
+          "section": "4. Kế hoạch tối ưu",
+          "page": null
+        },
+        {
+          "id": "bao-cao-chi-phi-cloud-2026#2",
+          "doc_id": "bao-cao-chi-phi-cloud-2026",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Vì sao chi phí cloud vượt ngân sách?",
+          "answer": "Staging PNPay chạy 24/7 (lãng phí khoảng 95 triệu/tháng) và log lưu 1 năm thay vì 90 ngày.",
+          "evidence": "Môi trường staging của PNPay chạy 24/7",
+          "section": "3. Nguyên nhân vượt chi",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-code-review",
+      "path": "docs/engineering/quy-trinh-code-review.md",
+      "title": "Quy trình code review",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-02-03",
+      "version": "2.0",
+      "owner": "CTO Nguyễn Đức Anh",
+      "sha256": "74e8434aac7ac6551b34d4ed9de3455a5440d655934451632b45b01212f471f5",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Nguyên tắc chung",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Kích thước pull request",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Thời gian phản hồi",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Tiêu chí review",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-code-review#1",
+          "doc_id": "quy-trinh-code-review",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Một PR cần bao nhiêu approval?",
+          "answer": "Tối thiểu 2 approval, ít nhất 1 người thuộc CODEOWNERS; thay đổi thanh toán hoặc bảo mật cần thêm 1 approval từ Security.",
+          "evidence": "PR cần tối thiểu 2 approval",
+          "section": "1. Nguyên tắc chung",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-code-review#2",
+          "doc_id": "quy-trinh-code-review",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Người review phải phản hồi PR trong bao lâu?",
+          "answer": "Trong vòng 1 ngày làm việc.",
+          "evidence": "phản hồi PR trong vòng 1 ngày làm việc",
+          "section": "3. Thời gian phản hồi",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-code-review#3",
+          "doc_id": "quy-trinh-code-review",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Độ phủ test tối thiểu cho mã mới là bao nhiêu?",
+          "answer": "80%.",
+          "evidence": "không thấp hơn 80%",
+          "section": "4. Tiêu chí review",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "huong-dan-deploy-production",
+      "path": "docs/engineering/huong-dan-deploy-production.pdf",
+      "title": "Hướng dẫn triển khai lên môi trường production",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-04-08",
+      "version": "3.1",
+      "owner": "Nhóm Platform - Hoàng Gia Bảo",
+      "sha256": "594c3d412f27a639ccd53f70a62d56458be5ecc4c8c34f465b7eecb00bf3b498",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Khung giờ triển khai",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Điều kiện trước khi triển khai",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Triển khai canary",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Hotfix khẩn cấp",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "huong-dan-deploy-production#1",
+          "doc_id": "huong-dan-deploy-production",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Được deploy production vào những ngày nào?",
+          "answer": "Thứ Ba và thứ Năm, từ 14 giờ đến 16 giờ.",
+          "evidence": "vào thứ Ba và thứ Năm, từ 14 giờ đến 16 giờ",
+          "section": "1. Khung giờ triển khai",
+          "page": 1
+        },
+        {
+          "id": "huong-dan-deploy-production#2",
+          "doc_id": "huong-dan-deploy-production",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Code freeze cuối năm kéo dài từ khi nào đến khi nào?",
+          "answer": "Từ ngày 20/12 đến ngày 3/1 năm sau.",
+          "evidence": "từ ngày 20/12 đến ngày 3/1 năm sau",
+          "section": "1. Khung giờ triển khai",
+          "page": 1
+        },
+        {
+          "id": "huong-dan-deploy-production#3",
+          "doc_id": "huong-dan-deploy-production",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Khi nào canary tự động rollback?",
+          "answer": "Khi tỷ lệ lỗi 5xx vượt 1% hoặc p95 tăng quá 20% so với bản cũ.",
+          "evidence": "Nếu tỷ lệ lỗi 5xx vượt 1%",
+          "section": "3. Triển khai canary",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-xu-ly-su-co",
+      "path": "docs/engineering/quy-trinh-xu-ly-su-co.docx",
+      "title": "Quy trình xử lý sự cố (incident management)",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-03-18",
+      "version": "2.4",
+      "owner": "Nhóm Platform",
+      "sha256": "59323ae576cc96b84cdb41f9b11b3849d284ba1005f8ee16a5684f3f0d831b69",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Phân loại mức độ",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Vai trò khi xử lý sự cố",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Báo cáo sau sự cố",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-xu-ly-su-co#1",
+          "doc_id": "quy-trinh-xu-ly-su-co",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Sự cố SEV1 phải phản hồi trong bao lâu?",
+          "answer": "15 phút.",
+          "evidence": "| SEV1 | Dịch vụ chính ngừng hoạt động hoặc rò rỉ dữ liệu | 15 phút |",
+          "section": "1. Phân loại mức độ",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-xu-ly-su-co#2",
+          "doc_id": "quy-trinh-xu-ly-su-co",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Postmortem phải hoàn thành trong bao lâu?",
+          "answer": "Trong vòng 5 ngày làm việc sau khi sự cố được khắc phục.",
+          "evidence": "Postmortem hoàn thành trong vòng 5 ngày làm việc",
+          "section": "3. Báo cáo sau sự cố",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "kien-truc-pnpay",
+      "path": "docs/engineering/kien-truc-pnpay.pdf",
+      "title": "Tài liệu kiến trúc nền tảng thanh toán PNPay",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-06-01",
+      "version": "1.6",
+      "owner": "Nhóm PNPay",
+      "sha256": "b32663db47c602b87051f81f349ad111d5ac4dc26c516baf5e8faf1f6970ac45",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Tổng quan hệ thống",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Các thành phần chính",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Luồng dữ liệu và hàng đợi",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Tính sẵn sàng",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "kien-truc-pnpay#1",
+          "doc_id": "kien-truc-pnpay",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "PNPay xử lý bao nhiêu giao dịch mỗi ngày?",
+          "answer": "Trung bình 1,2 triệu giao dịch mỗi ngày, đỉnh 450 giao dịch mỗi giây.",
+          "evidence": "1,2 triệu giao dịch mỗi ngày",
+          "section": "1. Tổng quan hệ thống",
+          "page": 1
+        },
+        {
+          "id": "kien-truc-pnpay#2",
+          "doc_id": "kien-truc-pnpay",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "PNPay có lưu dữ liệu thẻ không?",
+          "answer": "Không; tokenization do cổng thanh toán đối tác đảm nhiệm.",
+          "evidence": "Dữ liệu thẻ không được lưu trên hệ thống PNPay",
+          "section": "3. Luồng dữ liệu và hàng đợi",
+          "page": 3
+        },
+        {
+          "id": "kien-truc-pnpay#3",
+          "doc_id": "kien-truc-pnpay",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Mục tiêu khả dụng của PNPay là bao nhiêu?",
+          "answer": "99,95% mỗi tháng.",
+          "evidence": "Mục tiêu khả dụng của PNPay là 99,95% mỗi tháng",
+          "section": "4. Tính sẵn sàng",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "tieu-chuan-bao-mat-ky-thuat",
+      "path": "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md",
+      "title": "Tiêu chuẩn bảo mật cho đội kỹ thuật",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-01-25",
+      "version": "2.0",
+      "owner": "Nhóm Security",
+      "sha256": "96af86a47f53937b2738c409a28c82654f300354604759855bf921ab83f81803",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Quản lý secret",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Truy cập hệ thống",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Phụ thuộc và lỗ hổng",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Dữ liệu khách hàng",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "tieu-chuan-bao-mat-ky-thuat#1",
+          "doc_id": "tieu-chuan-bao-mat-ky-thuat",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Secret production phải rotate bao lâu một lần?",
+          "answer": "Tối thiểu 90 ngày một lần.",
+          "evidence": "tối thiểu 90 ngày một lần",
+          "section": "1. Quản lý secret",
+          "page": null
+        },
+        {
+          "id": "tieu-chuan-bao-mat-ky-thuat#2",
+          "doc_id": "tieu-chuan-bao-mat-ky-thuat",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Lỗ hổng mức Critical phải được vá trong bao lâu?",
+          "answer": "Trong 7 ngày.",
+          "evidence": "Lỗ hổng mức Critical phải được vá trong 7 ngày",
+          "section": "3. Phụ thuộc và lỗ hổng",
+          "page": null
+        },
+        {
+          "id": "tieu-chuan-bao-mat-ky-thuat#3",
+          "doc_id": "tieu-chuan-bao-mat-ky-thuat",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Quyền truy cập production được cấp tối đa bao lâu?",
+          "answer": "Theo yêu cầu (just-in-time), tối đa 8 giờ mỗi lần.",
+          "evidence": "tối đa 8 giờ mỗi lần",
+          "section": "2. Truy cập hệ thống",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-uoc-git",
+      "path": "docs/engineering/quy-uoc-git.docx",
+      "title": "Quy ước Git, nhánh và commit",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-02-03",
+      "version": "1.3",
+      "owner": "CTO Nguyễn Đức Anh",
+      "sha256": "f2db19dc772d3f763b15df69ec0fb63ddb0aae6e8566dddafc8f71480b9c9c95",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Mô hình nhánh",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Đặt tên nhánh",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Thông điệp commit",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Gộp nhánh",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-uoc-git#1",
+          "doc_id": "quy-uoc-git",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Nhánh tính năng được sống tối đa bao lâu?",
+          "answer": "Không quá 3 ngày; tính năng lớn ẩn sau feature flag.",
+          "evidence": "Nhánh tính năng sống không quá 3 ngày",
+          "section": "1. Mô hình nhánh",
+          "page": null
+        },
+        {
+          "id": "quy-uoc-git#2",
+          "doc_id": "quy-uoc-git",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "PR được gộp theo cách nào?",
+          "answer": "Squash merge.",
+          "evidence": "PR được gộp bằng squash merge",
+          "section": "4. Gộp nhánh",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "onboarding-ky-su",
+      "path": "docs/engineering/onboarding-ky-su.md",
+      "title": "Hướng dẫn onboarding cho kỹ sư mới",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-05-05",
+      "version": "1.8",
+      "owner": "Nhóm Developer Experience",
+      "sha256": "cc514319f1e170c25f1d46d5d0d007661edb6e08b19de35ca8f2402a659f8f6d",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Tuần đầu tiên",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Xin cấp quyền",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Công cụ chuẩn",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Lịch on-call",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "onboarding-ky-su#1",
+          "doc_id": "onboarding-ky-su",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Khi nào kỹ sư mới được cấp quyền production?",
+          "answer": "Sau khi hết thử việc và hoàn thành khóa Security Awareness.",
+          "evidence": "chỉ cấp sau khi hết thử việc và hoàn thành khóa Security Awareness",
+          "section": "2. Xin cấp quyền",
+          "page": null
+        },
+        {
+          "id": "onboarding-ky-su#2",
+          "doc_id": "onboarding-ky-su",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Bao lâu thì kỹ sư mới phải trực on-call chính?",
+          "answer": "Sau 6 tháng (shadow sau 3 tháng).",
+          "evidence": "trực chính sau 6 tháng",
+          "section": "4. Lịch on-call",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-on-call",
+      "path": "docs/engineering/chinh-sach-on-call.pdf",
+      "title": "Chính sách trực on-call và phụ cấp",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-03-18",
+      "version": "1.4",
+      "owner": "Nhóm Platform",
+      "sha256": "8d3f760d64cab429ff98ab4a5bc6b66b670f5530149e4f99bd3d6c20f3e60b81",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Lịch trực",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Trách nhiệm",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Phụ cấp trực",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Bàn giao ca",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-on-call#1",
+          "doc_id": "chinh-sach-on-call",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Phụ cấp trực on-call chính là bao nhiêu?",
+          "answer": "1.500.000 đồng mỗi tuần, thêm 300.000 đồng mỗi sự cố xử lý ngoài giờ.",
+          "evidence": "1.500.000 đồng mỗi tuần trực chính",
+          "section": "3. Phụ cấp trực",
+          "page": 3
+        },
+        {
+          "id": "chinh-sach-on-call#2",
+          "doc_id": "chinh-sach-on-call",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Người trực phải xác nhận cảnh báo trong bao lâu?",
+          "answer": "Trong vòng 5 phút với cảnh báo mức cao.",
+          "evidence": "trong vòng 5 phút với cảnh báo mức cao",
+          "section": "2. Trách nhiệm",
+          "page": 2
+        },
+        {
+          "id": "chinh-sach-on-call#3",
+          "doc_id": "chinh-sach-on-call",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Xử lý sự cố lúc nửa đêm có được nghỉ bù không?",
+          "answer": "Có, xử lý sau 22 giờ được nghỉ bù nửa ngày vào ngày làm việc kế tiếp.",
+          "evidence": "được nghỉ bù nửa ngày",
+          "section": "3. Phụ cấp trực",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "tieu-chuan-thiet-ke-api",
+      "path": "docs/engineering/tieu-chuan-thiet-ke-api.docx",
+      "title": "Tiêu chuẩn thiết kế API",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-04-22",
+      "version": "1.1",
+      "owner": "Hội đồng Kiến trúc",
+      "sha256": "14ed3bb35dce25063bbc559b1d4587e66e55ecda054a8f3a8449a11667d9badc",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Quy ước chung",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Phân trang và lọc",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Lỗi",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Giới hạn tốc độ",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "tieu-chuan-thiet-ke-api#1",
+          "doc_id": "tieu-chuan-thiet-ke-api",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Giới hạn tốc độ mặc định của API là bao nhiêu?",
+          "answer": "100 yêu cầu mỗi phút cho mỗi khóa API, đối tác doanh nghiệp 1.000.",
+          "evidence": "100 yêu cầu mỗi phút cho mỗi khóa API",
+          "section": "4. Giới hạn tốc độ",
+          "page": null
+        },
+        {
+          "id": "tieu-chuan-thiet-ke-api#2",
+          "doc_id": "tieu-chuan-thiet-ke-api",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Phiên bản API cũ được duy trì bao lâu?",
+          "answer": "Tối thiểu 6 tháng sau khi phiên bản mới phát hành.",
+          "evidence": "duy trì tối thiểu 6 tháng",
+          "section": "1. Quy ước chung",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "sla-slo-dich-vu",
+      "path": "docs/engineering/sla-slo-dich-vu.md",
+      "title": "Cam kết SLA và mục tiêu SLO của các dịch vụ",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-06-10",
+      "version": "1.0",
+      "owner": "Nhóm SRE",
+      "sha256": "cac73cbfdb81d1cf7373340861b9bbe51c5ca41e66eb88a5fa1aaddee872b97c",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Định nghĩa",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Bảng mục tiêu",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Khi hết ngân sách lỗi",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Đền bù SLA",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "sla-slo-dich-vu#1",
+          "doc_id": "sla-slo-dich-vu",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "SLO độ trễ p95 của PNPay API là bao nhiêu?",
+          "answer": "300 ms.",
+          "evidence": "| PNPay API | 99,9% | 99,95% | 300 ms |",
+          "section": "2. Bảng mục tiêu",
+          "page": null
+        },
+        {
+          "id": "sla-slo-dich-vu#2",
+          "doc_id": "sla-slo-dich-vu",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Khi hết error budget thì nhóm phải làm gì?",
+          "answer": "Dừng phát hành tính năng mới, ưu tiên ổn định hệ thống cho tới khi trưởng nhóm SRE xác nhận.",
+          "evidence": "nhóm dừng phát hành tính năng mới",
+          "section": "3. Khi hết ngân sách lỗi",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "sao-luu-va-khoi-phuc",
+      "path": "docs/engineering/sao-luu-va-khoi-phuc.pdf",
+      "title": "Chính sách sao lưu và khôi phục dữ liệu",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-05-20",
+      "version": "2.0",
+      "owner": "Nhóm Platform",
+      "sha256": "3d160b03a53b67be0e2169a47b496016cce96032cb7d99b6fff0a32d254132df",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Mục tiêu khôi phục",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Lịch sao lưu",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Diễn tập khôi phục",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Mã hóa",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "sao-luu-va-khoi-phuc#1",
+          "doc_id": "sao-luu-va-khoi-phuc",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "RPO và RTO của hệ thống cấp 1 là bao nhiêu?",
+          "answer": "RPO 15 phút và RTO 4 giờ.",
+          "evidence": "RPO là 15 phút và mục tiêu thời gian khôi phục RTO là 4 giờ",
+          "section": "1. Mục tiêu khôi phục",
+          "page": 1
+        },
+        {
+          "id": "sao-luu-va-khoi-phuc#2",
+          "doc_id": "sao-luu-va-khoi-phuc",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Bản sao lưu cơ sở dữ liệu được giữ bao lâu?",
+          "answer": "35 ngày; bản cuối tháng giữ 1 năm.",
+          "evidence": "Bản sao lưu được giữ 35 ngày",
+          "section": "2. Lịch sao lưu",
+          "page": 2
+        },
+        {
+          "id": "sao-luu-va-khoi-phuc#3",
+          "doc_id": "sao-luu-va-khoi-phuc",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Diễn tập khôi phục quý 3/2026 mất bao lâu?",
+          "answer": "2 giờ 40 phút để khôi phục cơ sở dữ liệu sổ cái.",
+          "evidence": "mất 2 giờ 40 phút",
+          "section": "3. Diễn tập khôi phục",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "gioi-thieu-cong-ty",
+      "path": "docs/public/gioi-thieu-cong-ty.pdf",
+      "title": "Giới thiệu Phương Nam Tech",
+      "department": null,
+      "visibility": "public",
+      "format": "pdf",
+      "issued": "2026-01-05",
+      "version": "2026",
+      "owner": "Ban Truyền thông",
+      "sha256": "525acec192cff5a7d925fa5ac9f972522b726a7856d972c22c2cc169e8bf9c3f",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Lịch sử hình thành",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Quy mô hiện tại",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Sản phẩm và dịch vụ",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Tầm nhìn",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "gioi-thieu-cong-ty#1",
+          "doc_id": "gioi-thieu-cong-ty",
+          "department": null,
+          "visibility": "public",
+          "question": "Công ty được thành lập năm nào?",
+          "answer": "Năm 2016 tại TP. Hồ Chí Minh.",
+          "evidence": "được thành lập năm 2016",
+          "section": "1. Lịch sử hình thành",
+          "page": 1
+        },
+        {
+          "id": "gioi-thieu-cong-ty#2",
+          "doc_id": "gioi-thieu-cong-ty",
+          "department": null,
+          "visibility": "public",
+          "question": "Công ty có bao nhiêu nhân viên?",
+          "answer": "Khoảng 320 nhân viên, trong đó 210 người thuộc khối Kỹ thuật.",
+          "evidence": "khoảng 320 nhân viên",
+          "section": "2. Quy mô hiện tại",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "doc_id": "lich-nghi-le-2027",
+      "path": "docs/public/lich-nghi-le-2027.md",
+      "title": "Lịch nghỉ lễ, Tết năm 2027",
+      "department": null,
+      "visibility": "public",
+      "format": "md",
+      "issued": "2026-12-01",
+      "version": "1.0",
+      "owner": "Phòng Nhân sự",
+      "sha256": "99030b52bd148ceb5361e45f0f6fdfacdd47f05f981b152a8f1554bef1f195a7",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Các ngày nghỉ lễ",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Ghi chú",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Trực trong dịp lễ",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "lich-nghi-le-2027#1",
+          "doc_id": "lich-nghi-le-2027",
+          "department": null,
+          "visibility": "public",
+          "question": "Tết Nguyên đán 2027 được nghỉ mấy ngày?",
+          "answer": "8 ngày, từ 04/02/2027 đến hết 11/02/2027.",
+          "evidence": "Thứ Năm 04/02/2027 đến hết Thứ Năm 11/02/2027",
+          "section": "1. Các ngày nghỉ lễ",
+          "page": null
+        },
+        {
+          "id": "lich-nghi-le-2027#2",
+          "doc_id": "lich-nghi-le-2027",
+          "department": null,
+          "visibility": "public",
+          "question": "Ngày Giỗ Tổ Hùng Vương 2027 là ngày nào?",
+          "answer": "Thứ Sáu 16/04/2027.",
+          "evidence": "| Giỗ Tổ Hùng Vương | Thứ Sáu 16/04/2027 | 1 |",
+          "section": "1. Các ngày nghỉ lễ",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "huong-dan-van-phong",
+      "path": "docs/public/huong-dan-van-phong.docx",
+      "title": "Hướng dẫn sử dụng văn phòng và tiện ích",
+      "department": null,
+      "visibility": "public",
+      "format": "docx",
+      "issued": "2026-03-01",
+      "version": "1.2",
+      "owner": "Bộ phận Hành chính",
+      "sha256": "d778fd718bf9e6d0b0cc027b054c2a12cc69ed62e20565bc3ad5521a4034f377",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Ra vào văn phòng",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Phòng họp",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Mạng Wi-Fi",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Giữ xe và tiện ích",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "huong-dan-van-phong#1",
+          "doc_id": "huong-dan-van-phong",
+          "department": null,
+          "visibility": "public",
+          "question": "Đặt phòng họp tối đa bao lâu một lượt?",
+          "answer": "Tối đa 2 giờ; không nhận phòng sau 10 phút sẽ tự hủy.",
+          "evidence": "mỗi lượt đặt tối đa 2 giờ",
+          "section": "2. Phòng họp",
+          "page": null
+        },
+        {
+          "id": "huong-dan-van-phong#2",
+          "doc_id": "huong-dan-van-phong",
+          "department": null,
+          "visibility": "public",
+          "question": "Khách dùng Wi-Fi nào?",
+          "answer": "Mạng PNT-Guest, mật khẩu đổi hằng tuần và dán tại quầy lễ tân.",
+          "evidence": "Mạng PNT-Guest dành cho khách",
+          "section": "3. Mạng Wi-Fi",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "cau-hoi-thuong-gap",
+      "path": "docs/public/cau-hoi-thuong-gap.md",
+      "title": "Câu hỏi thường gặp (FAQ) nội bộ",
+      "department": null,
+      "visibility": "public",
+      "format": "md",
+      "issued": "2026-09-01",
+      "version": "1.5",
+      "owner": "Ban Truyền thông",
+      "sha256": "d09483138c5b213f1944cd38052f5657fb2eb6df021451f5565c0a1bf57549d5",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Tài khoản và IT",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Lương và phúc lợi",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Liên hệ các phòng ban",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Sự kiện",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "cau-hoi-thuong-gap#1",
+          "doc_id": "cau-hoi-thuong-gap",
+          "department": null,
+          "visibility": "public",
+          "question": "Lương được trả vào ngày nào?",
+          "answer": "Ngày 5 hằng tháng; trùng ngày nghỉ thì trả vào ngày làm việc liền trước.",
+          "evidence": "Lương được trả vào ngày 5 hằng tháng",
+          "section": "2. Lương và phúc lợi",
+          "page": null
+        },
+        {
+          "id": "cau-hoi-thuong-gap#2",
+          "doc_id": "cau-hoi-thuong-gap",
+          "department": null,
+          "visibility": "public",
+          "question": "Laptop hỏng thì làm sao?",
+          "answer": "Mang tới IT tầng 5, được cấp máy tạm trong ngày nếu sửa chữa quá 1 ngày.",
+          "evidence": "được cấp máy tạm trong ngày",
+          "section": "1. Tài khoản và IT",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-phan-loai-du-lieu",
+      "path": "docs/public/chinh-sach-phan-loai-du-lieu.pdf",
+      "title": "Chính sách phân loại và bảo vệ thông tin",
+      "department": null,
+      "visibility": "public",
+      "format": "pdf",
+      "issued": "2026-01-25",
+      "version": "1.3",
+      "owner": "Nhóm Security",
+      "sha256": "48c6f37fce15d745577b701b734e40048e3b688b9e6cf093435aabae27faf2c5",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Bốn mức phân loại",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Quy tắc chia sẻ",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Thiết bị",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Báo cáo sự cố bảo mật",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-phan-loai-du-lieu#1",
+          "doc_id": "chinh-sach-phan-loai-du-lieu",
+          "department": null,
+          "visibility": "public",
+          "question": "Công ty có mấy mức phân loại thông tin?",
+          "answer": "4 mức: Công khai, Nội bộ, Mật, Tuyệt mật.",
+          "evidence": "Bốn mức phân loại",
+          "section": "1. Bốn mức phân loại",
+          "page": 1
+        },
+        {
+          "id": "chinh-sach-phan-loai-du-lieu#2",
+          "doc_id": "chinh-sach-phan-loai-du-lieu",
+          "department": null,
+          "visibility": "public",
+          "question": "Mất laptop thì phải báo cho ai?",
+          "answer": "Báo về security@phuongnam-tech.example trong vòng 1 giờ.",
+          "evidence": "phải báo về security@phuongnam-tech.example trong vòng 1 giờ",
+          "section": "4. Báo cáo sự cố bảo mật",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "so-do-to-chuc",
+      "path": "docs/public/so-do-to-chuc.docx",
+      "title": "Sơ đồ tổ chức và ban lãnh đạo",
+      "department": null,
+      "visibility": "public",
+      "format": "docx",
+      "issued": "2026-07-01",
+      "version": "2026.2",
+      "owner": "Ban Truyền thông",
+      "sha256": "850e7aaf8c2a11ef2ee95559f7f944d6ad55c37f0fbc5262acaaa1041ffb6b9e",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Ban lãnh đạo",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Các khối",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Văn phòng",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "so-do-to-chuc#1",
+          "doc_id": "so-do-to-chuc",
+          "department": null,
+          "visibility": "public",
+          "question": "Giám đốc Tài chính của công ty là ai?",
+          "answer": "Bà Lê Thu Hà.",
+          "evidence": "| Giám đốc Tài chính (CFO) | Lê Thu Hà |",
+          "section": "1. Ban lãnh đạo",
+          "page": null
+        },
+        {
+          "id": "so-do-to-chuc#2",
+          "doc_id": "so-do-to-chuc",
+          "department": null,
+          "visibility": "public",
+          "question": "Ai phụ trách nhóm Platform?",
+          "answer": "Anh Hoàng Gia Bảo.",
+          "evidence": "Nhóm Platform do anh Hoàng Gia Bảo phụ trách",
+          "section": "3. Văn phòng",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "ban-tin-noi-bo-thang-11-2026",
+      "path": "docs/public/ban-tin-noi-bo-thang-11-2026.md",
+      "title": "Bản tin nội bộ tháng 11/2026",
+      "department": null,
+      "visibility": "public",
+      "format": "md",
+      "issued": "2026-11-03",
+      "version": "11/2026",
+      "owner": "Ban Truyền thông",
+      "sha256": "e1c562cb0fbcac7e344e02af0d140ec38a10a1dd2ce072a2abb0bfacbbd4d564",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Tin nổi bật",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Chào mừng thành viên mới",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Sự kiện sắp tới",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Góc ghi nhận",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "ban-tin-noi-bo-thang-11-2026#1",
+          "doc_id": "ban-tin-noi-bo-thang-11-2026",
+          "department": null,
+          "visibility": "public",
+          "question": "Tiệc cuối năm được tổ chức khi nào?",
+          "answer": "Thứ Sáu 15/01/2027 tại khách sạn Riverside.",
+          "evidence": "Tiệc cuối năm: Thứ Sáu 15/01/2027",
+          "section": "3. Sự kiện sắp tới",
+          "page": null
+        },
+        {
+          "id": "ban-tin-noi-bo-thang-11-2026#2",
+          "doc_id": "ban-tin-noi-bo-thang-11-2026",
+          "department": null,
+          "visibility": "public",
+          "question": "Bao nhiêu điểm bán đang dùng PNPay?",
+          "answer": "Hơn 4.500 điểm bán.",
+          "evidence": "hơn 4.500 điểm",
+          "section": "1. Tin nổi bật",
+          "page": null
+        }
+      ]
+    }
+  ]
+}

@@ -74,9 +74,21 @@ Nhân viên phải phản hồi tin nhắn Slack trực tiếp trong giờ làm 
 Thông báo toàn công ty được đăng tại kênh #thong-bao và bản tin nội bộ phát hành vào tuần đầu mỗi tháng.
 """,
         qa=[
-            ("Giờ làm việc chính thức của công ty là mấy giờ?", "Từ 8 giờ 30 đến 17 giờ 30, thứ Hai đến thứ Sáu, nghỉ trưa 12 giờ đến 13 giờ.", "Giờ làm việc chính thức từ 8 giờ 30 đến 17 giờ 30"),
-            ("Làm thêm giờ vào ngày lễ được tính bao nhiêu phần trăm lương?", "300% lương giờ.", "vào ngày lễ Tết tính 300% lương giờ"),
-            ("Giá trị cốt lõi của công ty gồm những gì?", "Chính trực, Khách hàng là trung tâm, Học hỏi liên tục và Cùng nhau thắng.", "Chính trực, Khách hàng là trung tâm, Học hỏi liên tục và Cùng nhau thắng"),
+            (
+                "Giờ làm việc chính thức của công ty là mấy giờ?",
+                "Từ 8 giờ 30 đến 17 giờ 30, thứ Hai đến thứ Sáu, nghỉ trưa 12 giờ đến 13 giờ.",
+                "Giờ làm việc chính thức từ 8 giờ 30 đến 17 giờ 30",
+            ),
+            (
+                "Làm thêm giờ vào ngày lễ được tính bao nhiêu phần trăm lương?",
+                "300% lương giờ.",
+                "vào ngày lễ Tết tính 300% lương giờ",
+            ),
+            (
+                "Giá trị cốt lõi của công ty gồm những gì?",
+                "Chính trực, Khách hàng là trung tâm, Học hỏi liên tục và Cùng nhau thắng.",
+                "Chính trực, Khách hàng là trung tâm, Học hỏi liên tục và Cùng nhau thắng",
+            ),
         ],
     ),
     DocSpec(
@@ -115,9 +127,21 @@ Kỳ nghỉ từ 3 ngày trở lên phải đăng ký trước ít nhất 2 tu�
 Trường hợp khẩn cấp, nhân viên báo quản lý qua điện thoại và bổ sung đơn trong vòng 2 ngày làm việc.
 """,
         qa=[
-            ("Nhân viên chính thức có bao nhiêu ngày phép năm?", "12 ngày phép năm có hưởng lương, cộng thêm 1 ngày sau mỗi 5 năm làm việc liên tục.", "được hưởng 12 ngày phép năm có hưởng lương"),
-            ("Phép năm chưa dùng hết có được chuyển sang năm sau không?", "Có, tối đa 5 ngày và phải dùng trước ngày 31/3 năm sau.", "phải được sử dụng trước ngày 31/3 của năm sau"),
-            ("Xin nghỉ 4 ngày thì phải đăng ký trước bao lâu?", "Ít nhất 2 tuần và được quản lý trực tiếp phê duyệt.", "phải đăng ký trước ít nhất 2 tuần"),
+            (
+                "Nhân viên chính thức có bao nhiêu ngày phép năm?",
+                "12 ngày phép năm có hưởng lương, cộng thêm 1 ngày sau mỗi 5 năm làm việc liên tục.",
+                "được hưởng 12 ngày phép năm có hưởng lương",
+            ),
+            (
+                "Phép năm chưa dùng hết có được chuyển sang năm sau không?",
+                "Có, tối đa 5 ngày và phải dùng trước ngày 31/3 năm sau.",
+                "phải được sử dụng trước ngày 31/3 của năm sau",
+            ),
+            (
+                "Xin nghỉ 4 ngày thì phải đăng ký trước bao lâu?",
+                "Ít nhất 2 tuần và được quản lý trực tiếp phê duyệt.",
+                "phải đăng ký trước ít nhất 2 tuần",
+            ),
         ],
     ),
     DocSpec(
@@ -155,9 +179,21 @@ Nhân viên giới thiệu ứng viên thành công nhận thưởng sau khi ứ
 Thưởng giới thiệu không áp dụng cho trưởng bộ phận tuyển dụng của chính vị trí đó và nhân viên phòng Nhân sự.
 """,
         qa=[
-            ("Thưởng giới thiệu ứng viên Senior là bao nhiêu?", "10.000.000 đồng, trả sau khi ứng viên hoàn thành thử việc.", "| Senior, Lead | 10.000.000 đồng |"),
-            ("Quy trình phỏng vấn gồm mấy vòng?", "4 vòng: sàng lọc hồ sơ, phỏng vấn điện thoại với HR, phỏng vấn chuyên môn, phỏng vấn văn hóa.", "Quy trình chuẩn gồm 4 vòng"),
-            ("Thời gian thử việc của vị trí quản lý là bao lâu?", "180 ngày.", "trừ vị trí quản lý là 180 ngày"),
+            (
+                "Thưởng giới thiệu ứng viên Senior là bao nhiêu?",
+                "10.000.000 đồng, trả sau khi ứng viên hoàn thành thử việc.",
+                "| Senior, Lead | 10.000.000 đồng |",
+            ),
+            (
+                "Quy trình phỏng vấn gồm mấy vòng?",
+                "4 vòng: sàng lọc hồ sơ, phỏng vấn điện thoại với HR, phỏng vấn chuyên môn, phỏng vấn văn hóa.",
+                "Quy trình chuẩn gồm 4 vòng",
+            ),
+            (
+                "Thời gian thử việc của vị trí quản lý là bao lâu?",
+                "180 ngày.",
+                "trừ vị trí quản lý là 180 ngày",
+            ),
         ],
     ),
     DocSpec(
@@ -189,9 +225,21 @@ Nhân viên muốn làm việc từ xa liên tục hơn 2 tuần (ví dụ về 
 Làm việc từ nước ngoài không được phép vì lý do bảo mật dữ liệu khách hàng.
 """,
         qa=[
-            ("Mỗi tuần được làm việc từ xa mấy ngày?", "Tối đa 2 ngày mỗi tuần; thứ Ba và thứ Năm bắt buộc có mặt tại văn phòng.", "làm việc từ xa tối đa 2 ngày mỗi tuần"),
-            ("Phụ cấp internet khi làm việc từ xa là bao nhiêu?", "300.000 đồng mỗi tháng.", "Phụ cấp internet: 300.000 đồng mỗi tháng"),
-            ("Có được làm việc từ nước ngoài không?", "Không, vì lý do bảo mật dữ liệu khách hàng.", "Làm việc từ nước ngoài không được phép"),
+            (
+                "Mỗi tuần được làm việc từ xa mấy ngày?",
+                "Tối đa 2 ngày mỗi tuần; thứ Ba và thứ Năm bắt buộc có mặt tại văn phòng.",
+                "làm việc từ xa tối đa 2 ngày mỗi tuần",
+            ),
+            (
+                "Phụ cấp internet khi làm việc từ xa là bao nhiêu?",
+                "300.000 đồng mỗi tháng.",
+                "Phụ cấp internet: 300.000 đồng mỗi tháng",
+            ),
+            (
+                "Có được làm việc từ nước ngoài không?",
+                "Không, vì lý do bảo mật dữ liệu khách hàng.",
+                "Làm việc từ nước ngoài không được phép",
+            ),
         ],
     ),
     DocSpec(
@@ -224,8 +272,16 @@ Kết quả thử việc được thông báo bằng văn bản ít nhất 3 ng�
 Nhân viên đạt thử việc được ký hợp đồng lao động chính thức thời hạn 12 tháng.
 """,
         qa=[
-            ("Nhân viên mới phải hoàn thành những khóa học bắt buộc nào?", "An toàn thông tin, Quy tắc ứng xử và Phòng chống quấy rối, trong vòng 5 ngày làm việc.", "An toàn thông tin, Quy tắc ứng xử và Phòng chống quấy rối"),
-            ("Buddy hỗ trợ nhân viên mới trong bao lâu?", "Trong 60 ngày đầu.", "để hỗ trợ trong 60 ngày đầu"),
+            (
+                "Nhân viên mới phải hoàn thành những khóa học bắt buộc nào?",
+                "An toàn thông tin, Quy tắc ứng xử và Phòng chống quấy rối, trong vòng 5 ngày làm việc.",
+                "An toàn thông tin, Quy tắc ứng xử và Phòng chống quấy rối",
+            ),
+            (
+                "Buddy hỗ trợ nhân viên mới trong bao lâu?",
+                "Trong 60 ngày đầu.",
+                "để hỗ trợ trong 60 ngày đầu",
+            ),
         ],
     ),
     DocSpec(
@@ -263,9 +319,21 @@ Nhân viên không đồng ý với kết quả có thể gửi khiếu nại t�
 Hội đồng gồm Giám đốc khối và Giám đốc Nhân sự xem xét và trả lời trong 15 ngày làm việc.
 """,
         qa=[
-            ("Đánh giá hiệu suất diễn ra mấy lần một năm?", "2 lần, vào tháng 6 và tháng 12.", "2 lần mỗi năm, vào tháng 6 và tháng 12"),
-            ("Nhân viên đạt mức 4 được tăng lương bao nhiêu?", "Từ 8% đến 11%.", "Mức 4: tăng lương từ 8% đến 11%."),
-            ("Nhận mức đánh giá 2 thì sao?", "Tham gia kế hoạch cải thiện hiệu suất (PIP) 60 ngày và không tăng lương trong kỳ.", "kế hoạch cải thiện hiệu suất (PIP) trong 60 ngày"),
+            (
+                "Đánh giá hiệu suất diễn ra mấy lần một năm?",
+                "2 lần, vào tháng 6 và tháng 12.",
+                "2 lần mỗi năm, vào tháng 6 và tháng 12",
+            ),
+            (
+                "Nhân viên đạt mức 4 được tăng lương bao nhiêu?",
+                "Từ 8% đến 11%.",
+                "Mức 4: tăng lương từ 8% đến 11%.",
+            ),
+            (
+                "Nhận mức đánh giá 2 thì sao?",
+                "Tham gia kế hoạch cải thiện hiệu suất (PIP) 60 ngày và không tăng lương trong kỳ.",
+                "kế hoạch cải thiện hiệu suất (PIP) trong 60 ngày",
+            ),
         ],
     ),
     DocSpec(
@@ -298,9 +366,21 @@ Mỗi nhóm có ngân sách teambuilding 300.000 đồng mỗi người mỗi qu
 Tiệc cuối năm (Year End Party) được tổ chức vào tuần thứ hai của tháng 1.
 """,
         qa=[
-            ("Hạn mức bảo hiểm nội trú là bao nhiêu?", "200 triệu đồng mỗi năm.", "Hạn mức nội trú 200 triệu đồng mỗi năm"),
-            ("Khám sức khỏe định kỳ vào tháng mấy?", "Tháng 9, có thể khám bù trong tháng 10.", "mỗi năm một lần vào tháng 9"),
-            ("Ngân sách teambuilding của mỗi nhóm là bao nhiêu?", "300.000 đồng mỗi người mỗi quý.", "ngân sách teambuilding 300.000 đồng mỗi người mỗi quý"),
+            (
+                "Hạn mức bảo hiểm nội trú là bao nhiêu?",
+                "200 triệu đồng mỗi năm.",
+                "Hạn mức nội trú 200 triệu đồng mỗi năm",
+            ),
+            (
+                "Khám sức khỏe định kỳ vào tháng mấy?",
+                "Tháng 9, có thể khám bù trong tháng 10.",
+                "mỗi năm một lần vào tháng 9",
+            ),
+            (
+                "Ngân sách teambuilding của mỗi nhóm là bao nhiêu?",
+                "300.000 đồng mỗi người mỗi quý.",
+                "ngân sách teambuilding 300.000 đồng mỗi người mỗi quý",
+            ),
         ],
     ),
     DocSpec(
@@ -330,8 +410,16 @@ Nếu nghỉ việc trước thời hạn cam kết, nhân viên hoàn trả chi
 - Thưởng 2.000.000 đồng khi đạt chứng chỉ AWS, Azure hoặc GCP cấp Associate trở lên.
 """,
         qa=[
-            ("Ngân sách đào tạo mỗi nhân viên là bao nhiêu một năm?", "8.000.000 đồng mỗi năm, không cộng dồn.", "ngân sách đào tạo 8.000.000 đồng mỗi năm"),
-            ("Khóa học trên 20 triệu thì phải cam kết gì?", "Cam kết làm việc tối thiểu 12 tháng sau khi hoàn thành, nghỉ sớm phải hoàn trả theo tỷ lệ.", "cam kết làm việc tối thiểu 12 tháng"),
+            (
+                "Ngân sách đào tạo mỗi nhân viên là bao nhiêu một năm?",
+                "8.000.000 đồng mỗi năm, không cộng dồn.",
+                "ngân sách đào tạo 8.000.000 đồng mỗi năm",
+            ),
+            (
+                "Khóa học trên 20 triệu thì phải cam kết gì?",
+                "Cam kết làm việc tối thiểu 12 tháng sau khi hoàn thành, nghỉ sớm phải hoàn trả theo tỷ lệ.",
+                "cam kết làm việc tối thiểu 12 tháng",
+            ),
         ],
     ),
     DocSpec(
@@ -363,8 +451,16 @@ Lương, phép năm chưa dùng và các khoản khác được thanh toán tron
 Sổ bảo hiểm xã hội được chốt và trả lại cho nhân viên trong vòng 30 ngày.
 """,
         qa=[
-            ("Nghỉ việc với hợp đồng không xác định thời hạn phải báo trước bao lâu?", "Ít nhất 45 ngày.", "Hợp đồng không xác định thời hạn: báo trước ít nhất 45 ngày"),
-            ("Sau khi nghỉ việc bao lâu thì nhận được lương quyết toán?", "Trong vòng 14 ngày kể từ ngày nghỉ việc.", "được thanh toán trong vòng 14 ngày kể từ ngày nghỉ việc"),
+            (
+                "Nghỉ việc với hợp đồng không xác định thời hạn phải báo trước bao lâu?",
+                "Ít nhất 45 ngày.",
+                "Hợp đồng không xác định thời hạn: báo trước ít nhất 45 ngày",
+            ),
+            (
+                "Sau khi nghỉ việc bao lâu thì nhận được lương quyết toán?",
+                "Trong vòng 14 ngày kể từ ngày nghỉ việc.",
+                "được thanh toán trong vòng 14 ngày kể từ ngày nghỉ việc",
+            ),
         ],
     ),
     DocSpec(
@@ -396,8 +492,16 @@ Khối Vận hành (Nhân sự, Tài chính, Hành chính) áp dụng hệ số 
 Quỹ tăng lương năm 2026 được phê duyệt ở mức 7% tổng quỹ lương.
 """,
         qa=[
-            ("Khung lương Senior (L4) khối Kỹ thuật là bao nhiêu?", "Từ 33.000.000 đến 50.000.000 đồng/tháng, điểm giữa 42.000.000.", "| L4 - Senior | 33.000.000 | 42.000.000 | 50.000.000 |"),
-            ("Quỹ tăng lương năm 2026 là bao nhiêu?", "7% tổng quỹ lương.", "Quỹ tăng lương năm 2026 được phê duyệt ở mức 7% tổng quỹ lương"),
+            (
+                "Khung lương Senior (L4) khối Kỹ thuật là bao nhiêu?",
+                "Từ 33.000.000 đến 50.000.000 đồng/tháng, điểm giữa 42.000.000.",
+                "| L4 - Senior | 33.000.000 | 42.000.000 | 50.000.000 |",
+            ),
+            (
+                "Quỹ tăng lương năm 2026 là bao nhiêu?",
+                "7% tổng quỹ lương.",
+                "Quỹ tăng lương năm 2026 được phê duyệt ở mức 7% tổng quỹ lương",
+            ),
         ],
     ),
     DocSpec(
@@ -427,8 +531,16 @@ Hình thức kỷ luật gồm khiển trách, kéo dài thời hạn nâng lư�
 Hành vi trả đũa người báo cáo bị coi là vi phạm nghiêm trọng.
 """,
         qa=[
-            ("Có được nhận quà từ đối tác không?", "Không nhận quà trên 1.000.000 đồng; quà vượt mức phải báo cáo và nộp lại cho Hành chính.", "có giá trị trên 1.000.000 đồng"),
-            ("Báo cáo quấy rối thì bao lâu được phản hồi?", "Ban Đạo đức phản hồi trong 2 ngày làm việc và hoàn tất điều tra trong 30 ngày.", "phản hồi trong vòng 2 ngày làm việc, hoàn tất điều tra trong vòng 30 ngày"),
+            (
+                "Có được nhận quà từ đối tác không?",
+                "Không nhận quà trên 1.000.000 đồng; quà vượt mức phải báo cáo và nộp lại cho Hành chính.",
+                "có giá trị trên 1.000.000 đồng",
+            ),
+            (
+                "Báo cáo quấy rối thì bao lâu được phản hồi?",
+                "Ban Đạo đức phản hồi trong 2 ngày làm việc và hoàn tất điều tra trong 30 ngày.",
+                "phản hồi trong vòng 2 ngày làm việc, hoàn tất điều tra trong vòng 30 ngày",
+            ),
         ],
     ),
     # ------------------------------------------------------------- Finance
@@ -464,9 +576,21 @@ Tiền hoàn ứng được chuyển khoản vào tài khoản lương hai lần
 Nếu ngày thanh toán trùng ngày nghỉ, việc thanh toán được thực hiện vào ngày làm việc liền trước.
 """,
         qa=[
-            ("Hạn nộp đề nghị hoàn ứng chi phí là bao lâu?", "Trong vòng 30 ngày kể từ ngày phát sinh chi phí.", "trong vòng 30 ngày kể từ ngày phát sinh chi phí"),
-            ("Ai phê duyệt khoản hoàn ứng 12 triệu đồng?", "Trưởng phòng (khoản từ 5 đến 20 triệu đồng).", "| Từ 5.000.000 đến 20.000.000 đồng | Trưởng phòng |"),
-            ("Khi nào nhận được tiền hoàn ứng?", "Chuyển khoản hai lần mỗi tháng, ngày 15 và ngày cuối tháng.", "vào ngày 15 và ngày cuối tháng"),
+            (
+                "Hạn nộp đề nghị hoàn ứng chi phí là bao lâu?",
+                "Trong vòng 30 ngày kể từ ngày phát sinh chi phí.",
+                "trong vòng 30 ngày kể từ ngày phát sinh chi phí",
+            ),
+            (
+                "Ai phê duyệt khoản hoàn ứng 12 triệu đồng?",
+                "Trưởng phòng (khoản từ 5 đến 20 triệu đồng).",
+                "| Từ 5.000.000 đến 20.000.000 đồng | Trưởng phòng |",
+            ),
+            (
+                "Khi nào nhận được tiền hoàn ứng?",
+                "Chuyển khoản hai lần mỗi tháng, ngày 15 và ngày cuối tháng.",
+                "vào ngày 15 và ngày cuối tháng",
+            ),
         ],
     ),
     DocSpec(
@@ -503,9 +627,21 @@ Chuyến bay có thời gian bay trên 6 giờ được đặt hạng phổ thô
 Đi taxi hoặc xe công nghệ từ sân bay về khách sạn được hoàn ứng theo thực tế, có hóa đơn.
 """,
         qa=[
-            ("Phụ cấp lưu trú công tác trong nước là bao nhiêu?", "400.000 đồng mỗi ngày.", "| Trong nước | 400.000 đồng |"),
-            ("Trần tiền khách sạn khi công tác Hà Nội là bao nhiêu?", "Tối đa 1.200.000 đồng mỗi đêm.", "Hà Nội và TP. Hồ Chí Minh: tối đa 1.200.000 đồng mỗi đêm"),
-            ("Bay đi châu Âu có được ngồi premium economy không?", "Có, chuyến bay trên 6 giờ được đặt hạng phổ thông đặc biệt.", "Chuyến bay có thời gian bay trên 6 giờ"),
+            (
+                "Phụ cấp lưu trú công tác trong nước là bao nhiêu?",
+                "400.000 đồng mỗi ngày.",
+                "| Trong nước | 400.000 đồng |",
+            ),
+            (
+                "Trần tiền khách sạn khi công tác Hà Nội là bao nhiêu?",
+                "Tối đa 1.200.000 đồng mỗi đêm.",
+                "Hà Nội và TP. Hồ Chí Minh: tối đa 1.200.000 đồng mỗi đêm",
+            ),
+            (
+                "Bay đi châu Âu có được ngồi premium economy không?",
+                "Có, chuyến bay trên 6 giờ được đặt hạng phổ thông đặc biệt.",
+                "Chuyến bay có thời gian bay trên 6 giờ",
+            ),
         ],
     ),
     DocSpec(
@@ -535,8 +671,16 @@ Bộ phận sử dụng ký biên bản nghiệm thu trong vòng 5 ngày làm vi
 Thiết bị CNTT phải được bộ phận IT kiểm tra và dán mã tài sản trước khi bàn giao.
 """,
         qa=[
-            ("Mua thiết bị 50 triệu cần bao nhiêu báo giá?", "Tối thiểu 3 báo giá từ các nhà cung cấp khác nhau.", "tối thiểu 3 báo giá từ các nhà cung cấp khác nhau"),
-            ("Không có PO thì có được thanh toán không?", "Không, không có đơn đặt hàng (PO) thì không được thanh toán.", "không có PO thì không được thanh toán"),
+            (
+                "Mua thiết bị 50 triệu cần bao nhiêu báo giá?",
+                "Tối thiểu 3 báo giá từ các nhà cung cấp khác nhau.",
+                "tối thiểu 3 báo giá từ các nhà cung cấp khác nhau",
+            ),
+            (
+                "Không có PO thì có được thanh toán không?",
+                "Không, không có đơn đặt hàng (PO) thì không được thanh toán.",
+                "không có PO thì không được thanh toán",
+            ),
         ],
     ),
     DocSpec(
@@ -570,9 +714,21 @@ Tiền và tương đương tiền cuối quý đạt 31,5 tỷ đồng; công n
 Ban lãnh đạo dự kiến doanh thu cả năm 2026 đạt 190 tỷ đồng.
 """,
         qa=[
-            ("Doanh thu quý 3/2026 là bao nhiêu?", "48,6 tỷ đồng, tăng 18% so với cùng kỳ.", "Doanh thu quý 3/2026 đạt 48,6 tỷ đồng"),
-            ("Mảng nào tăng trưởng nhanh nhất trong quý 3?", "Nền tảng thanh toán PNPay, tăng 41%.", "| Nền tảng thanh toán PNPay | 14,8 | 41% |"),
-            ("Chi phí cloud quý 3 vượt ngân sách bao nhiêu?", "Vượt 8%, tổng 2,3 tỷ đồng.", "vượt ngân sách quý 8%"),
+            (
+                "Doanh thu quý 3/2026 là bao nhiêu?",
+                "48,6 tỷ đồng, tăng 18% so với cùng kỳ.",
+                "Doanh thu quý 3/2026 đạt 48,6 tỷ đồng",
+            ),
+            (
+                "Mảng nào tăng trưởng nhanh nhất trong quý 3?",
+                "Nền tảng thanh toán PNPay, tăng 41%.",
+                "| Nền tảng thanh toán PNPay | 14,8 | 41% |",
+            ),
+            (
+                "Chi phí cloud quý 3 vượt ngân sách bao nhiêu?",
+                "Vượt 8%, tổng 2,3 tỷ đồng.",
+                "vượt ngân sách quý 8%",
+            ),
         ],
     ),
     DocSpec(
@@ -606,8 +762,16 @@ Các bộ phận nộp đề xuất điều chỉnh ngân sách trước ngày 1
 Điều chỉnh vượt 10% ngân sách của một hạng mục cần Hội đồng quản trị phê duyệt.
 """,
         qa=[
-            ("Mục tiêu doanh thu năm 2027 là bao nhiêu?", "235 tỷ đồng.", "Mục tiêu doanh thu năm 2027 là 235 tỷ đồng"),
-            ("Ngân sách hạ tầng đám mây năm 2027 là bao nhiêu?", "11 tỷ đồng.", "| Hạ tầng đám mây | 11 |"),
+            (
+                "Mục tiêu doanh thu năm 2027 là bao nhiêu?",
+                "235 tỷ đồng.",
+                "Mục tiêu doanh thu năm 2027 là 235 tỷ đồng",
+            ),
+            (
+                "Ngân sách hạ tầng đám mây năm 2027 là bao nhiêu?",
+                "11 tỷ đồng.",
+                "| Hạ tầng đám mây | 11 |",
+            ),
         ],
     ),
     DocSpec(
@@ -637,8 +801,16 @@ Thiếu một trong ba chứng từ trên, hồ sơ bị trả lại cho bộ ph
 Tạm ứng tối đa 30% giá trị hợp đồng, yêu cầu bảo lãnh ngân hàng với hợp đồng trên 500 triệu đồng.
 """,
         qa=[
-            ("Công ty thanh toán cho nhà cung cấp vào ngày nào?", "Thứ Năm hằng tuần; hồ sơ phải nhận trước 12 giờ thứ Ba.", "vào thứ Năm hằng tuần"),
-            ("Điều khoản thanh toán mặc định là gì?", "Net 30, trong vòng 30 ngày kể từ ngày nhận hóa đơn hợp lệ.", "Điều khoản thanh toán mặc định là Net 30"),
+            (
+                "Công ty thanh toán cho nhà cung cấp vào ngày nào?",
+                "Thứ Năm hằng tuần; hồ sơ phải nhận trước 12 giờ thứ Ba.",
+                "vào thứ Năm hằng tuần",
+            ),
+            (
+                "Điều khoản thanh toán mặc định là gì?",
+                "Net 30, trong vòng 30 ngày kể từ ngày nhận hóa đơn hợp lệ.",
+                "Điều khoản thanh toán mặc định là Net 30",
+            ),
         ],
     ),
     DocSpec(
@@ -670,8 +842,16 @@ Tài sản mất hoặc hư hỏng do lỗi cá nhân, nhân viên bồi thườ
 Laptop hết khấu hao được ưu tiên bán lại cho nhân viên đang sử dụng với giá 10% nguyên giá, sau khi IT xóa dữ liệu.
 """,
         qa=[
-            ("Laptop được khấu hao trong bao lâu?", "3 năm.", "| Laptop, máy tính để bàn | 3 năm |"),
-            ("Laptop hết khấu hao được xử lý thế nào?", "Ưu tiên bán lại cho nhân viên đang dùng với giá 10% nguyên giá sau khi IT xóa dữ liệu.", "với giá 10% nguyên giá"),
+            (
+                "Laptop được khấu hao trong bao lâu?",
+                "3 năm.",
+                "| Laptop, máy tính để bàn | 3 năm |",
+            ),
+            (
+                "Laptop hết khấu hao được xử lý thế nào?",
+                "Ưu tiên bán lại cho nhân viên đang dùng với giá 10% nguyên giá sau khi IT xóa dữ liệu.",
+                "với giá 10% nguyên giá",
+            ),
         ],
     ),
     DocSpec(
@@ -699,8 +879,16 @@ Các bộ phận gửi hóa đơn và đề nghị thanh toán của tháng trư
 Chi phí phát sinh sau ngày khóa sổ được ghi nhận vào kỳ kế tiếp.
 """,
         qa=[
-            ("Sổ kế toán tháng được khóa khi nào?", "Chậm nhất ngày làm việc thứ 5 của tháng kế tiếp.", "chậm nhất vào ngày làm việc thứ 5 của tháng kế tiếp"),
-            ("Các bộ phận phải gửi hóa đơn trước ngày nào?", "Trước ngày 25 của tháng.", "trước ngày 25 để được ghi nhận đúng kỳ"),
+            (
+                "Sổ kế toán tháng được khóa khi nào?",
+                "Chậm nhất ngày làm việc thứ 5 của tháng kế tiếp.",
+                "chậm nhất vào ngày làm việc thứ 5 của tháng kế tiếp",
+            ),
+            (
+                "Các bộ phận phải gửi hóa đơn trước ngày nào?",
+                "Trước ngày 25 của tháng.",
+                "trước ngày 25 để được ghi nhận đúng kỳ",
+            ),
         ],
     ),
     DocSpec(
@@ -727,8 +915,16 @@ Hóa đơn sai thông tin phải được người bán điều chỉnh hoặc t
 Hóa đơn phải được gửi về email nhận hóa đơn trong vòng 5 ngày kể từ ngày mua hàng.
 """,
         qa=[
-            ("Mã số thuế của công ty để xuất hóa đơn là gì?", "0319990001.", "Mã số thuế: 0319990001"),
-            ("Hóa đơn gửi về email nào?", "invoice@phuongnam-tech.example.", "invoice@phuongnam-tech.example"),
+            (
+                "Mã số thuế của công ty để xuất hóa đơn là gì?",
+                "0319990001.",
+                "Mã số thuế: 0319990001",
+            ),
+            (
+                "Hóa đơn gửi về email nào?",
+                "invoice@phuongnam-tech.example.",
+                "invoice@phuongnam-tech.example",
+            ),
         ],
     ),
     DocSpec(
@@ -757,8 +953,16 @@ Nếu chi tiêu thực tế thấp hơn số tạm ứng, nhân viên hoàn tr�
 Nếu chi tiêu thực tế cao hơn, phần chênh lệch được hoàn ứng theo Quy trình hoàn ứng chi phí.
 """,
         qa=[
-            ("Mỗi lần được tạm ứng tối đa bao nhiêu?", "20.000.000 đồng; trên mức này cần CFO phê duyệt.", "Mỗi lần tạm ứng tối đa 20.000.000 đồng"),
-            ("Tạm ứng công tác phải quyết toán trong bao lâu?", "Trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác.", "trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác"),
+            (
+                "Mỗi lần được tạm ứng tối đa bao nhiêu?",
+                "20.000.000 đồng; trên mức này cần CFO phê duyệt.",
+                "Mỗi lần tạm ứng tối đa 20.000.000 đồng",
+            ),
+            (
+                "Tạm ứng công tác phải quyết toán trong bao lâu?",
+                "Trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác.",
+                "trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác",
+            ),
         ],
     ),
     DocSpec(
@@ -791,8 +995,16 @@ Nhật ký (log) được lưu 1 năm trong khi chính sách chỉ yêu cầu 90
 Mục tiêu giảm 15% chi phí hằng tháng từ quý 1/2027 bằng cách tắt staging ngoài giờ, mua Savings Plans 1 năm và giảm thời gian lưu log về 90 ngày.
 """,
         qa=[
-            ("Mục tiêu giảm chi phí cloud năm 2027 là bao nhiêu?", "Giảm 15% chi phí hằng tháng từ quý 1/2027.", "Mục tiêu giảm 15% chi phí hằng tháng"),
-            ("Vì sao chi phí cloud vượt ngân sách?", "Staging PNPay chạy 24/7 (lãng phí khoảng 95 triệu/tháng) và log lưu 1 năm thay vì 90 ngày.", "Môi trường staging của PNPay chạy 24/7"),
+            (
+                "Mục tiêu giảm chi phí cloud năm 2027 là bao nhiêu?",
+                "Giảm 15% chi phí hằng tháng từ quý 1/2027.",
+                "Mục tiêu giảm 15% chi phí hằng tháng",
+            ),
+            (
+                "Vì sao chi phí cloud vượt ngân sách?",
+                "Staging PNPay chạy 24/7 (lãng phí khoảng 95 triệu/tháng) và log lưu 1 năm thay vì 90 ngày.",
+                "Môi trường staging của PNPay chạy 24/7",
+            ),
         ],
     ),
     # --------------------------------------------------------- Engineering
@@ -825,8 +1037,16 @@ PR không có phản hồi sau 2 ngày làm việc được báo lên kênh #eng
 - Đặt tên rõ ràng, có log và xử lý lỗi phù hợp.
 """,
         qa=[
-            ("Một PR cần bao nhiêu approval?", "Tối thiểu 2 approval, ít nhất 1 người thuộc CODEOWNERS; thay đổi thanh toán hoặc bảo mật cần thêm 1 approval từ Security.", "PR cần tối thiểu 2 approval"),
-            ("Người review phải phản hồi PR trong bao lâu?", "Trong vòng 1 ngày làm việc.", "phản hồi PR trong vòng 1 ngày làm việc"),
+            (
+                "Một PR cần bao nhiêu approval?",
+                "Tối thiểu 2 approval, ít nhất 1 người thuộc CODEOWNERS; thay đổi thanh toán hoặc bảo mật cần thêm 1 approval từ Security.",
+                "PR cần tối thiểu 2 approval",
+            ),
+            (
+                "Người review phải phản hồi PR trong bao lâu?",
+                "Trong vòng 1 ngày làm việc.",
+                "phản hồi PR trong vòng 1 ngày làm việc",
+            ),
             ("Độ phủ test tối thiểu cho mã mới là bao nhiêu?", "80%.", "không thấp hơn 80%"),
         ],
     ),
@@ -860,9 +1080,21 @@ Hotfix ngoài khung giờ cần phê duyệt của người trực on-call và t
 Mọi hotfix phải có ticket sự cố liên kết và được review lại trong buổi họp kỹ thuật kế tiếp.
 """,
         qa=[
-            ("Được deploy production vào những ngày nào?", "Thứ Ba và thứ Năm, từ 14 giờ đến 16 giờ.", "vào thứ Ba và thứ Năm, từ 14 giờ đến 16 giờ"),
-            ("Code freeze cuối năm kéo dài từ khi nào đến khi nào?", "Từ ngày 20/12 đến ngày 3/1 năm sau.", "từ ngày 20/12 đến ngày 3/1 năm sau"),
-            ("Khi nào canary tự động rollback?", "Khi tỷ lệ lỗi 5xx vượt 1% hoặc p95 tăng quá 20% so với bản cũ.", "Nếu tỷ lệ lỗi 5xx vượt 1%"),
+            (
+                "Được deploy production vào những ngày nào?",
+                "Thứ Ba và thứ Năm, từ 14 giờ đến 16 giờ.",
+                "vào thứ Ba và thứ Năm, từ 14 giờ đến 16 giờ",
+            ),
+            (
+                "Code freeze cuối năm kéo dài từ khi nào đến khi nào?",
+                "Từ ngày 20/12 đến ngày 3/1 năm sau.",
+                "từ ngày 20/12 đến ngày 3/1 năm sau",
+            ),
+            (
+                "Khi nào canary tự động rollback?",
+                "Khi tỷ lệ lỗi 5xx vượt 1% hoặc p95 tăng quá 20% so với bản cũ.",
+                "Nếu tỷ lệ lỗi 5xx vượt 1%",
+            ),
         ],
     ),
     DocSpec(
@@ -893,8 +1125,16 @@ Postmortem hoàn thành trong vòng 5 ngày làm việc sau khi sự cố đư�
 Các hành động khắc phục được tạo ticket và theo dõi trong cuộc họp vận hành hằng tuần.
 """,
         qa=[
-            ("Sự cố SEV1 phải phản hồi trong bao lâu?", "15 phút.", "| SEV1 | Dịch vụ chính ngừng hoạt động hoặc rò rỉ dữ liệu | 15 phút |"),
-            ("Postmortem phải hoàn thành trong bao lâu?", "Trong vòng 5 ngày làm việc sau khi sự cố được khắc phục.", "Postmortem hoàn thành trong vòng 5 ngày làm việc"),
+            (
+                "Sự cố SEV1 phải phản hồi trong bao lâu?",
+                "15 phút.",
+                "| SEV1 | Dịch vụ chính ngừng hoạt động hoặc rò rỉ dữ liệu | 15 phút |",
+            ),
+            (
+                "Postmortem phải hoàn thành trong bao lâu?",
+                "Trong vòng 5 ngày làm việc sau khi sự cố được khắc phục.",
+                "Postmortem hoàn thành trong vòng 5 ngày làm việc",
+            ),
         ],
     ),
     DocSpec(
@@ -925,9 +1165,21 @@ Hệ thống chạy trên 3 vùng sẵn sàng (availability zone), cơ sở dữ
 Mục tiêu khả dụng của PNPay là 99,95% mỗi tháng.
 """,
         qa=[
-            ("PNPay xử lý bao nhiêu giao dịch mỗi ngày?", "Trung bình 1,2 triệu giao dịch mỗi ngày, đỉnh 450 giao dịch mỗi giây.", "1,2 triệu giao dịch mỗi ngày"),
-            ("PNPay có lưu dữ liệu thẻ không?", "Không; tokenization do cổng thanh toán đối tác đảm nhiệm.", "Dữ liệu thẻ không được lưu trên hệ thống PNPay"),
-            ("Mục tiêu khả dụng của PNPay là bao nhiêu?", "99,95% mỗi tháng.", "Mục tiêu khả dụng của PNPay là 99,95% mỗi tháng"),
+            (
+                "PNPay xử lý bao nhiêu giao dịch mỗi ngày?",
+                "Trung bình 1,2 triệu giao dịch mỗi ngày, đỉnh 450 giao dịch mỗi giây.",
+                "1,2 triệu giao dịch mỗi ngày",
+            ),
+            (
+                "PNPay có lưu dữ liệu thẻ không?",
+                "Không; tokenization do cổng thanh toán đối tác đảm nhiệm.",
+                "Dữ liệu thẻ không được lưu trên hệ thống PNPay",
+            ),
+            (
+                "Mục tiêu khả dụng của PNPay là bao nhiêu?",
+                "99,95% mỗi tháng.",
+                "Mục tiêu khả dụng của PNPay là 99,95% mỗi tháng",
+            ),
         ],
     ),
     DocSpec(
@@ -957,9 +1209,21 @@ Lỗ hổng mức Critical phải được vá trong 7 ngày, mức High trong 3
 Không dùng dữ liệu khách hàng thật trên môi trường dev hoặc staging; dùng dữ liệu đã ẩn danh hóa.
 """,
         qa=[
-            ("Secret production phải rotate bao lâu một lần?", "Tối thiểu 90 ngày một lần.", "tối thiểu 90 ngày một lần"),
-            ("Lỗ hổng mức Critical phải được vá trong bao lâu?", "Trong 7 ngày.", "Lỗ hổng mức Critical phải được vá trong 7 ngày"),
-            ("Quyền truy cập production được cấp tối đa bao lâu?", "Theo yêu cầu (just-in-time), tối đa 8 giờ mỗi lần.", "tối đa 8 giờ mỗi lần"),
+            (
+                "Secret production phải rotate bao lâu một lần?",
+                "Tối thiểu 90 ngày một lần.",
+                "tối thiểu 90 ngày một lần",
+            ),
+            (
+                "Lỗ hổng mức Critical phải được vá trong bao lâu?",
+                "Trong 7 ngày.",
+                "Lỗ hổng mức Critical phải được vá trong 7 ngày",
+            ),
+            (
+                "Quyền truy cập production được cấp tối đa bao lâu?",
+                "Theo yêu cầu (just-in-time), tối đa 8 giờ mỗi lần.",
+                "tối đa 8 giờ mỗi lần",
+            ),
         ],
     ),
     DocSpec(
@@ -989,7 +1253,11 @@ PR được gộp bằng squash merge để lịch sử main gọn gàng.
 Phiên bản phát hành được gắn tag theo Semantic Versioning, ví dụ v2.14.0.
 """,
         qa=[
-            ("Nhánh tính năng được sống tối đa bao lâu?", "Không quá 3 ngày; tính năng lớn ẩn sau feature flag.", "Nhánh tính năng sống không quá 3 ngày"),
+            (
+                "Nhánh tính năng được sống tối đa bao lâu?",
+                "Không quá 3 ngày; tính năng lớn ẩn sau feature flag.",
+                "Nhánh tính năng sống không quá 3 ngày",
+            ),
             ("PR được gộp theo cách nào?", "Squash merge.", "PR được gộp bằng squash merge"),
         ],
     ),
@@ -1019,8 +1287,16 @@ Tài liệu kỹ thuật tập trung tại Confluence không gian ENG.
 Kỹ sư mới tham gia lịch on-call ở vai trò quan sát (shadow) sau 3 tháng, và trực chính sau 6 tháng.
 """,
         qa=[
-            ("Khi nào kỹ sư mới được cấp quyền production?", "Sau khi hết thử việc và hoàn thành khóa Security Awareness.", "chỉ cấp sau khi hết thử việc và hoàn thành khóa Security Awareness"),
-            ("Bao lâu thì kỹ sư mới phải trực on-call chính?", "Sau 6 tháng (shadow sau 3 tháng).", "trực chính sau 6 tháng"),
+            (
+                "Khi nào kỹ sư mới được cấp quyền production?",
+                "Sau khi hết thử việc và hoàn thành khóa Security Awareness.",
+                "chỉ cấp sau khi hết thử việc và hoàn thành khóa Security Awareness",
+            ),
+            (
+                "Bao lâu thì kỹ sư mới phải trực on-call chính?",
+                "Sau 6 tháng (shadow sau 3 tháng).",
+                "trực chính sau 6 tháng",
+            ),
         ],
     ),
     DocSpec(
@@ -1050,9 +1326,21 @@ Người trực không uống rượu bia và luôn mang theo laptop có kết n
 Cuối ca, người trực ghi chú bàn giao gồm sự cố đang mở và cảnh báo cần theo dõi trên kênh #oncall-handover.
 """,
         qa=[
-            ("Phụ cấp trực on-call chính là bao nhiêu?", "1.500.000 đồng mỗi tuần, thêm 300.000 đồng mỗi sự cố xử lý ngoài giờ.", "1.500.000 đồng mỗi tuần trực chính"),
-            ("Người trực phải xác nhận cảnh báo trong bao lâu?", "Trong vòng 5 phút với cảnh báo mức cao.", "trong vòng 5 phút với cảnh báo mức cao"),
-            ("Xử lý sự cố lúc nửa đêm có được nghỉ bù không?", "Có, xử lý sau 22 giờ được nghỉ bù nửa ngày vào ngày làm việc kế tiếp.", "được nghỉ bù nửa ngày"),
+            (
+                "Phụ cấp trực on-call chính là bao nhiêu?",
+                "1.500.000 đồng mỗi tuần, thêm 300.000 đồng mỗi sự cố xử lý ngoài giờ.",
+                "1.500.000 đồng mỗi tuần trực chính",
+            ),
+            (
+                "Người trực phải xác nhận cảnh báo trong bao lâu?",
+                "Trong vòng 5 phút với cảnh báo mức cao.",
+                "trong vòng 5 phút với cảnh báo mức cao",
+            ),
+            (
+                "Xử lý sự cố lúc nửa đêm có được nghỉ bù không?",
+                "Có, xử lý sau 22 giờ được nghỉ bù nửa ngày vào ngày làm việc kế tiếp.",
+                "được nghỉ bù nửa ngày",
+            ),
         ],
     ),
     DocSpec(
@@ -1081,8 +1369,16 @@ Lỗi xác thực trả mã 401, thiếu quyền trả 403, vượt giới hạn
 Giới hạn mặc định là 100 yêu cầu mỗi phút cho mỗi khóa API; đối tác doanh nghiệp được nâng lên 1.000 yêu cầu mỗi phút.
 """,
         qa=[
-            ("Giới hạn tốc độ mặc định của API là bao nhiêu?", "100 yêu cầu mỗi phút cho mỗi khóa API, đối tác doanh nghiệp 1.000.", "100 yêu cầu mỗi phút cho mỗi khóa API"),
-            ("Phiên bản API cũ được duy trì bao lâu?", "Tối thiểu 6 tháng sau khi phiên bản mới phát hành.", "duy trì tối thiểu 6 tháng"),
+            (
+                "Giới hạn tốc độ mặc định của API là bao nhiêu?",
+                "100 yêu cầu mỗi phút cho mỗi khóa API, đối tác doanh nghiệp 1.000.",
+                "100 yêu cầu mỗi phút cho mỗi khóa API",
+            ),
+            (
+                "Phiên bản API cũ được duy trì bao lâu?",
+                "Tối thiểu 6 tháng sau khi phiên bản mới phát hành.",
+                "duy trì tối thiểu 6 tháng",
+            ),
         ],
     ),
     DocSpec(
@@ -1113,8 +1409,16 @@ Việc phát hành tính năng chỉ được mở lại khi trưởng nhóm SRE
 Nếu PNPay API không đạt SLA 99,9% trong tháng, khách hàng được giảm 10% phí dịch vụ của tháng đó.
 """,
         qa=[
-            ("SLO độ trễ p95 của PNPay API là bao nhiêu?", "300 ms.", "| PNPay API | 99,9% | 99,95% | 300 ms |"),
-            ("Khi hết error budget thì nhóm phải làm gì?", "Dừng phát hành tính năng mới, ưu tiên ổn định hệ thống cho tới khi trưởng nhóm SRE xác nhận.", "nhóm dừng phát hành tính năng mới"),
+            (
+                "SLO độ trễ p95 của PNPay API là bao nhiêu?",
+                "300 ms.",
+                "| PNPay API | 99,9% | 99,95% | 300 ms |",
+            ),
+            (
+                "Khi hết error budget thì nhóm phải làm gì?",
+                "Dừng phát hành tính năng mới, ưu tiên ổn định hệ thống cho tới khi trưởng nhóm SRE xác nhận.",
+                "nhóm dừng phát hành tính năng mới",
+            ),
         ],
     ),
     DocSpec(
@@ -1143,9 +1447,21 @@ Lần diễn tập quý 3/2026 khôi phục cơ sở dữ liệu sổ cái mất
 Bản sao lưu được mã hóa bằng khóa KMS riêng, chỉ nhóm Platform có quyền giải mã.
 """,
         qa=[
-            ("RPO và RTO của hệ thống cấp 1 là bao nhiêu?", "RPO 15 phút và RTO 4 giờ.", "RPO là 15 phút và mục tiêu thời gian khôi phục RTO là 4 giờ"),
-            ("Bản sao lưu cơ sở dữ liệu được giữ bao lâu?", "35 ngày; bản cuối tháng giữ 1 năm.", "Bản sao lưu được giữ 35 ngày"),
-            ("Diễn tập khôi phục quý 3/2026 mất bao lâu?", "2 giờ 40 phút để khôi phục cơ sở dữ liệu sổ cái.", "mất 2 giờ 40 phút"),
+            (
+                "RPO và RTO của hệ thống cấp 1 là bao nhiêu?",
+                "RPO 15 phút và RTO 4 giờ.",
+                "RPO là 15 phút và mục tiêu thời gian khôi phục RTO là 4 giờ",
+            ),
+            (
+                "Bản sao lưu cơ sở dữ liệu được giữ bao lâu?",
+                "35 ngày; bản cuối tháng giữ 1 năm.",
+                "Bản sao lưu được giữ 35 ngày",
+            ),
+            (
+                "Diễn tập khôi phục quý 3/2026 mất bao lâu?",
+                "2 giờ 40 phút để khôi phục cơ sở dữ liệu sổ cái.",
+                "mất 2 giờ 40 phút",
+            ),
         ],
     ),
     # -------------------------------------------------------------- Public
@@ -1175,8 +1491,16 @@ Trụ sở chính đặt tại Tầng 5, Tòa nhà Sông Sài Gòn, Quận 7, TP
 Tầm nhìn đến năm 2030 là trở thành công ty công nghệ tài chính hàng đầu cho ngành bán lẻ Đông Nam Á.
 """,
         qa=[
-            ("Công ty được thành lập năm nào?", "Năm 2016 tại TP. Hồ Chí Minh.", "được thành lập năm 2016"),
-            ("Công ty có bao nhiêu nhân viên?", "Khoảng 320 nhân viên, trong đó 210 người thuộc khối Kỹ thuật.", "khoảng 320 nhân viên"),
+            (
+                "Công ty được thành lập năm nào?",
+                "Năm 2016 tại TP. Hồ Chí Minh.",
+                "được thành lập năm 2016",
+            ),
+            (
+                "Công ty có bao nhiêu nhân viên?",
+                "Khoảng 320 nhân viên, trong đó 210 người thuộc khối Kỹ thuật.",
+                "khoảng 320 nhân viên",
+            ),
         ],
     ),
     DocSpec(
@@ -1206,8 +1530,16 @@ Nhóm on-call và bộ phận hỗ trợ khách hàng PNPay duy trì lịch tr�
 Nhân viên trực ngày lễ được hưởng 300% lương giờ theo Sổ tay nhân viên.
 """,
         qa=[
-            ("Tết Nguyên đán 2027 được nghỉ mấy ngày?", "8 ngày, từ 04/02/2027 đến hết 11/02/2027.", "Thứ Năm 04/02/2027 đến hết Thứ Năm 11/02/2027"),
-            ("Ngày Giỗ Tổ Hùng Vương 2027 là ngày nào?", "Thứ Sáu 16/04/2027.", "| Giỗ Tổ Hùng Vương | Thứ Sáu 16/04/2027 | 1 |"),
+            (
+                "Tết Nguyên đán 2027 được nghỉ mấy ngày?",
+                "8 ngày, từ 04/02/2027 đến hết 11/02/2027.",
+                "Thứ Năm 04/02/2027 đến hết Thứ Năm 11/02/2027",
+            ),
+            (
+                "Ngày Giỗ Tổ Hùng Vương 2027 là ngày nào?",
+                "Thứ Sáu 16/04/2027.",
+                "| Giỗ Tổ Hùng Vương | Thứ Sáu 16/04/2027 | 1 |",
+            ),
         ],
     ),
     DocSpec(
@@ -1237,8 +1569,16 @@ Bãi giữ xe máy ở tầng hầm B2; nhân viên đăng ký thẻ xe tháng v
 Khu pantry tầng 5 có cà phê, trà miễn phí; nhân viên tự dọn cốc chén sau khi dùng.
 """,
         qa=[
-            ("Đặt phòng họp tối đa bao lâu một lượt?", "Tối đa 2 giờ; không nhận phòng sau 10 phút sẽ tự hủy.", "mỗi lượt đặt tối đa 2 giờ"),
-            ("Khách dùng Wi-Fi nào?", "Mạng PNT-Guest, mật khẩu đổi hằng tuần và dán tại quầy lễ tân.", "Mạng PNT-Guest dành cho khách"),
+            (
+                "Đặt phòng họp tối đa bao lâu một lượt?",
+                "Tối đa 2 giờ; không nhận phòng sau 10 phút sẽ tự hủy.",
+                "mỗi lượt đặt tối đa 2 giờ",
+            ),
+            (
+                "Khách dùng Wi-Fi nào?",
+                "Mạng PNT-Guest, mật khẩu đổi hằng tuần và dán tại quầy lễ tân.",
+                "Mạng PNT-Guest dành cho khách",
+            ),
         ],
     ),
     DocSpec(
@@ -1268,8 +1608,16 @@ Phiếu lương điện tử được gửi qua PN-HR cùng ngày trả lương.
 Lịch sự kiện công ty được cập nhật trên kênh #thong-bao và bản tin nội bộ hằng tháng.
 """,
         qa=[
-            ("Lương được trả vào ngày nào?", "Ngày 5 hằng tháng; trùng ngày nghỉ thì trả vào ngày làm việc liền trước.", "Lương được trả vào ngày 5 hằng tháng"),
-            ("Laptop hỏng thì làm sao?", "Mang tới IT tầng 5, được cấp máy tạm trong ngày nếu sửa chữa quá 1 ngày.", "được cấp máy tạm trong ngày"),
+            (
+                "Lương được trả vào ngày nào?",
+                "Ngày 5 hằng tháng; trùng ngày nghỉ thì trả vào ngày làm việc liền trước.",
+                "Lương được trả vào ngày 5 hằng tháng",
+            ),
+            (
+                "Laptop hỏng thì làm sao?",
+                "Mang tới IT tầng 5, được cấp máy tạm trong ngày nếu sửa chữa quá 1 ngày.",
+                "được cấp máy tạm trong ngày",
+            ),
         ],
     ),
     DocSpec(
@@ -1301,8 +1649,16 @@ Không cắm thiết bị USB lạ vào máy công ty.
 Mọi nghi ngờ lộ lọt thông tin, email lừa đảo hoặc mất thiết bị phải báo về security@phuongnam-tech.example trong vòng 1 giờ.
 """,
         qa=[
-            ("Công ty có mấy mức phân loại thông tin?", "4 mức: Công khai, Nội bộ, Mật, Tuyệt mật.", "Bốn mức phân loại"),
-            ("Mất laptop thì phải báo cho ai?", "Báo về security@phuongnam-tech.example trong vòng 1 giờ.", "phải báo về security@phuongnam-tech.example trong vòng 1 giờ"),
+            (
+                "Công ty có mấy mức phân loại thông tin?",
+                "4 mức: Công khai, Nội bộ, Mật, Tuyệt mật.",
+                "Bốn mức phân loại",
+            ),
+            (
+                "Mất laptop thì phải báo cho ai?",
+                "Báo về security@phuongnam-tech.example trong vòng 1 giờ.",
+                "phải báo về security@phuongnam-tech.example trong vòng 1 giờ",
+            ),
         ],
     ),
     DocSpec(
@@ -1333,8 +1689,16 @@ Trụ sở chính tại TP. Hồ Chí Minh; văn phòng Hà Nội tại Cầu Gi
 Nhóm Platform do anh Hoàng Gia Bảo phụ trách.
 """,
         qa=[
-            ("Giám đốc Tài chính của công ty là ai?", "Bà Lê Thu Hà.", "| Giám đốc Tài chính (CFO) | Lê Thu Hà |"),
-            ("Ai phụ trách nhóm Platform?", "Anh Hoàng Gia Bảo.", "Nhóm Platform do anh Hoàng Gia Bảo phụ trách"),
+            (
+                "Giám đốc Tài chính của công ty là ai?",
+                "Bà Lê Thu Hà.",
+                "| Giám đốc Tài chính (CFO) | Lê Thu Hà |",
+            ),
+            (
+                "Ai phụ trách nhóm Platform?",
+                "Anh Hoàng Gia Bảo.",
+                "Nhóm Platform do anh Hoàng Gia Bảo phụ trách",
+            ),
         ],
     ),
     DocSpec(
@@ -1362,7 +1726,11 @@ Trong tháng 10, công ty chào đón 17 thành viên mới, trong đó 11 kỹ 
 Giải thưởng Nhân viên xuất sắc quý 3 thuộc về chị Đỗ Mỹ Linh (nhóm Chăm sóc khách hàng) và anh Bùi Quốc Huy (nhóm SRE).
 """,
         qa=[
-            ("Tiệc cuối năm được tổ chức khi nào?", "Thứ Sáu 15/01/2027 tại khách sạn Riverside.", "Tiệc cuối năm: Thứ Sáu 15/01/2027"),
+            (
+                "Tiệc cuối năm được tổ chức khi nào?",
+                "Thứ Sáu 15/01/2027 tại khách sạn Riverside.",
+                "Tiệc cuối năm: Thứ Sáu 15/01/2027",
+            ),
             ("Bao nhiêu điểm bán đang dùng PNPay?", "Hơn 4.500 điểm bán.", "hơn 4.500 điểm"),
         ],
     ),
