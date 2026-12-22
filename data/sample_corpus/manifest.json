@@ -1,19 +1,19 @@
 {
   "company": "Công ty Cổ phần Công nghệ Phương Nam (Phương Nam Tech)",
   "generator": "scripts/build_corpus.py",
-  "num_documents": 40,
+  "num_documents": 52,
   "by_department": {
-    "hr": 11,
-    "finance": 11,
-    "engineering": 11,
-    "public": 7
+    "hr": 15,
+    "finance": 14,
+    "engineering": 15,
+    "public": 8
   },
   "by_format": {
-    "pdf": 14,
-    "docx": 13,
-    "md": 13
+    "pdf": 18,
+    "docx": 16,
+    "md": 18
   },
-  "num_qa_seeds": 95,
+  "num_qa_seeds": 114,
   "documents": [
     {
       "doc_id": "so-tay-nhan-vien",
@@ -2511,6 +2511,609 @@
           "answer": "Hơn 4.500 điểm bán.",
           "evidence": "hơn 4.500 điểm",
           "section": "1. Tin nổi bật",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-nghi-phep-2025",
+      "path": "docs/hr/chinh-sach-nghi-phep-2025.docx",
+      "title": "Chính sách nghỉ phép năm 2025",
+      "department": "hr",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2025-01-06",
+      "version": "1.4",
+      "owner": "Phòng Nhân sự",
+      "sha256": "98a782c9e462c2acf6bb15dcdd486aa7a91527e3e9cf9b457db1cd25ed7ffa17",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Phạm vi áp dụng",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Số ngày phép năm",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Chuyển phép sang năm sau",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "4. Đăng ký nghỉ",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-nghi-phep-2025#1",
+          "doc_id": "chinh-sach-nghi-phep-2025",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Năm 2025 nhân viên chính thức có bao nhiêu ngày phép năm?",
+          "answer": "10 ngày phép năm có hưởng lương.",
+          "evidence": "Mỗi nhân viên chính thức được hưởng 10 ngày phép năm có hưởng lương.",
+          "section": "2. Số ngày phép năm",
+          "page": null
+        },
+        {
+          "id": "chinh-sach-nghi-phep-2025#2",
+          "doc_id": "chinh-sach-nghi-phep-2025",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Theo chính sách 2025, phép năm được chuyển sang năm sau tối đa bao nhiêu ngày?",
+          "answer": "Tối đa 3 ngày, dùng trước ngày 31/1 năm sau.",
+          "evidence": "được chuyển sang năm sau tối đa 3 ngày",
+          "section": "3. Chuyển phép sang năm sau",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-lam-viec-tu-xa-2025",
+      "path": "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf",
+      "title": "Chính sách làm việc từ xa 2025",
+      "department": "hr",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2025-02-01",
+      "version": "1.0",
+      "owner": "Phòng Nhân sự",
+      "sha256": "61126eafbfbbe9761a0374252eca00450943a6cddbb32f482a89bc29125d77ea",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Điều kiện",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Số ngày làm việc từ xa",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Phụ cấp",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Làm việc từ nước ngoài",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-lam-viec-tu-xa-2025#1",
+          "doc_id": "chinh-sach-lam-viec-tu-xa-2025",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Năm 2025 mỗi tuần được làm việc từ xa mấy ngày?",
+          "answer": "Tối đa 1 ngày mỗi tuần.",
+          "evidence": "Mỗi tuần nhân viên được làm việc từ xa tối đa 1 ngày.",
+          "section": "2. Số ngày làm việc từ xa",
+          "page": 2
+        },
+        {
+          "id": "chinh-sach-lam-viec-tu-xa-2025#2",
+          "doc_id": "chinh-sach-lam-viec-tu-xa-2025",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Phụ cấp internet làm việc từ xa năm 2025 là bao nhiêu?",
+          "answer": "200.000 đồng mỗi tháng.",
+          "evidence": "phụ cấp internet 200.000 đồng mỗi tháng",
+          "section": "3. Phụ cấp",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "khung-luong-2025",
+      "path": "docs/hr/khung-luong-2025.pdf",
+      "title": "Khung lương theo cấp bậc năm 2025 (MẬT)",
+      "department": "hr",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2025-01-02",
+      "version": "2025.1",
+      "owner": "Phòng Nhân sự - Bộ phận C&B",
+      "sha256": "bb232f91eda214c0f7f532f1383b0aef1838eef1b23c5383850791c3ec704498",
+      "num_pages": 3,
+      "sections": [
+        {
+          "heading": "1. Nguyên tắc",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Khung lương khối Kỹ thuật",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Quỹ tăng lương",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "qa": [
+        {
+          "id": "khung-luong-2025#1",
+          "doc_id": "khung-luong-2025",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Khung lương Senior (L4) khối Kỹ thuật năm 2025 là bao nhiêu?",
+          "answer": "Từ 30.000.000 đến 45.000.000 đồng/tháng, điểm giữa 37.500.000.",
+          "evidence": "| L4 - Senior | 30.000.000 | 37.500.000 | 45.000.000 |",
+          "section": "2. Khung lương khối Kỹ thuật",
+          "page": 2
+        },
+        {
+          "id": "khung-luong-2025#2",
+          "doc_id": "khung-luong-2025",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Quỹ tăng lương năm 2025 là bao nhiêu?",
+          "answer": "6% tổng quỹ lương.",
+          "evidence": "Quỹ tăng lương năm 2025 bằng 6% tổng quỹ lương",
+          "section": "3. Quỹ tăng lương",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-phuc-loi-2025",
+      "path": "docs/hr/chinh-sach-phuc-loi-2025.md",
+      "title": "Chính sách phúc lợi 2025",
+      "department": "hr",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2025-01-10",
+      "version": "2.0",
+      "owner": "Phòng Nhân sự",
+      "sha256": "4f5106dfe422b3b4d012007820aab8b3412336ccb4c40c69451cd8a5932e01f6",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Bảo hiểm sức khỏe",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Khám sức khỏe định kỳ",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Teambuilding",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-phuc-loi-2025#1",
+          "doc_id": "chinh-sach-phuc-loi-2025",
+          "department": "hr",
+          "visibility": "department",
+          "question": "Hạn mức bảo hiểm nội trú năm 2025 là bao nhiêu?",
+          "answer": "150 triệu đồng mỗi năm.",
+          "evidence": "hạn mức nội trú 150 triệu đồng mỗi năm",
+          "section": "1. Bảo hiểm sức khỏe",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-hoan-ung-chi-phi-2025",
+      "path": "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf",
+      "title": "Quy trình hoàn ứng chi phí 2025",
+      "department": "finance",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2025-03-01",
+      "version": "1.2",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "3312fbe38753d5d67d743e90068f971abb05ce517cb1fc0b7e06d9d1b65314ed",
+      "num_pages": 4,
+      "sections": [
+        {
+          "heading": "1. Phạm vi",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Hồ sơ hoàn ứng",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Phê duyệt",
+          "page_start": 3,
+          "page_end": 3
+        },
+        {
+          "heading": "4. Thanh toán",
+          "page_start": 4,
+          "page_end": 4
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-hoan-ung-chi-phi-2025#1",
+          "doc_id": "quy-trinh-hoan-ung-chi-phi-2025",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Năm 2025 hạn nộp đề nghị hoàn ứng là bao lâu?",
+          "answer": "Trong vòng 45 ngày kể từ ngày phát sinh chi phí.",
+          "evidence": "trong vòng 45 ngày kể từ ngày phát sinh chi phí",
+          "section": "2. Hồ sơ hoàn ứng",
+          "page": 2
+        },
+        {
+          "id": "quy-trinh-hoan-ung-chi-phi-2025#2",
+          "doc_id": "quy-trinh-hoan-ung-chi-phi-2025",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Theo quy trình 2025, tiền hoàn ứng được chuyển khi nào?",
+          "answer": "Một lần mỗi tháng vào ngày cuối tháng.",
+          "evidence": "Tiền hoàn ứng được chuyển khoản một lần mỗi tháng vào ngày cuối tháng.",
+          "section": "4. Thanh toán",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-cong-tac-phi-2025",
+      "path": "docs/finance/chinh-sach-cong-tac-phi-2025.docx",
+      "title": "Chính sách công tác phí 2025",
+      "department": "finance",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2025-01-15",
+      "version": "3.0",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "e6ea29e1b8df087ea4142dad751b7dda0ccf29b76f30d85b79705d6010dae478",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Phụ cấp lưu trú",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Khách sạn",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Vé máy bay",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-cong-tac-phi-2025#1",
+          "doc_id": "chinh-sach-cong-tac-phi-2025",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Phụ cấp lưu trú công tác trong nước năm 2025 là bao nhiêu?",
+          "answer": "300.000 đồng mỗi ngày.",
+          "evidence": "phụ cấp lưu trú 300.000 đồng mỗi ngày",
+          "section": "1. Phụ cấp lưu trú",
+          "page": null
+        },
+        {
+          "id": "chinh-sach-cong-tac-phi-2025#2",
+          "doc_id": "chinh-sach-cong-tac-phi-2025",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Trần khách sạn công tác Hà Nội theo chính sách 2025 là bao nhiêu?",
+          "answer": "1.000.000 đồng mỗi đêm.",
+          "evidence": "Trần tiền khách sạn khi công tác Hà Nội là 1.000.000 đồng mỗi đêm",
+          "section": "2. Khách sạn",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-tam-ung-2025",
+      "path": "docs/finance/chinh-sach-tam-ung-2025.md",
+      "title": "Chính sách tạm ứng 2025",
+      "department": "finance",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2025-02-10",
+      "version": "1.1",
+      "owner": "Phòng Tài chính - Kế toán",
+      "sha256": "91fb9a77849656377a502cda0e98f1a223bde0f48d3f4e2624f3ce800a153ff0",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Hạn mức tạm ứng",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Quyết toán",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-tam-ung-2025#1",
+          "doc_id": "chinh-sach-tam-ung-2025",
+          "department": "finance",
+          "visibility": "department",
+          "question": "Năm 2025 mỗi lần được tạm ứng tối đa bao nhiêu?",
+          "answer": "15.000.000 đồng.",
+          "evidence": "Mỗi lần nhân viên được tạm ứng tối đa 15.000.000 đồng",
+          "section": "1. Hạn mức tạm ứng",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "huong-dan-deploy-production-2025",
+      "path": "docs/engineering/huong-dan-deploy-production-2025.pdf",
+      "title": "Hướng dẫn triển khai lên môi trường production 2025",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2025-01-20",
+      "version": "1.5",
+      "owner": "Nhóm Platform",
+      "sha256": "ce5626c9e7f1a0b56de2be310ae0fb6b84003512cf11c9a590455c402a3efb25",
+      "num_pages": 3,
+      "sections": [
+        {
+          "heading": "1. Lịch deploy",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Kiểm tra trước khi deploy",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Triển khai canary",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "qa": [
+        {
+          "id": "huong-dan-deploy-production-2025#1",
+          "doc_id": "huong-dan-deploy-production-2025",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Năm 2025 được deploy production vào những ngày nào?",
+          "answer": "Thứ Hai và thứ Tư, từ 10 giờ đến 12 giờ.",
+          "evidence": "Được deploy production vào thứ Hai và thứ Tư, từ 10 giờ đến 12 giờ.",
+          "section": "1. Lịch deploy",
+          "page": 1
+        },
+        {
+          "id": "huong-dan-deploy-production-2025#2",
+          "doc_id": "huong-dan-deploy-production-2025",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Theo hướng dẫn 2025, canary tự động rollback khi nào?",
+          "answer": "Khi tỷ lệ lỗi 5xx vượt 2% hoặc p95 tăng quá 30%.",
+          "evidence": "Nếu tỷ lệ lỗi 5xx vượt 2% hoặc độ trễ p95 tăng quá 30% so với bản cũ",
+          "section": "3. Triển khai canary",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-code-review-2025",
+      "path": "docs/engineering/quy-trinh-code-review-2025.md",
+      "title": "Quy trình code review 2025",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2025-01-08",
+      "version": "1.0",
+      "owner": "Ban Kiến trúc",
+      "sha256": "eaee5852c9ae42c746111d0661fa5389f81c4777058115c76796a5273b3c93db",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Phê duyệt",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Thời gian phản hồi",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Test",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-code-review-2025#1",
+          "doc_id": "quy-trinh-code-review-2025",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Quy trình code review 2025 yêu cầu bao nhiêu approval?",
+          "answer": "Tối thiểu 1 approval.",
+          "evidence": "Mỗi pull request cần tối thiểu 1 approval trước khi merge.",
+          "section": "1. Phê duyệt",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "chinh-sach-on-call-2025",
+      "path": "docs/engineering/chinh-sach-on-call-2025.docx",
+      "title": "Chính sách trực on-call 2025",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2025-03-03",
+      "version": "1.1",
+      "owner": "Nhóm SRE",
+      "sha256": "77f22c90b996b7039afda4c6235bc040612b7b250e5c0e64713c21240cebc302",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Lịch trực",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Phản hồi cảnh báo",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Phụ cấp và nghỉ bù",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "chinh-sach-on-call-2025#1",
+          "doc_id": "chinh-sach-on-call-2025",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Phụ cấp trực on-call chính năm 2025 là bao nhiêu?",
+          "answer": "1.000.000 đồng mỗi tuần, thêm 200.000 đồng mỗi sự cố ngoài giờ.",
+          "evidence": "Phụ cấp trực on-call chính là 1.000.000 đồng mỗi tuần",
+          "section": "3. Phụ cấp và nghỉ bù",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-trinh-hoan-ung-chi-phi-cloud",
+      "path": "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md",
+      "title": "Quy trình hoàn ứng chi phí dịch vụ cloud cho kỹ sư",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-04-01",
+      "version": "1.0",
+      "owner": "Nhóm Platform",
+      "sha256": "4a260243556a6cb31b75e0aca3a6dd8347ab9afecb420b7ff9dfd41f19802fce",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Phạm vi",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Thời hạn",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Phê duyệt",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-trinh-hoan-ung-chi-phi-cloud#1",
+          "doc_id": "quy-trinh-hoan-ung-chi-phi-cloud",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Kỹ sư trả tiền cloud bằng thẻ cá nhân phải gửi yêu cầu hoàn ứng trong bao lâu?",
+          "answer": "Trong vòng 7 ngày kể từ ngày thanh toán, gửi trên Jira dự án PLAT.",
+          "evidence": "trong vòng 7 ngày kể từ ngày thanh toán",
+          "section": "2. Thời hạn",
+          "page": null
+        },
+        {
+          "id": "quy-trinh-hoan-ung-chi-phi-cloud#2",
+          "doc_id": "quy-trinh-hoan-ung-chi-phi-cloud",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Ai duyệt khoản hoàn ứng chi phí cloud 3 triệu đồng của kỹ sư?",
+          "answer": "Engineering Manager (khoản dưới 5 triệu đồng).",
+          "evidence": "Khoản dưới 5 triệu đồng do Engineering Manager duyệt",
+          "section": "3. Phê duyệt",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "huong-dan-van-phong-chi-nhanh-ha-noi",
+      "path": "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md",
+      "title": "Hướng dẫn sử dụng văn phòng chi nhánh Hà Nội",
+      "department": null,
+      "visibility": "public",
+      "format": "md",
+      "issued": "2026-02-15",
+      "version": "1.0",
+      "owner": "Văn phòng chi nhánh Hà Nội",
+      "sha256": "5db8bab117dbea1c6be44ff53c91a01962cc47438d9b803e864a885fcc9b44ca",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Địa điểm",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Phòng họp",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Mạng Wi-Fi",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "huong-dan-van-phong-chi-nhanh-ha-noi#1",
+          "doc_id": "huong-dan-van-phong-chi-nhanh-ha-noi",
+          "department": null,
+          "visibility": "public",
+          "question": "Khách đến chi nhánh Hà Nội dùng Wi-Fi nào?",
+          "answer": "Mạng PNT-HN-Guest, mật khẩu do bảo vệ tầng 1 cung cấp.",
+          "evidence": "Khách đến chi nhánh Hà Nội dùng mạng PNT-HN-Guest",
+          "section": "3. Mạng Wi-Fi",
           "page": null
         }
       ]

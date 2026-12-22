@@ -1,8 +1,9 @@
 """Generate the sample corpus (task B1).
 
-Builds about 40 Vietnamese documents for the fictional company Phuong Nam Tech, split into
+Builds about 50 Vietnamese documents for the fictional company Phuong Nam Tech, split into
 three departments (hr, finance, engineering) plus a public group, rendered as PDF, DOCX and
-Markdown. The content lives in ``scripts/corpus_content.py``.
+Markdown. The content lives in ``scripts/corpus_content.py`` (base set) and
+``scripts/corpus_hard.py`` (2025 versions and look-alikes for the harder eval, U1).
 
 Output (default ``data/sample_corpus/``)::
 
@@ -40,6 +41,9 @@ from docx.shared import Pt
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from corpus_content import COMPANY, DOCS, DocSpec  # noqa: E402
+from corpus_hard import DOCS_HARD  # noqa: E402
+
+ALL_DOCS: list[DocSpec] = [*DOCS, *DOCS_HARD]
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUT = REPO_ROOT / "data" / "sample_corpus"
@@ -398,7 +402,7 @@ def validate_specs(specs: list[DocSpec]) -> None:
             raise ValueError(f"{spec.slug}: unknown format {spec.fmt!r}")
 
 
-def build(out: Path, specs: list[DocSpec] = DOCS) -> dict[str, Any]:
+def build(out: Path, specs: list[DocSpec] = ALL_DOCS) -> dict[str, Any]:
     validate_specs(specs)
     docs_dir = out / "docs"
     if docs_dir.exists():
