@@ -50,12 +50,16 @@ log = logging.getLogger("eval")
 DATASETS = ROOT / "eval" / "datasets"
 RESULTS = ROOT / "eval" / "results"
 Mode = Literal["retrieval", "full"]
+# Chunks fetched for retrieval metrics: recall@10 / nDCG@10 need at least 10.
+SEARCH_K = 10
 
 
 class Service(Protocol):
     """The part of ``docmind.rag.RagService`` the harness uses."""
 
-    def search(self, query: str, principal: Principal) -> list[ScoredChunk]: ...
+    def search(
+        self, query: str, principal: Principal, top_k: int | None = None
+    ) -> list[ScoredChunk]: ...
 
     def ask(self, query: str, principal: Principal) -> AnswerResult: ...
 
@@ -129,7 +133,7 @@ def evaluate(
     for it in golden:
         principal = ctx.principals[it.department]
         t0 = time.perf_counter()
-        hits = service.search(it.question, principal)
+        hits = service.search(it.question, principal, top_k=SEARCH_K)
         search_ms = int((time.perf_counter() - t0) * 1000)
         ranked = [ctx.retrieved(h.chunk) for h in hits]
         metrics = retrieval_metrics(ranked, it.relevant)
@@ -279,12 +283,11 @@ def git_commit() -> str:
 
 
 def prompt_version() -> str:
-    try:
-        from docmind.generation import prompts
+    """Versions of the answer prompts, from their ``<!-- prompt vN -->`` header."""
+    from docmind.generation.answerer import PROMPTS_DIR, load_prompt
 
-        return str(getattr(prompts, "PROMPT_VERSION", "unknown"))
-    except ImportError:
-        return "unknown"
+    names = sorted(p.stem for p in PROMPTS_DIR.glob("answer*.md"))
+    return ",".join(f"{n}={load_prompt(n)['_version']}" for n in names) or "unknown"
 
 
 def write_result(run: RunResult, meta: dict[str, Any], out_dir: Path) -> Path:

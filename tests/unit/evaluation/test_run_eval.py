@@ -12,7 +12,7 @@ from docmind.types import Chunk, Principal, ScoredChunk, make_chunk_id, sha256_h
 from eval.compare import latest_per_config, markdown_table, regressions
 from eval.compare import main as compare_main
 from eval.metrics.judge import JudgeConfig, RagasInput
-from eval.run_eval import EvalContext, acl_leaks, evaluate, write_result
+from eval.run_eval import SEARCH_K, EvalContext, acl_leaks, evaluate, prompt_version, write_result
 from eval.schemas import GoldenItem, RelevantRef, RunResult, UnanswerableItem
 
 HR, FIN = 1, 2
@@ -55,8 +55,12 @@ SECRET = mk(DOC_FIN, "Doanh thu 48,6 tỷ.", FIN)
 class FakeService:
     def __init__(self, leak: bool = False) -> None:
         self.leak = leak
+        self.top_ks: list[int | None] = []
 
-    def search(self, query: str, principal: Principal) -> list[ScoredChunk]:
+    def search(
+        self, query: str, principal: Principal, top_k: int | None = None
+    ) -> list[ScoredChunk]:
+        self.top_ks.append(top_k)
         hits = [NOISE, LEAVE] + ([SECRET] if self.leak else [])
         return [ScoredChunk(chunk=c, score=1.0, stage="rerank") for c in hits]
 
@@ -109,7 +113,9 @@ def fake_scorer(items: Sequence[RagasInput], judge: JudgeConfig) -> list[dict[st
 
 
 def test_retrieval_mode() -> None:
-    items, s = evaluate(FakeService(), GOLDEN, UNANS, CTX, mode="retrieval")
+    svc = FakeService()
+    items, s = evaluate(svc, GOLDEN, UNANS, CTX, mode="retrieval")
+    assert svc.top_ks == [SEARCH_K, SEARCH_K] and SEARCH_K >= 10
     assert [i.id for i in items] == ["g1", "g2"]  # unanswerable needs answers: skipped
     assert items[0].retrieved == ["docs/public/c.md#p1-1", "docs/hr/a.md#p1-1"]
     assert items[0].metrics["recall@5"] == 1.0 and items[0].metrics["mrr"] == 0.5
@@ -182,3 +188,8 @@ def test_compare_table_and_gate(tmp_path: Path) -> None:
     assert compare_main(["--baseline", str(newer), "--candidate", str(newer)]) == 0
     data = json.loads(newer.read_text("utf-8"))
     assert RunResult.model_validate(data).summary["recall@5"] == 0.7
+
+
+def test_prompt_version_reads_prompt_headers() -> None:
+    v = prompt_version()
+    assert "answer=v" in v and "unknown" not in v

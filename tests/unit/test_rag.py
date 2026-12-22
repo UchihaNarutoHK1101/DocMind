@@ -66,7 +66,7 @@ def test_ask_answers_with_citations() -> None:
 
 def test_ask_refuses_before_llm_on_low_score() -> None:
     llm = FakeLLM()
-    r = _svc([scored("x", 0.05)], llm).ask("q", P)
+    r = _svc([scored("x", 0.01)], llm).ask("q", P)
     assert not r.answerable and r.refusal_reason == "low_retrieval_score"
     assert llm.calls == 0 and r.answer
 
@@ -98,6 +98,13 @@ def test_ask_stream_tokens_then_one_final() -> None:
 
 
 def test_ask_stream_refusal_has_only_final() -> None:
-    events = list(_svc([scored("x", 0.05)], FakeLLM()).ask_stream("q", P))
+    events = list(_svc([scored("x", 0.01)], FakeLLM()).ask_stream("q", P))
     assert len(events) == 1 and isinstance(events[0], FinalEvent)
     assert events[0].result.refusal_reason == "low_retrieval_score"
+
+
+def test_search_top_k_overrides_config() -> None:
+    many = [scored(f"chunk {i}") for i in range(12)]
+    svc = _svc(many, FakeLLM())
+    assert len(svc.search("q", P)) == svc.config.retrieval.top_k
+    assert len(svc.search("q", P, top_k=10)) == 10

@@ -95,8 +95,10 @@ class RagService:
 
     # ------------------------------------------------------------------ retrieval
 
-    def _search(self, query: str, principal: Principal, clock: _Clock) -> list[ScoredChunk]:
-        top_k = self.config.retrieval.top_k
+    def _search(
+        self, query: str, principal: Principal, clock: _Clock, top_k: int | None = None
+    ) -> list[ScoredChunk]:
+        top_k = top_k or self.config.retrieval.top_k
         with clock.step("retrieve"), self.tracer.span("retrieve", input=query) as sp:
             candidates = self.retriever.retrieve(query, principal)
             sp.update(output={"n": len(candidates)})
@@ -105,9 +107,14 @@ class RagService:
             sp.update(output={"scores": [round(c.score, 4) for c in contexts]})
         return contexts
 
-    def search(self, query: str, principal: Principal) -> list[ScoredChunk]:
-        """Retrieval + rerank only (CLI ``docmind search``, retrieval metrics in eval)."""
-        return self._search(query, principal, _Clock())
+    def search(
+        self, query: str, principal: Principal, top_k: int | None = None
+    ) -> list[ScoredChunk]:
+        """Retrieval + rerank only (CLI ``docmind search``, retrieval metrics in eval).
+
+        ``top_k`` overrides ``retrieval.top_k``; eval asks for 10 so recall@10 means something.
+        """
+        return self._search(query, principal, _Clock(), top_k)
 
     # ------------------------------------------------------------------ answering
 
