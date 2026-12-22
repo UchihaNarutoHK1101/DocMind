@@ -63,3 +63,23 @@ labels (document, pages) measure. Merging sections would make chunks longer but 
 
 **Trade-offs.** Small chunks give the reranker and the LLM less context per hit; `top_k` may need
 to be higher. E5 (chunk-size experiment) should compare this with merged fixed-size chunks.
+
+## 2026-12-22 — Refusal guard: `min_rerank_score` 0.3 -> 0.05
+
+**Context.** The first full eval of `hybrid_rerank` refused 10/60 answerable questions (false
+refusal 16.7%). All 10 were refused by the retrieval guard: their best rerank score was
+0.06–0.26, under the 0.3 guess. The right chunk was in the top 5 for all of them (recall@5 = 1).
+
+**Choice.** Lower the threshold to 0.05 in `configs/hybrid_rerank.yaml`. The guard now only
+catches clearly unrelated questions; borderline ones go to the LLM, which refuses through
+`answerable=False`.
+
+**Evidence.** Unanswerable questions score 0.001–0.51, so no threshold separates the two sets on
+its own (nic-06 at 0.51 was already refused by the LLM). Full eval before -> after: false refusal
+16.7% -> 0%, unanswerable refusal 100% -> 100%, ACL leaks 0 -> 0, faithfulness 0.96 -> 0.95,
+answer relevancy 0.85 -> 0.84, p50 latency 7.2 s -> 7.6 s. Results:
+`eval/results/hybrid_rerank__20261222T100934+0000.json` and `...T111425+0000.json`.
+
+**Trade-offs.** The LLM's refusal is now the main defence for in-scope-sounding questions; only 15
+unanswerable questions back this up. `configs/api.yaml` keeps 0.3 because its reranker scores on
+a different scale. A full threshold sweep (E7) is still open.

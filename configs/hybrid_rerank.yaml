@@ -20,7 +20,7 @@ reranker:
   provider: fastembed     # ONNX on CPU; full-precision: BAAI/bge-reranker-v2-m3 (2.3 GB)
   model: BAAI/bge-reranker-v2-m3-int8   # 0.6 GB, faster on CPU
 guard:
-  min_rerank_score: 0.3   # TODO(E7): pick by eval
+  min_rerank_score: 0.05  # picked by eval, see docs/decisions.md
 llm:
   provider: ollama        # Ollama on the host (OLLAMA_BASE_URL)
   model: qwen3.5:9b      # already pulled in D:\Ollama\models
