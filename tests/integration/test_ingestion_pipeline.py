@@ -206,10 +206,15 @@ def test_delete(db: Session, index: QdrantIndex, source: Source) -> None:
     assert pipe.ingest(req(source, md("Xoá."), hr)).status == "indexed"
 
 
-def test_sample_corpus_end_to_end(db: Session, index: QdrantIndex) -> None:
+def test_sample_corpus_end_to_end(db: Session, index: QdrantIndex, tmp_path: Path) -> None:
+    import shutil
+
     from docmind.ingestion.local_sync import plan_local_sync
 
-    root = Path("data/sample_corpus")
+    # A copy gets its own source: the real corpus may already be indexed in this database,
+    # and then every file would be skipped as unchanged.
+    root = tmp_path / "sample_corpus"
+    shutil.copytree("data/sample_corpus", root)
     src = get_or_create_local_source(db, root)
     plan = plan_local_sync(db, src, root)
     pipe = IngestionPipeline(CONFIG, db, FakeEmbedder(), FakeSparse(), index)
