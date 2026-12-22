@@ -22,13 +22,22 @@ Cùng một hệ thống, mỗi phòng ban chỉ thấy tài liệu của mình 
 | **Engineering** hỏi khung lương: từ chối | |
 
 ## Kết quả eval
-_(điền sau khi chạy `make compare`)_
 
-| Config | Context recall | Faithfulness | p95 latency | Cost / câu |
-|---|---|---|---|---|
-| baseline | – | – | – | – |
-| hybrid | – | – | – | – |
-| hybrid_rerank | – | – | – | – |
+Đo trên corpus synthetic 40 tài liệu, 60 câu có đáp án và 15 câu không trả lời được (`eval/datasets/`). Bộ câu hỏi còn dễ nên recall gần bão hòa.
+
+Retrieval (`uv run python eval/run_eval.py --config configs/<tên>.yaml --mode retrieval`, không cần LLM):
+
+| Config | recall@5 | recall@10 | MRR | nDCG@10 | ACL leaks | p95 latency |
+|---|---|---|---|---|---|---|
+| baseline (dense) | 0.992 | 0.992 | 0.900 | 0.912 | 0 | 0.2 s |
+| hybrid (dense + BM25, RRF) | 0.975 | 0.975 | 0.932 | 0.932 | 0 | 0.1 s |
+| hybrid_rerank | 0.992 | 0.992 | 0.933 | 0.942 | 0 | 3.4 s |
+
+End-to-end `hybrid_rerank` với Qwen 3.5 9B local (RAGAS, judge cũng là Qwen nên có thể hơi lạc quan):
+
+| Faithfulness | Answer relevancy | Từ chối nhầm | Từ chối câu không trả lời được | p95 latency | Cost / câu |
+|---|---|---|---|---|---|
+| 0.95 | 0.84 | 0% | 15/15 | 9.9 s | 0 |
 
 ## Quick start
 ```bash
