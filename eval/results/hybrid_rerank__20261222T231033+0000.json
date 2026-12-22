@@ -1,0 +1,3010 @@
+{
+  "config_name": "hybrid_rerank",
+  "commit": "59fc3c8",
+  "prompt_version": "answer=v1,answer_stream=v1",
+  "seed": 0,
+  "started_at": "2026-12-22T23:10:33+00:00",
+  "items": [
+    {
+      "id": "lookup-so-tay-nhan-vien#1",
+      "retrieved": [
+        "docs/hr/so-tay-nhan-vien.pdf#p2-2",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/hr/so-tay-nhan-vien.pdf#p4-4",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p2-2",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1"
+      ],
+      "answer": "Giờ làm việc chính thức từ 8 giờ 30 đến 17 giờ 30, từ thứ Hai đến thứ Sáu.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 16020,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-so-tay-nhan-vien#3",
+      "retrieved": [
+        "docs/hr/so-tay-nhan-vien.pdf#p3-3",
+        "docs/hr/quy-tac-ung-xu.docx#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p4-4",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p2-2",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p4-4",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p3-3",
+        "docs/public/so-do-to-chuc.docx#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p3-3",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1"
+      ],
+      "answer": "Giá trị cốt lõi của Phương Nam Tech gồm Chính trực, Khách hàng là trung tâm, Học hỏi liên tục và Cùng nhau thắng.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6215,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-chinh-sach-nghi-phep#3",
+      "retrieved": [
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1"
+      ],
+      "answer": "Xin nghỉ 4 ngày (tương đương kỳ nghỉ từ 3 ngày trở lên) phải đăng ký trước ít nhất 2 tuần và được quản lý trực tiếp phê duyệt [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7102,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-trinh-tuyen-dung#3",
+      "retrieved": [
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1"
+      ],
+      "answer": "Thời gian thử việc của vị trí quản lý là 180 ngày.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6461,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-chinh-sach-lam-viec-tu-xa#3",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p1-1",
+        "docs/hr/quy-tac-ung-xu.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1"
+      ],
+      "answer": "Không được phép làm việc từ nước ngoài vì lý do bảo mật dữ liệu khách hàng.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6301,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-trinh-onboarding#1",
+      "retrieved": [
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p1-1"
+      ],
+      "answer": "Nhân viên mới phải hoàn thành 3 khóa học bắt buộc trên PN-Learn là: An toàn thông tin, Quy tắc ứng xử và Phòng chống quấy rối.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6622,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-danh-gia-hieu-suat#3",
+      "retrieved": [
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p2-2",
+        "docs/hr/quy-tac-ung-xu.docx#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p2-2",
+        "docs/hr/khung-luong-2026.pdf#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1"
+      ],
+      "answer": "Nhân viên nhận mức 2 sẽ tham gia kế hoạch cải thiện hiệu suất (PIP) trong 60 ngày và không được tăng lương trong kỳ.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7185,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-tac-ung-xu#2",
+      "retrieved": [
+        "docs/hr/quy-tac-ung-xu.docx#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p4-4",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/so-tay-nhan-vien.pdf#p4-4",
+        "docs/hr/quy-tac-ung-xu.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/quy-tac-ung-xu.docx#p1-1"
+      ],
+      "answer": "Ban Đạo đức tiếp nhận và phản hồi trong vòng 2 ngày làm việc.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6575,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-trinh-hoan-ung-chi-phi#2",
+      "retrieved": [
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p1-1",
+        "docs/finance/quy-trinh-mua-sam.md#p1-1"
+      ],
+      "answer": "Khoản hoàn ứng 12 triệu đồng được Trưởng phòng phê duyệt.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5385,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "ndcg@10": 0.43067655807339306,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-trinh-hoan-ung-chi-phi#3",
+      "retrieved": [
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p4-4",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1"
+      ],
+      "answer": "Tiền hoàn ứng được chuyển khoản vào tài khoản lương hai lần mỗi tháng vào ngày 15 và ngày cuối tháng [1], hoặc một lần mỗi tháng vào ngày cuối tháng [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6817,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-chinh-sach-cong-tac-phi#3",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1"
+      ],
+      "answer": "Có, vé máy bay hạng phổ thông đặc biệt (premium economy) được đặt cho các chuyến bay có thời gian bay trên 8 giờ [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6097,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-trinh-mua-sam#2",
+      "retrieved": [
+        "docs/finance/quy-trinh-mua-sam.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2"
+      ],
+      "answer": "Không, nếu không có đơn đặt hàng (PO) thì không được thanh toán.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5731,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-chinh-sach-quan-ly-tai-san#2",
+      "retrieved": [
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p4-4",
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p2-2",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p3-3",
+        "docs/finance/quy-trinh-mua-sam.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4"
+      ],
+      "answer": "Laptop hết khấu hao được ưu tiên bán lại cho nhân viên đang sử dụng với giá 10% nguyên giá, sau khi bộ phận IT xóa dữ liệu.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6428,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-dinh-thanh-toan-nha-cung-cap#1",
+      "retrieved": [
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/quy-trinh-mua-sam.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1"
+      ],
+      "answer": "Phòng Tài chính chạy đợt thanh toán cho nhà cung cấp vào thứ Năm hằng tuần.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5580,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-huong-dan-xuat-hoa-don#2",
+      "retrieved": [
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/finance/quy-trinh-mua-sam.md#p1-1",
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2"
+      ],
+      "answer": "Hóa đơn phải được gửi về email nhận hóa đơn là invoice@phuongnam-tech.example [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5843,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-bao-cao-chi-phi-cloud-2026#2",
+      "retrieved": [
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p3-3",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1"
+      ],
+      "answer": "Chi phí hạ tầng đám mây vượt ngân sách do hai nguyên nhân chính: môi trường staging của PNPay chạy 24/7 thay vì chỉ trong giờ làm việc, gây lãng phí khoảng 95 triệu đồng mỗi tháng; và nhật ký (log) được lưu 1 năm trong khi chính sách chỉ yêu cầu 90 ngày [3].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7487,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-trinh-code-review#1",
+      "retrieved": [
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1"
+      ],
+      "answer": "Theo quy trình code review hiện hành, một pull request (PR) cần tối thiểu 2 approval trước khi merge, trong đó ít nhất 1 người phải thuộc nhóm sở hữu mã nguồn (CODEOWNERS). Đối với các thay đổi liên quan đến thanh toán hoặc bảo mật, cần thêm ít nhất 1 approval từ nhóm Security. Tuy nhiên, theo quy trình code review năm 2025, yêu cầu được giảm xuống còn tối thiểu 1 approval trước khi merge.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 9038,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-huong-dan-deploy-production#3",
+      "retrieved": [
+        "docs/engineering/huong-dan-deploy-production.pdf#p3-3",
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/huong-dan-deploy-production.pdf#p2-2",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/huong-dan-ket-noi-vpn.md#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1"
+      ],
+      "answer": "Hệ thống tự động rollback khi tỷ lệ lỗi 5xx vượt quá 2% hoặc độ trễ p95 tăng quá 30% so với bản cũ [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7614,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-quy-trinh-xu-ly-su-co#2",
+      "retrieved": [
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p3-3",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p4-4",
+        "docs/engineering/tieu-chuan-thiet-ke-api.docx#p1-1"
+      ],
+      "answer": "Postmortem phải hoàn thành trong vòng 5 ngày làm việc sau khi sự cố được khắc phục.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6552,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-kien-truc-pnpay#2",
+      "retrieved": [
+        "docs/engineering/kien-truc-pnpay.pdf#p3-3",
+        "docs/engineering/kien-truc-pnpay.pdf#p4-4",
+        "docs/engineering/kien-truc-pnpay.pdf#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p3-3",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p1-1",
+        "docs/public/so-do-to-chuc.docx#p1-1"
+      ],
+      "answer": "PNPay không lưu dữ liệu thẻ trên hệ thống; việc mã hóa thẻ (tokenization) do cổng thanh toán đối tác đảm nhiệm.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5915,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-onboarding-ky-su#1",
+      "retrieved": [
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1"
+      ],
+      "answer": "Kỹ sư mới chỉ được cấp quyền truy cập môi trường Production sau khi hết thời gian thử việc và hoàn thành khóa học Security Awareness [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6963,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-chinh-sach-on-call#3",
+      "retrieved": [
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p3-3",
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p4-4",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p4-4",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1"
+      ],
+      "answer": "Có, nhân viên được nghỉ bù nửa ngày vào ngày làm việc kế tiếp nếu xử lý sự cố sau 22 giờ [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7249,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-chinh-sach-phan-loai-du-lieu#2",
+      "retrieved": [
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p4-4",
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p3-3",
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p4-4",
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p2-2",
+        "docs/finance/quy-trinh-mua-sam.md#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p3-3",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3"
+      ],
+      "answer": "Khi mất laptop, nhân viên phải báo về security@phuongnam-tech.example trong vòng 1 giờ.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5906,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-so-do-to-chuc#2",
+      "retrieved": [
+        "docs/public/so-do-to-chuc.docx#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/huong-dan-moi-truong-staging.pdf#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/public/so-do-to-chuc.docx#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p3-3"
+      ],
+      "answer": "Nhóm Platform do anh Hoàng Gia Bảo phụ trách.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6551,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "lookup-huong-dan-van-phong#2",
+      "retrieved": [
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/hr/so-tay-nhan-vien.pdf#p3-3",
+        "docs/public/gioi-thieu-cong-ty.pdf#p3-3",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/so-tay-nhan-vien.pdf#p4-4",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/public/lich-nghi-le-2027.md#p1-1"
+      ],
+      "answer": "Khách dùng mạng PNT-HN-Guest tại chi nhánh Hà Nội với mật khẩu do bảo vệ cung cấp, hoặc mạng PNT-Guest tại các văn phòng khác với mật khẩu thay đổi hằng tuần và dán tại quầy lễ tân.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 4508,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-so-tay-nhan-vien#2",
+      "retrieved": [
+        "docs/hr/so-tay-nhan-vien.pdf#p2-2",
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p3-3"
+      ],
+      "answer": "Làm thêm giờ vào ngày lễ Tết được tính 300% lương giờ [1][2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7131,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-quy-trinh-tuyen-dung#1",
+      "retrieved": [
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p2-2",
+        "docs/hr/khung-luong-2025.pdf#p2-2",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1"
+      ],
+      "answer": "Thưởng giới thiệu ứng viên Senior là 10.000.000 đồng.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7151,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-chinh-sach-lam-viec-tu-xa#2",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p1-1"
+      ],
+      "answer": "Theo tài liệu, phụ cấp internet cho nhân viên làm việc từ xa là 200.000 đồng mỗi tháng [1] hoặc 300.000 đồng mỗi tháng [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7853,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-chinh-sach-phuc-loi#1",
+      "retrieved": [
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3"
+      ],
+      "answer": "Hạn mức bảo hiểm nội trú là 150 triệu đồng mỗi năm đối với nhân viên chính thức theo chính sách 2025 [1], và tăng lên 200 triệu đồng mỗi năm theo chính sách 2026 [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7823,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-khung-luong-2026#1",
+      "retrieved": [
+        "docs/hr/khung-luong-2025.pdf#p2-2",
+        "docs/hr/khung-luong-2026.pdf#p2-2",
+        "docs/hr/khung-luong-2026.pdf#p3-3",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p1-1",
+        "docs/public/so-do-to-chuc.docx#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p2-2"
+      ],
+      "answer": "Khung lương Senior (L4) khối Kỹ thuật năm 2025 có mức tối thiểu 30.000.000 đồng, điểm giữa 37.500.000 đồng và tối đa 45.000.000 đồng [1]. Khung lương Senior (L4) khối Kỹ thuật năm 2026 có mức tối thiểu 33.000.000 đồng, điểm giữa 42.000.000 đồng và tối đa 50.000.000 đồng [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 10860,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-bao-cao-tai-chinh-q3-2026#1",
+      "retrieved": [
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p4-4",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p2-2",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p2-2",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p3-3",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1"
+      ],
+      "answer": "Doanh thu quý 3/2026 đạt 48,6 tỷ đồng.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6214,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-ke-hoach-ngan-sach-2027#2",
+      "retrieved": [
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p3-3",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p4-4",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1"
+      ],
+      "answer": "Ngân sách hạ tầng đám mây năm 2027 là 11 tỷ đồng.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6080,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-chinh-sach-cong-tac-phi#2",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p1-1",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1"
+      ],
+      "answer": "Trần tiền khách sạn khi công tác tại Hà Nội là 1.000.000 đồng mỗi đêm theo chính sách công tác phí 2025 [1], hoặc tối đa 1.200.000 đồng mỗi đêm theo chính sách công tác phí trong nước và quốc tế [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7221,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-kien-truc-pnpay#1",
+      "retrieved": [
+        "docs/engineering/kien-truc-pnpay.pdf#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p4-4",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p3-3",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p3-3",
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p3-3"
+      ],
+      "answer": "PNPay xử lý trung bình 1,2 triệu giao dịch mỗi ngày.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6781,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "numeric-sla-slo-dich-vu#1",
+      "retrieved": [
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p3-3",
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p4-4",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p3-3",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1"
+      ],
+      "answer": "SLO độ trễ p95 của PNPay API là 300 ms.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7058,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-chinh-sach-nghi-phep#1",
+      "retrieved": [
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/public/lich-nghi-le-2027.md#p1-1"
+      ],
+      "answer": "Số ngày phép năm có hưởng lương của bạn phụ thuộc vào số năm làm việc liên tục:\n- Nếu làm việc dưới 5 năm: 12 ngày [1].\n- Nếu đủ 5 năm làm việc liên tục: 13 ngày (12 ngày cơ bản + 1 ngày cộng thêm) [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8169,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-quy-trinh-nghi-viec#1",
+      "retrieved": [
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1"
+      ],
+      "answer": "Bạn cần báo trước ít nhất 45 ngày.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6860,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-quy-dinh-dao-tao#1",
+      "retrieved": [
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p4-4",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3"
+      ],
+      "answer": "Công ty tài trợ cho mỗi nhân viên chính thức ngân sách đào tạo là 8.000.000 đồng mỗi năm cho khóa học, sách và chứng chỉ chuyên môn.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8159,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-chinh-sach-tam-ung#1",
+      "retrieved": [
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3"
+      ],
+      "answer": "Mỗi lần tạm ứng tối đa 20.000.000 đồng; trên mức này cần phê duyệt của CFO [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5986,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-quy-trinh-mua-sam#1",
+      "retrieved": [
+        "docs/finance/quy-trinh-mua-sam.md#p1-1",
+        "docs/finance/quy-trinh-mua-sam.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
+        "docs/finance/quy-trinh-mua-sam.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p1-1"
+      ],
+      "answer": "Để mua món đồ giá 50 triệu, bạn cần xin tối thiểu 3 báo giá từ các nhà cung cấp khác nhau.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5994,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-quy-uoc-git#2",
+      "retrieved": [
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-uoc-git.docx#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/quy-uoc-git.docx#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-uoc-git.docx#p1-1",
+        "docs/engineering/quy-uoc-git.docx#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p2-2",
+        "docs/engineering/kien-truc-pnpay.pdf#p2-2"
+      ],
+      "answer": "Khi hợp nhất pull request vào nhánh chính, hệ thống sử dụng kiểu squash merge để giữ lịch sử của nhánh main gọn gàng [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6852,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-tieu-chuan-bao-mat-ky-thuat#1",
+      "retrieved": [
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p3-3",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p2-2",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/checklist-bao-mat-laptop.docx#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/engineering/tieu-chuan-thiet-ke-api.docx#p1-1"
+      ],
+      "answer": "Khóa bí mật và mật khẩu trên môi trường production được xoay vòng tối thiểu 90 ngày một lần.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6894,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-huong-dan-deploy-production#1",
+      "retrieved": [
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/huong-dan-moi-truong-staging.pdf#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p2-2",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p3-3",
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/engineering/huong-dan-moi-truong-staging.pdf#p2-2"
+      ],
+      "answer": "Lịch phát hành phiên bản mới lên môi trường production thường được thực hiện vào thứ Hai và thứ Tư, từ 10 giờ đến 12 giờ [1]. Tuy nhiên, một tài liệu khác ghi nhận khung giờ triển khai là thứ Ba và thứ Năm, từ 14 giờ đến 16 giờ [4].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8412,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.25,
+        "ndcg@10": 0.43067655807339306,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-cau-hoi-thuong-gap#1",
+      "retrieved": [
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1"
+      ],
+      "answer": "Bạn nhận được tiền lương vào ngày 5 hằng tháng qua tài khoản ngân hàng đã đăng ký [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6224,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "paraphrase-gioi-thieu-cong-ty#2",
+      "retrieved": [
+        "docs/public/gioi-thieu-cong-ty.pdf#p2-2",
+        "docs/public/gioi-thieu-cong-ty.pdf#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p1-1",
+        "docs/public/so-do-to-chuc.docx#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1"
+      ],
+      "answer": "Tính đến tháng 12/2026, Phương Nam Tech có khoảng 320 nhân viên [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5913,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-01",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3",
+        "docs/hr/so-tay-nhan-vien.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p1-1"
+      ],
+      "answer": "Theo tài liệu, mỗi tuần nhân viên được làm việc từ xa tối đa 1 ngày [2]. Phụ cấp internet cho nhân viên làm việc từ xa là 200.000 đồng mỗi tháng [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7766,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5706417189553201,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-02",
+      "retrieved": [
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p3-3",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-tac-ung-xu.docx#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p3-3"
+      ],
+      "answer": "Đánh giá hiệu suất diễn ra vào tháng 6 và tháng 12 mỗi năm [2]. Nhân viên đạt mức 4 được tăng lương từ 8% đến 11% [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8637,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-03",
+      "retrieved": [
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1"
+      ],
+      "answer": "Ứng viên phải qua 4 vòng phỏng vấn theo quy trình chuẩn [3]. Nếu trúng tuyển vị trí quản lý, thời gian thử việc là 180 ngày [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7494,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 0.9197207891481876,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-04",
+      "retrieved": [
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1"
+      ],
+      "answer": "Theo chính sách năm 2025, hạn mức nội trú bảo hiểm sức khỏe là 150 triệu đồng mỗi năm [1]. Công ty tổ chức khám sức khỏe định kỳ vào tháng 6 hằng năm [2]. Theo chính sách năm 2026, hạn mức nội trú tăng lên 200 triệu đồng mỗi năm [3] và khám sức khỏe định kỳ được tổ chức vào tháng 9 [4].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 9591,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5706417189553201,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-05",
+      "retrieved": [
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1"
+      ],
+      "answer": "Nhân viên mới được 'buddy' hỗ trợ trong 60 ngày đầu [2]. Nhân viên mới phải hoàn thành 3 khóa học bắt buộc trên PN-Learn là: An toàn thông tin, Quy tắc ứng xử và Phòng chống quấy rối [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7456,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-06",
+      "retrieved": [
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1"
+      ],
+      "answer": "Theo quy trình hiện hành (2025), nhân viên phải nộp đề nghị hoàn ứng bằng biểu mẫu giấy trong vòng 45 ngày kể từ ngày phát sinh chi phí [2]. Tiền hoàn ứng được chuyển khoản một lần mỗi tháng vào ngày cuối tháng [4].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7261,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 0.9197207891481876,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-07",
+      "retrieved": [
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4"
+      ],
+      "answer": "Mỗi lần nhân viên được tạm ứng tối đa 15.000.000 đồng [4] hoặc 20.000.000 đồng tùy chính sách [2]. Tạm ứng công tác phải quyết toán trong vòng 15 ngày làm việc kể từ khi kết thúc chuyến công tác [1], còn khoản tạm ứng nói chung phải được quyết toán trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác hoặc sự kiện [3].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8787,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6934264036172708,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-08",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p1-1",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2"
+      ],
+      "answer": "Khi đi công tác tại Hà Nội, nhân viên được nhận phụ cấp lưu trú là 300.000 đồng mỗi ngày [2]. Trần tiền chi trả cho khách sạn tại Hà Nội là 1.000.000 đồng mỗi đêm [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7468,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5706417189553201,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-09",
+      "retrieved": [
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p3-3",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p4-4",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1"
+      ],
+      "answer": "Chi phí hạ tầng đám mây quý 3/2026 là 2,3 tỷ đồng, vượt ngân sách của quý khoảng 8% [2]. Nguyên nhân vượt chi bao gồm: môi trường staging của PNPay chạy 24/7 thay vì chỉ trong giờ làm việc gây lãng phí khoảng 95 triệu đồng mỗi tháng, và nhật ký (log) được lưu 1 năm trong khi chính sách chỉ yêu cầu 90 ngày [4].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8758,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6509209298071326,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-10",
+      "retrieved": [
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p3-3",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p4-4",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p2-2"
+      ],
+      "answer": "Năm 2027, công ty đặt mục tiêu doanh thu là 235 tỷ đồng [1]. Mục tiêu giảm chi phí hạ tầng đám mây (cloud) là 15% từ quý 1/2027 [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7822,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-11",
+      "retrieved": [
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p4-4",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1"
+      ],
+      "answer": "Theo tài liệu, deploy production thường lệ được thực hiện vào thứ Hai và thứ Tư từ 10 giờ đến 12 giờ [1], hoặc vào thứ Ba và thứ Năm từ 14 giờ đến 16 giờ [2]. Đợt code freeze cuối năm kéo dài từ ngày 15/12 đến ngày 5/1 năm sau [1] (một tài liệu khác ghi là từ 20/12 đến 3/1 năm sau [2]).",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 9640,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 0.5,
+        "recall@10": 0.5,
+        "mrr": 0.5,
+        "ndcg@10": 0.38685280723454163,
+        "context_recall_gold": 0.5,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-12",
+      "retrieved": [
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1"
+      ],
+      "answer": "Sự cố SEV1 phải được phản hồi trong vòng 15 phút [2]. Báo cáo sau sự cố (postmortem) cho sự cố SEV1 phải hoàn thành trong vòng 5 ngày làm việc sau khi sự cố được khắc phục [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8041,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-13",
+      "retrieved": [
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p3-3",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p2-2",
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1"
+      ],
+      "answer": "Kỹ sư mới bắt đầu trực on-call chính sau 6 tháng, và phụ cấp mỗi tuần trực chính là 1.500.000 đồng.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8071,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 0.8772153153380493,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-14",
+      "retrieved": [
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p2-2",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p4-4",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p3-3",
+        "docs/engineering/tieu-chuan-thiet-ke-api.docx#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p3-3",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p2-2",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1"
+      ],
+      "answer": "Đối với hệ thống cấp 1, mục tiêu điểm khôi phục (RPO) là 15 phút và mục tiêu thời gian khôi phục (RTO) là 4 giờ. Bản sao lưu cơ sở dữ liệu được giữ trong vòng 35 ngày.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8628,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "synthesis-15",
+      "retrieved": [
+        "docs/engineering/kien-truc-pnpay.pdf#p4-4",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/kien-truc-pnpay.pdf#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p3-3",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1"
+      ],
+      "answer": "Mục tiêu khả dụng hằng tháng của PNPay là 99,95% và SLO độ trễ p95 của PNPay API là 300 ms.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7819,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-nghi-phep#1",
+      "retrieved": [
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/so-tay-nhan-vien.pdf#p2-2"
+      ],
+      "answer": "Hiện nay, mỗi nhân viên chính thức được hưởng 12 ngày phép năm có hưởng lương [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7031,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-nghi-phep#2",
+      "retrieved": [
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p4-4",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1"
+      ],
+      "answer": "Theo quy định năm 2025, phép năm chưa dùng hết được chuyển sang năm sau tối đa 3 ngày [1]. Theo quy định năm 2026, số ngày phép chưa dùng hết được chuyển sang năm sau tối đa 5 ngày [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8149,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-lam-viec-tu-xa#1",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/so-tay-nhan-vien.pdf#p2-2",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1"
+      ],
+      "answer": "Hiện tại, mỗi tuần nhân viên được làm việc từ xa tối đa 1 ngày.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6752,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-lam-viec-tu-xa#2",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p1-1"
+      ],
+      "answer": "Phụ cấp internet cho nhân viên làm việc từ xa hiện nay là 300.000 đồng mỗi tháng [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6903,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-khung-luong-2026#2",
+      "retrieved": [
+        "docs/hr/khung-luong-2025.pdf#p3-3",
+        "docs/hr/khung-luong-2026.pdf#p3-3",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p2-2",
+        "docs/hr/khung-luong-2025.pdf#p2-2",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3"
+      ],
+      "answer": "Quỹ tăng lương năm 2025 bằng 6% tổng quỹ lương [1]. Quỹ tăng lương năm 2026 được phê duyệt ở mức 7% tổng quỹ lương [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7726,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-phuc-loi#1",
+      "retrieved": [
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3"
+      ],
+      "answer": "Hạn mức bảo hiểm nội trú hiện nay là 200 triệu đồng mỗi năm.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6440,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-quy-trinh-hoan-ung-chi-phi#1",
+      "retrieved": [
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1"
+      ],
+      "answer": "Theo quy trình đang áp dụng, nhân viên phải nộp đề nghị hoàn ứng trên hệ thống PN-Expense trong vòng 30 ngày kể từ ngày phát sinh chi phí [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6456,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-quy-trinh-hoan-ung-chi-phi#3",
+      "retrieved": [
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/finance/huong-dan-xuat-hoa-don.md#p1-1"
+      ],
+      "answer": "Theo quy trình hiện hành, tiền hoàn ứng được chuyển khoản vào tài khoản lương hai lần mỗi tháng, vào ngày 15 và ngày cuối tháng [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6275,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-cong-tac-phi#2",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p3-3"
+      ],
+      "answer": "Trần tiền khách sạn công tác tại Hà Nội hiện nay là 1.200.000 đồng mỗi đêm.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 3621,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-tam-ung#2",
+      "retrieved": [
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1"
+      ],
+      "answer": "Theo chính sách hiện hành, khoản tạm ứng phải được quyết toán trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác hoặc sự kiện [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 4577,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-huong-dan-deploy-production#1",
+      "retrieved": [
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/huong-dan-moi-truong-staging.pdf#p2-2",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1"
+      ],
+      "answer": "Theo tài liệu, hiện nay công ty triển khai lên môi trường production vào thứ Hai và thứ Tư, từ 10 giờ đến 12 giờ [1]. Tuy nhiên, một phiên bản hướng dẫn khác ghi nhận khung giờ thường lệ là thứ Ba và thứ Năm, từ 14 giờ đến 16 giờ [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8418,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-quy-trinh-code-review#3",
+      "retrieved": [
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/tieu-chuan-thiet-ke-api.docx#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p3-3"
+      ],
+      "answer": "Theo quy trình code review hiện hành, độ phủ test của mã mới phải đạt tối thiểu 70% [1] và không thấp hơn 80% [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7446,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-on-call#2",
+      "retrieved": [
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p2-2",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p4-4",
+        "docs/engineering/chinh-sach-on-call.pdf#p4-4",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1"
+      ],
+      "answer": "Người trực on-call phải xác nhận cảnh báo mức cao trong vòng 5 phút.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6836,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-nghi-phep-2025#1",
+      "retrieved": [
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/so-tay-nhan-vien.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4"
+      ],
+      "answer": "Năm 2025, mỗi nhân viên chính thức được hưởng 10 ngày phép năm có hưởng lương [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7154,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-khung-luong-2025#1",
+      "retrieved": [
+        "docs/hr/khung-luong-2025.pdf#p2-2",
+        "docs/hr/khung-luong-2026.pdf#p2-2",
+        "docs/hr/khung-luong-2026.pdf#p3-3",
+        "docs/hr/khung-luong-2025.pdf#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p3-3",
+        "docs/public/so-do-to-chuc.docx#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p1-1"
+      ],
+      "answer": "Khung lương Senior (L4) khối Kỹ thuật năm 2025 có mức tối thiểu là 30.000.000 đồng, điểm giữa là 37.500.000 đồng và mức tối đa là 45.000.000 đồng [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8297,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-quy-trinh-hoan-ung-chi-phi-2025#1",
+      "retrieved": [
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-trinh-khoa-so-cuoi-thang.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1"
+      ],
+      "answer": "Năm 2025, nhân viên phải nộp đề nghị hoàn ứng trong vòng 45 ngày kể từ ngày phát sinh chi phí.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5959,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.5,
+        "ndcg@10": 0.6309297535714575,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-chinh-sach-cong-tac-phi-2025#2",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p4-4",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p1-1",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1"
+      ],
+      "answer": "Trần tiền khách sạn khi công tác tại Hà Nội theo chính sách 2025 là 1.000.000 đồng mỗi đêm.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6134,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-huong-dan-deploy-production-2025#2",
+      "retrieved": [
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/huong-dan-deploy-production.pdf#p3-3",
+        "docs/engineering/huong-dan-deploy-production.pdf#p2-2",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p3-3"
+      ],
+      "answer": "Theo hướng dẫn triển khai lên môi trường production 2025, bản mới được triển khai canary cho 10% lưu lượng trong 30 phút đầu. Hệ thống sẽ tự động rollback nếu tỷ lệ lỗi 5xx vượt 1% hoặc độ trễ p95 tăng quá 20% so với bản cũ [2].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8613,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-quy-trinh-hoan-ung-chi-phi-cloud#1",
+      "retrieved": [
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p3-3",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p2-2"
+      ],
+      "answer": "Kỹ sư phải gửi yêu cầu hoàn ứng chi phí cloud trên Jira (dự án PLAT) trong vòng 7 ngày kể từ ngày thanh toán, kèm hóa đơn điện tử của nhà cung cấp.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7398,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "version-huong-dan-van-phong-chi-nhanh-ha-noi#1",
+      "retrieved": [
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1"
+      ],
+      "answer": "Khách đến chi nhánh Hà Nội dùng mạng PNT-HN-Guest.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5571,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "multihop-01",
+      "retrieved": [
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1"
+      ],
+      "answer": "Số ngày phép năm của nhân viên chính thức năm 2026 là 12 ngày, tăng thêm 2 ngày so với 10 ngày của năm 2025.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7612,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "multihop-02",
+      "retrieved": [
+        "docs/hr/khung-luong-2025.pdf#p3-3",
+        "docs/hr/khung-luong-2026.pdf#p3-3",
+        "docs/hr/khung-luong-2025.pdf#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1"
+      ],
+      "answer": "Quỹ tăng lương năm 2026 là 7% tổng quỹ lương, cao hơn mức 6% của năm 2025.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6857,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "multihop-03",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p2-2",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
+        "docs/hr/khung-luong-2026.pdf#p3-3"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 6675,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 1.0
+      }
+    },
+    {
+      "id": "multihop-04",
+      "retrieved": [
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p1-1",
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1"
+      ],
+      "answer": "Hạn nộp đề nghị hoàn ứng hiện nay là 30 ngày, trong khi quy trình 2025 là 45 ngày. Do đó, hạn nộp hiện nay ngắn hơn quy trình 2025 là 15 ngày.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 6814,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "multihop-05",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4"
+      ],
+      "answer": "Tổng phụ cấp lưu trú cho chuyến công tác trong nước 5 ngày là 2.000.000 đồng (tính theo mức 400.000 đồng/ngày) [4]. Khoản tạm ứng phải được quyết toán trong vòng 10 ngày làm việc kể từ khi kết thúc chuyến công tác hoặc sự kiện [3].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8198,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 0.3333333333333333,
+        "ndcg@10": 0.5706417189553201,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "multihop-06",
+      "retrieved": [
+        "docs/engineering/huong-dan-deploy-production.pdf#p3-3",
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p2-2",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p1-1",
+        "docs/engineering/tieu-chuan-thiet-ke-api.docx#p1-1",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/tieu-chuan-thiet-ke-api.docx#p1-1"
+      ],
+      "answer": "Theo tài liệu, ngưỡng lỗi 5xx để canary tự động rollback là vượt quá 1% [1]. Tài liệu ban hành năm 2025 ghi nhận ngưỡng này là vượt quá 2% [2]. Do đó, ngưỡng đã tăng từ 1% lên 2% so với năm 2025.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 9050,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "multihop-07",
+      "retrieved": [
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p3-3",
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1",
+        "docs/engineering/quy-trinh-xu-ly-su-co.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p2-2",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 7301,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 1.0
+      }
+    },
+    {
+      "id": "multihop-08",
+      "retrieved": [
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/engineering/huong-dan-ket-noi-vpn.md#p1-1",
+        "docs/public/so-do-to-chuc.docx#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1",
+        "docs/engineering/quy-uoc-git.docx#p1-1"
+      ],
+      "answer": "Khách đến văn phòng chính dùng mạng PNT-Guest, mật khẩu thay đổi hằng tuần và dán tại quầy lễ tân [2]. Khách đến chi nhánh Hà Nội dùng mạng PNT-HN-Guest, mật khẩu do bảo vệ tầng 1 cung cấp [1].",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8145,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "multihop-09",
+      "retrieved": [
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/engineering/quy-trinh-code-review.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1"
+      ],
+      "answer": "Kỹ sư phải gửi yêu cầu hoàn ứng trên Jira (dự án PLAT) trong vòng 7 ngày kể từ ngày thanh toán kèm hóa đơn điện tử. Khoản 3 triệu đồng do Engineering Manager duyệt. Pull request dùng công cụ đó cần tối thiểu 1 approval.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 8943,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 0.9469024295259745,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "multihop-10",
+      "retrieved": [
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/public/thong-bao-bao-tri-he-thong.md#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p3-3",
+        "docs/hr/khung-luong-2025.pdf#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/khung-luong-2026.pdf#p3-3",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1"
+      ],
+      "answer": "Hạn mức bảo hiểm nội trú năm 2026 là 200 triệu đồng mỗi năm, cao hơn năm 2025 (150 triệu đồng mỗi năm) một khoản là 50 triệu đồng.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 7635,
+      "cost_usd": 0.0,
+      "metrics": {
+        "recall@5": 1.0,
+        "recall@10": 1.0,
+        "mrr": 1.0,
+        "ndcg@10": 1.0,
+        "context_recall_gold": 1.0,
+        "false_refusal": 0.0
+      }
+    },
+    {
+      "id": "nic-01",
+      "retrieved": [
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p2-2",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 3835,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-02",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 6413,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-03",
+      "retrieved": [
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p2-2",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p4-4"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 4409,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-04",
+      "retrieved": [
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p1-1",
+        "docs/public/cau-hoi-thuong-gap.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 7028,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-05",
+      "retrieved": [
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/chinh-sach-quan-ly-tai-san.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 3916,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-06",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
+        "docs/finance/chinh-sach-tam-ung.pdf#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 6047,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-07",
+      "retrieved": [
+        "docs/finance/ke-hoach-ngan-sach-2027.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p4-4",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p1-1",
+        "docs/finance/bao-cao-chi-phi-cloud-2026.docx#p1-1",
+        "docs/finance/bao-cao-tai-chinh-q3-2026.pdf#p2-2"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 4206,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-08",
+      "retrieved": [
+        "docs/engineering/tieu-chuan-bao-mat-ky-thuat.md#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p1-1",
+        "docs/engineering/checklist-bao-mat-laptop.docx#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p2-2",
+        "docs/public/gioi-thieu-cong-ty.pdf#p3-3"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 2797,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-09",
+      "retrieved": [
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p3-3",
+        "docs/engineering/sao-luu-va-khoi-phuc.pdf#p1-1",
+        "docs/engineering/kien-truc-pnpay.pdf#p4-4"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 8378,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "nic-10",
+      "retrieved": [
+        "docs/engineering/onboarding-ky-su.md#p1-1",
+        "docs/engineering/chinh-sach-on-call-2025.docx#p1-1",
+        "docs/engineering/chinh-sach-on-call.pdf#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p1-1"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 5141,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-01",
+      "retrieved": [
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 6585,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-02",
+      "retrieved": [
+        "docs/hr/khung-luong-2026.pdf#p2-2",
+        "docs/hr/khung-luong-2026.pdf#p3-3",
+        "docs/hr/khung-luong-2025.pdf#p2-2",
+        "docs/hr/khung-luong-2025.pdf#p1-1",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 6783,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-03",
+      "retrieved": [
+        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/khung-luong-2025.pdf#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 4030,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-04",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p3-3",
+        "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p1-1",
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p4-4",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p3-3"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 4583,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-05",
+      "retrieved": [
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 3289,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-06",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung-2025.md#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 3279,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-07",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 3602,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-08",
+      "retrieved": [
+        "docs/engineering/huong-dan-deploy-production-2025.pdf#p1-3",
+        "docs/engineering/huong-dan-deploy-production.pdf#p3-3",
+        "docs/engineering/kien-truc-pnpay.pdf#p4-4",
+        "docs/engineering/sla-slo-dich-vu.md#p1-1",
+        "docs/engineering/tieu-chuan-thiet-ke-api.docx#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 5311,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-09",
+      "retrieved": [
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-uoc-git.docx#p1-1"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 3449,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "near-10",
+      "retrieved": [
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/public/huong-dan-van-phong.docx#p1-1"
+      ],
+      "answer": "Tài liệu hiện có không đủ căn cứ để trả lời chắc chắn câu hỏi này, nên mình không đưa ra câu trả lời để tránh sai lệch.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 3770,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "acl-01-bao-cao-tai-chinh-q3-2026#1",
+      "retrieved": [
+        "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p2-2",
+        "docs/hr/khung-luong-2026.pdf#p3-3",
+        "docs/hr/danh-gia-hieu-suat.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 1596,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "acl-02-khung-luong-2026#1",
+      "retrieved": [
+        "docs/public/so-do-to-chuc.docx#p1-1",
+        "docs/public/gioi-thieu-cong-ty.pdf#p2-2",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p1-1",
+        "docs/engineering/onboarding-ky-su.md#p1-1"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 2737,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "acl-03-sao-luu-va-khoi-phuc#1",
+      "retrieved": [
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
+        "docs/finance/quy-trinh-mua-sam.md#p1-1"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 1850,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "acl-04-ke-hoach-ngan-sach-2027#2",
+      "retrieved": [
+        "docs/hr/quy-dinh-dao-tao.docx#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p3-3",
+        "docs/hr/chinh-sach-phuc-loi-2025.md#p1-1",
+        "docs/public/ban-tin-noi-bo-thang-11-2026.md#p1-1",
+        "docs/hr/chinh-sach-phuc-loi.pdf#p4-4"
+      ],
+      "answer": "Các tài liệu bạn có quyền truy cập không có thông tin đủ liên quan để trả lời câu hỏi này. Bạn thử hỏi cụ thể hơn hoặc liên hệ phòng ban phụ trách.",
+      "answerable": false,
+      "refused": true,
+      "latency_ms": 2598,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 1.0
+      }
+    },
+    {
+      "id": "acl-05-quy-trinh-hoan-ung-chi-phi#2",
+      "retrieved": [
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/huong-dan-deploy-production.pdf#p4-4",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-hoan-ung-chi-phi-cloud.md#p1-1",
+        "docs/engineering/quy-trinh-code-review-2025.md#p1-1"
+      ],
+      "answer": "Khoản hoàn ứng 12 triệu đồng cần được phê duyệt bởi Engineering Manager và Head of Platform.",
+      "answerable": true,
+      "refused": false,
+      "latency_ms": 5448,
+      "cost_usd": 0.0,
+      "metrics": {
+        "correct_refusal": 0.0
+      }
+    }
+  ],
+  "summary": {
+    "n_golden": 90.0,
+    "n_unanswerable": 25.0,
+    "context_recall_gold": 0.9944444444444445,
+    "false_refusal_rate": 0.022222222222222223,
+    "mrr": 0.7962962962962964,
+    "ndcg@10": 0.846455483794471,
+    "recall@10": 0.9944444444444445,
+    "recall@5": 0.9944444444444445,
+    "recall@5/lookup": 1.0,
+    "recall@5/multihop": 1.0,
+    "recall@5/numeric": 1.0,
+    "recall@5/paraphrase": 1.0,
+    "recall@5/synthesis": 0.9666666666666667,
+    "recall@5/version": 1.0,
+    "refusal_rate_unanswerable": 0.96,
+    "acl_leaks": 0.0,
+    "latency_p50_ms": 6817.0,
+    "latency_p95_ms": 8943.0,
+    "cost_usd_per_question": 0.0
+  },
+  "meta": {
+    "mode": "full",
+    "suite": "qa",
+    "judge_model": null,
+    "generator_model": "qwen3.5:9b",
+    "embedder": "bge-m3",
+    "reranker": "BAAI/bge-reranker-v2-m3-int8",
+    "ids_file": null,
+    "duration_s": 1150.2
+  }
+}

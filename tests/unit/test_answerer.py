@@ -22,7 +22,7 @@ from tests.unit.gen_fixtures import CONTEXTS
 
 def test_prompt_is_versioned_and_complete() -> None:
     p = load_prompt("answer")
-    assert p["_version"] == "v1" and {"system", "user"} <= p.keys()
+    assert p["_version"] == "v2" and {"system", "user"} <= p.keys()
     assert "{contexts}" in p["user"] and "{question}" in p["user"]
     assert {"system", "user"} <= load_prompt("answer_stream").keys()
 

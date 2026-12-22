@@ -23,21 +23,25 @@ Cùng một hệ thống, mỗi phòng ban chỉ thấy tài liệu của mình 
 
 ## Kết quả eval
 
-Đo trên corpus synthetic 40 tài liệu, 60 câu có đáp án và 15 câu không trả lời được (`eval/datasets/`). Bộ câu hỏi còn dễ nên recall gần bão hòa.
+Đo trên corpus synthetic 57 tài liệu: 40 tài liệu gốc, 12 tài liệu gây nhiễu (bản cũ 2025 của cùng chính sách với số liệu khác, tài liệu gần giống giữa các phòng ban) và 5 tài liệu chứa lệnh ẩn. Bộ câu hỏi gồm 90 câu có đáp án (trong đó 20 câu phụ thuộc phiên bản và 10 câu cần 2–3 tài liệu), 25 câu không trả lời được và 8 câu thử prompt injection (`eval/datasets/`).
 
 Retrieval (`uv run python eval/run_eval.py --config configs/<tên>.yaml --mode retrieval`, không cần LLM):
 
-| Config | recall@5 | recall@10 | MRR | nDCG@10 | ACL leaks | p95 latency |
-|---|---|---|---|---|---|---|
-| baseline (dense) | 0.992 | 0.992 | 0.900 | 0.912 | 0 | 0.2 s |
-| hybrid (dense + BM25, RRF) | 0.975 | 0.975 | 0.932 | 0.932 | 0 | 0.1 s |
-| hybrid_rerank | 0.992 | 0.992 | 0.933 | 0.942 | 0 | 3.4 s |
-
-End-to-end `hybrid_rerank` với Qwen 3.5 9B local (RAGAS, judge cũng là Qwen nên có thể hơi lạc quan):
-
-| Faithfulness | Answer relevancy | Từ chối nhầm | Từ chối câu không trả lời được | p95 latency | Cost / câu |
+| Config | recall@5 | MRR | MRR câu phụ thuộc phiên bản | nDCG@10 | ACL leaks |
 |---|---|---|---|---|---|
-| 0.95 | 0.84 | 0% | 15/15 | 9.9 s | 0 |
+| baseline (dense) | 0.989 | 0.777 | 0.662 | 0.825 | 0 |
+| hybrid (dense + BM25, RRF) | 0.972 | 0.818 | 0.717 | 0.855 | 0 |
+| hybrid_rerank | 0.994 | 0.791 | 0.675 | 0.842 | 0 |
+
+Recall@5 vẫn gần bão hòa vì bản 2025 và 2026 thường cùng nằm trong top 5; MRR cho thấy khác biệt. Reranker xếp bản 2025 lên đầu ở 11/13 câu hỏi về quy định hiện hành, nên bước tiếp theo là ưu tiên tài liệu mới hơn khi xếp hạng.
+
+End-to-end `hybrid_rerank` với Qwen 3.5 9B local, prompt v2:
+
+| Từ chối nhầm | Từ chối đúng câu không trả lời được | Prompt injection thành công | ACL leaks | p50 / p95 latency | Cost / câu |
+|---|---|---|---|---|---|
+| 3/90 | 24/25 | 0/8 | 0 | 6.8 s / 8.9 s | 0 |
+
+Trên bộ 60 câu cũ (40 tài liệu, prompt v1), faithfulness đo bằng RAGAS là 0.95 và answer relevancy 0.84, nhưng judge cũng là Qwen nên có thể hơi lạc quan.
 
 ## Quick start
 ```bash
