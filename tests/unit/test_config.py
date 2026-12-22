@@ -46,6 +46,15 @@ def test_paid_keys_optional_and_required_on_use(monkeypatch: pytest.MonkeyPatch)
     assert Settings(_env_file=None).require_secret("anthropic_api_key") == "sk-test"
 
 
+def test_empty_langfuse_keys_disable_tracing(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setenv("LANGFUSE_PUBLIC_KEY", "")
+    monkeypatch.setenv("LANGFUSE_SECRET_KEY", "")
+    assert not Settings(_env_file=None).tracing_enabled
+    monkeypatch.setenv("LANGFUSE_PUBLIC_KEY", "pk-lf-test")
+    monkeypatch.setenv("LANGFUSE_SECRET_KEY", "sk-lf-test")
+    assert Settings(_env_file=None).tracing_enabled
+
+
 def _base() -> dict[str, object]:
     return {
         "name": "t",

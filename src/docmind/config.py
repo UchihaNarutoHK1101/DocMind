@@ -59,7 +59,11 @@ class Settings(BaseSettings):
 
     @property
     def tracing_enabled(self) -> bool:
-        return self.langfuse_public_key is not None and self.langfuse_secret_key is not None
+        # An empty ``LANGFUSE_PUBLIC_KEY=`` in .env parses as SecretStr(""), not None.
+        return all(
+            key is not None and key.get_secret_value()
+            for key in (self.langfuse_public_key, self.langfuse_secret_key)
+        )
 
     def require_secret(self, name: str) -> str:
         """Return the secret value of field ``name`` or raise a clear error if it is unset."""
