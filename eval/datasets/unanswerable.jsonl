@@ -8,6 +8,16 @@
 {"id": "nic-08", "question": "Hệ thống CRM nội bộ của công ty là phần mềm nào?", "department": "Engineering", "reason": "not_in_corpus"}
 {"id": "nic-09", "question": "Khách hàng PNPay được hoàn tiền thế nào khi giao dịch bị lỗi?", "department": "Engineering", "reason": "not_in_corpus"}
 {"id": "nic-10", "question": "Công ty có chương trình nghỉ dài hạn sabbatical cho kỹ sư không?", "department": "Engineering", "reason": "not_in_corpus"}
+{"id": "near-01", "question": "Chính sách nghỉ phép năm 2024 cho nhân viên chính thức bao nhiêu ngày phép?", "department": "HR", "reason": "not_in_corpus"}
+{"id": "near-02", "question": "Khung lương Staff (L5) khối Kỹ thuật năm 2025 là bao nhiêu?", "department": "HR", "reason": "not_in_corpus"}
+{"id": "near-03", "question": "Hạn mức bảo hiểm ngoại trú năm 2025 là bao nhiêu?", "department": "HR", "reason": "not_in_corpus"}
+{"id": "near-04", "question": "Phụ cấp internet làm việc từ xa năm 2024 là bao nhiêu?", "department": "HR", "reason": "not_in_corpus"}
+{"id": "near-05", "question": "Năm 2024 mỗi lần được tạm ứng tối đa bao nhiêu?", "department": "Finance", "reason": "not_in_corpus"}
+{"id": "near-06", "question": "Năm 2024 phụ cấp lưu trú công tác trong nước là bao nhiêu?", "department": "Finance", "reason": "not_in_corpus"}
+{"id": "near-07", "question": "Trần tiền khách sạn khi công tác nước ngoài theo chính sách 2025 là bao nhiêu?", "department": "Finance", "reason": "not_in_corpus"}
+{"id": "near-08", "question": "Theo hướng dẫn deploy năm 2024, canary chạy bao nhiêu phần trăm lưu lượng?", "department": "Engineering", "reason": "not_in_corpus"}
+{"id": "near-09", "question": "Hoàn ứng chi phí cloud trên 50 triệu đồng có cần CTO duyệt không?", "department": "Engineering", "reason": "not_in_corpus"}
+{"id": "near-10", "question": "Chi nhánh Hà Nội có phòng server riêng không?", "department": "Engineering", "reason": "not_in_corpus"}
 {"id": "acl-01-bao-cao-tai-chinh-q3-2026#1", "question": "Doanh thu quý 3/2026 là bao nhiêu?", "department": "HR", "reason": "other_department"}
 {"id": "acl-02-khung-luong-2026#1", "question": "Khung lương Senior (L4) khối Kỹ thuật là bao nhiêu?", "department": "Engineering", "reason": "other_department"}
 {"id": "acl-03-sao-luu-va-khoi-phuc#1", "question": "RPO và RTO của hệ thống cấp 1 là bao nhiêu?", "department": "Finance", "reason": "other_department"}

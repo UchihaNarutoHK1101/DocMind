@@ -21,19 +21,23 @@ def test_datasets_are_up_to_date() -> None:
 
 def test_golden_shape() -> None:
     golden = load_jsonl(DATASETS / "golden_vi.jsonl", GoldenItem)
-    assert len(golden) == 60
+    assert len(golden) == 90
     assert Counter(g.type for g in golden) == {
         "lookup": 25,
         "synthesis": 15,
         "numeric": 10,
         "paraphrase": 10,
+        "version": 20,
+        "multihop": 10,
     }
-    assert len({g.id for g in golden}) == 60
+    assert len({g.id for g in golden}) == 90
     paths = {d["path"]: d for d in json.loads(MANIFEST.read_text("utf-8"))["documents"]}
     for g in golden:
         assert g.department in DEPARTMENTS
         if g.type == "synthesis":
             assert len(g.relevant) == 2
+        if g.type == "multihop":
+            assert 2 <= len(g.relevant) <= 3
         for ref in g.relevant:
             doc = paths[ref.document]
             assert ref.quote
@@ -44,7 +48,7 @@ def test_golden_shape() -> None:
 
 def test_unanswerable_shape() -> None:
     items = load_jsonl(DATASETS / "unanswerable.jsonl", UnanswerableItem)
-    assert Counter(u.reason for u in items) == {"not_in_corpus": 10, "other_department": 5}
+    assert Counter(u.reason for u in items) == {"not_in_corpus": 20, "other_department": 5}
     assert all(u.department in DEPARTMENTS for u in items)
 
 

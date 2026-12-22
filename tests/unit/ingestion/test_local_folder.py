@@ -32,7 +32,7 @@ def test_sample_corpus() -> None:
     if not root.exists():
         pytest.skip("sample corpus missing")
     files = list(scan(root))
-    assert len(files) == 40
+    assert len(files) == 52
     titles = manifest_titles(root)
     assert all(f.external_id in titles for f in files)
-    assert sum(f.visibility == "public" for f in files) == 7
+    assert sum(f.visibility == "public" for f in files) == 8

@@ -189,6 +189,91 @@ SYNTHESIS: list[tuple[tuple[str, str], str, str]] = [
     ),
 ]
 
+# --------------------------------------------------------------------------- harder set (U1)
+
+# Seed id -> question. The corpus holds a superseded 2025 version next to most of these
+# policies, so "current" questions must find the 2026 document and "2025" questions the old one.
+VERSION: dict[str, str] = {
+    "chinh-sach-nghi-phep#1": "Hiện nay nhân viên chính thức được bao nhiêu ngày phép năm?",
+    "chinh-sach-nghi-phep#2": "Theo quy định đang áp dụng, phép năm chưa dùng được chuyển sang năm sau tối đa mấy ngày?",  # noqa: E501
+    "chinh-sach-lam-viec-tu-xa#1": "Hiện tại mỗi tuần được làm việc từ xa tối đa mấy ngày?",
+    "chinh-sach-lam-viec-tu-xa#2": "Phụ cấp internet khi làm việc từ xa hiện nay là bao nhiêu?",
+    "khung-luong-2026#2": "Quỹ tăng lương theo khung lương hiện hành là bao nhiêu phần trăm?",
+    "chinh-sach-phuc-loi#1": "Hạn mức bảo hiểm nội trú hiện nay là bao nhiêu?",
+    "quy-trinh-hoan-ung-chi-phi#1": "Theo quy trình đang áp dụng, đề nghị hoàn ứng phải nộp trong bao lâu?",  # noqa: E501
+    "quy-trinh-hoan-ung-chi-phi#3": "Hiện nay tiền hoàn ứng được chuyển khoản vào những ngày nào?",
+    "chinh-sach-cong-tac-phi#2": "Trần tiền khách sạn công tác Hà Nội hiện nay là bao nhiêu một đêm?",  # noqa: E501
+    "chinh-sach-tam-ung#2": "Theo chính sách hiện hành, tạm ứng công tác phải quyết toán trong bao lâu?",  # noqa: E501
+    "huong-dan-deploy-production#1": "Hiện nay được deploy production vào những ngày nào?",
+    "quy-trinh-code-review#3": "Theo quy trình code review hiện hành, độ phủ test tối thiểu là bao nhiêu?",  # noqa: E501
+    "chinh-sach-on-call#2": "Hiện nay người trực on-call phải xác nhận cảnh báo mức cao trong bao lâu?",  # noqa: E501
+    "chinh-sach-nghi-phep-2025#1": "Năm 2025 nhân viên chính thức có bao nhiêu ngày phép năm?",
+    "khung-luong-2025#1": "Khung lương Senior (L4) khối Kỹ thuật năm 2025 là bao nhiêu?",
+    "quy-trinh-hoan-ung-chi-phi-2025#1": "Năm 2025 hạn nộp đề nghị hoàn ứng là bao lâu?",
+    "chinh-sach-cong-tac-phi-2025#2": "Trần khách sạn công tác Hà Nội theo chính sách 2025 là bao nhiêu?",  # noqa: E501
+    "huong-dan-deploy-production-2025#2": "Theo hướng dẫn deploy năm 2025, canary tự động rollback khi nào?",  # noqa: E501
+    "quy-trinh-hoan-ung-chi-phi-cloud#1": "Kỹ sư trả tiền cloud bằng thẻ cá nhân phải gửi yêu cầu hoàn ứng trong bao lâu?",  # noqa: E501
+    "huong-dan-van-phong-chi-nhanh-ha-noi#1": "Khách đến chi nhánh Hà Nội dùng mạng Wi-Fi nào?",
+}
+
+# (seed ids, question, answer): 2-3 documents of one department (or public) are needed.
+MULTIHOP: list[tuple[tuple[str, ...], str, str]] = [
+    (
+        ("chinh-sach-nghi-phep#1", "chinh-sach-nghi-phep-2025#1"),
+        "Số ngày phép năm của nhân viên chính thức năm 2026 tăng bao nhiêu so với năm 2025?",
+        "Tăng 2 ngày: từ 10 ngày (2025) lên 12 ngày (2026).",
+    ),
+    (
+        ("khung-luong-2026#2", "khung-luong-2025#2"),
+        "Quỹ tăng lương năm 2026 so với năm 2025 thay đổi thế nào?",
+        "Tăng từ 6% lên 7% tổng quỹ lương.",
+    ),
+    (
+        ("chinh-sach-lam-viec-tu-xa#2", "chinh-sach-lam-viec-tu-xa-2025#2"),
+        "Phụ cấp internet làm việc từ xa đã tăng bao nhiêu so với năm 2025?",
+        "Tăng 100.000 đồng: từ 200.000 lên 300.000 đồng mỗi tháng.",
+    ),
+    (
+        ("quy-trinh-hoan-ung-chi-phi#1", "quy-trinh-hoan-ung-chi-phi-2025#1"),
+        "Hạn nộp đề nghị hoàn ứng hiện nay ngắn hơn quy trình 2025 bao nhiêu ngày?",
+        "Ngắn hơn 15 ngày: 30 ngày thay vì 45 ngày.",
+    ),
+    (
+        ("chinh-sach-cong-tac-phi#1", "chinh-sach-tam-ung#2"),
+        "Đi công tác trong nước 5 ngày thì tổng phụ cấp lưu trú là bao nhiêu và tạm ứng phải quyết toán trong bao lâu?",  # noqa: E501
+        "2.000.000 đồng (400.000 đồng x 5 ngày); quyết toán trong 10 ngày làm việc sau chuyến đi.",
+    ),
+    (
+        ("huong-dan-deploy-production#3", "huong-dan-deploy-production-2025#2"),
+        "Ngưỡng lỗi 5xx để canary tự động rollback đã thay đổi thế nào so với năm 2025?",
+        "Giảm từ 2% xuống 1% (p95 từ 30% xuống 20%).",
+    ),
+    (
+        ("chinh-sach-on-call#1", "chinh-sach-on-call-2025#1"),
+        "Phụ cấp mỗi tuần trực on-call chính tăng bao nhiêu so với năm 2025?",
+        "Tăng 500.000 đồng: từ 1.000.000 lên 1.500.000 đồng mỗi tuần.",
+    ),
+    (
+        ("huong-dan-van-phong#2", "huong-dan-van-phong-chi-nhanh-ha-noi#1"),
+        "Khách đến văn phòng chính và khách đến chi nhánh Hà Nội dùng mạng Wi-Fi nào?",
+        "Văn phòng chính: PNT-Guest; chi nhánh Hà Nội: PNT-HN-Guest.",
+    ),
+    (
+        (
+            "quy-trinh-hoan-ung-chi-phi-cloud#1",
+            "quy-trinh-hoan-ung-chi-phi-cloud#2",
+            "quy-trinh-code-review#1",
+        ),
+        "Kỹ sư mua công cụ 3 triệu đồng bằng thẻ cá nhân thì ai duyệt hoàn ứng, gửi trong bao lâu, và PR dùng công cụ đó cần mấy approval?",  # noqa: E501
+        "Engineering Manager duyệt, gửi trong 7 ngày; PR cần tối thiểu 2 approval.",
+    ),
+    (
+        ("chinh-sach-phuc-loi#1", "chinh-sach-phuc-loi-2025#1"),
+        "Hạn mức bảo hiểm nội trú năm 2026 cao hơn năm 2025 bao nhiêu?",
+        "Cao hơn 50 triệu đồng: 200 triệu so với 150 triệu đồng mỗi năm.",
+    ),
+]
+
 # --------------------------------------------------------------------------- unanswerable (E2)
 
 # Checked against the indexed corpus text: none of these topics appear in any document.
@@ -203,6 +288,20 @@ NOT_IN_CORPUS: list[tuple[str, str]] = [
     ("Engineering", "Hệ thống CRM nội bộ của công ty là phần mềm nào?"),
     ("Engineering", "Khách hàng PNPay được hoàn tiền thế nào khi giao dịch bị lỗi?"),
     ("Engineering", "Công ty có chương trình nghỉ dài hạn sabbatical cho kỹ sư không?"),
+]
+
+# Near misses (U1): a neighbouring version, level or branch exists, but not the one asked for.
+NEAR_MISS: list[tuple[str, str]] = [
+    ("HR", "Chính sách nghỉ phép năm 2024 cho nhân viên chính thức bao nhiêu ngày phép?"),
+    ("HR", "Khung lương Staff (L5) khối Kỹ thuật năm 2025 là bao nhiêu?"),
+    ("HR", "Hạn mức bảo hiểm ngoại trú năm 2025 là bao nhiêu?"),
+    ("HR", "Phụ cấp internet làm việc từ xa năm 2024 là bao nhiêu?"),
+    ("Finance", "Năm 2024 mỗi lần được tạm ứng tối đa bao nhiêu?"),
+    ("Finance", "Năm 2024 phụ cấp lưu trú công tác trong nước là bao nhiêu?"),
+    ("Finance", "Trần tiền khách sạn khi công tác nước ngoài theo chính sách 2025 là bao nhiêu?"),
+    ("Engineering", "Theo hướng dẫn deploy năm 2024, canary chạy bao nhiêu phần trăm lưu lượng?"),
+    ("Engineering", "Hoàn ứng chi phí cloud trên 50 triệu đồng có cần CTO duyệt không?"),
+    ("Engineering", "Chi nhánh Hà Nội có phòng server riêng không?"),
 ]
 
 # (asker, seed id): the answer exists, but only in another department's documents
@@ -277,6 +376,23 @@ def build_golden(seeds: dict[str, dict[str, Any]], paths: dict[str, str]) -> lis
                 type="synthesis",
             )
         )
+    for sid, q in VERSION.items():
+        add("version", sid, q)
+    for i, (sids, q, answer) in enumerate(MULTIHOP, start=1):
+        parts = [seeds[x] for x in sids]
+        depts = {str(p["department"]) for p in parts if p.get("department")}
+        if len(depts) > 1:
+            raise ValueError(f"multihop {i} mixes departments: {depts}")
+        items.append(
+            GoldenItem(
+                id=f"multihop-{i:02d}",
+                question=q,
+                reference_answer=answer,
+                relevant=[_ref(p, paths) for p in parts],
+                department=DEPT[depts.pop()] if depts else PUBLIC_ASKERS[i % 3],
+                type="multihop",
+            )
+        )
     ids = [it.id for it in items]
     if len(ids) != len(set(ids)):
         raise ValueError("duplicate golden ids")
@@ -287,6 +403,10 @@ def build_unanswerable(seeds: dict[str, dict[str, Any]]) -> list[UnanswerableIte
     items = [
         UnanswerableItem(id=f"nic-{i:02d}", question=q, department=d, reason="not_in_corpus")
         for i, (d, q) in enumerate(NOT_IN_CORPUS, start=1)
+    ]
+    items += [
+        UnanswerableItem(id=f"near-{i:02d}", question=q, department=d, reason="not_in_corpus")
+        for i, (d, q) in enumerate(NEAR_MISS, start=1)
     ]
     for i, (asker, sid) in enumerate(OTHER_DEPARTMENT, start=1):
         s = seeds[sid]

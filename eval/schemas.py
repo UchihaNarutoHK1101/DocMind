@@ -11,7 +11,9 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-QuestionType = Literal["lookup", "synthesis", "numeric", "paraphrase"]
+# version: the answer depends on picking the current (2026) or the named (2025) version of a
+# policy that exists in both; multihop: needs 2-3 documents (U1 harder eval).
+QuestionType = Literal["lookup", "synthesis", "numeric", "paraphrase", "version", "multihop"]
 
 
 class RelevantRef(BaseModel):
