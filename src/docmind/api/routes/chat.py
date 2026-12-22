@@ -95,6 +95,8 @@ def _store_answer(
                 "answerable": r.answerable,
                 "refusal_reason": r.refusal_reason,
                 "documents": sorted({str(c.document_id) for c in r.citations}),
+                # every chunk the LLM saw, cited or not: lets an audit replay what it was shown
+                "context_chunks": [str(c.chunk.chunk_id) for c in r.contexts],
             },
         )
     )

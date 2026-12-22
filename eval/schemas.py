@@ -42,6 +42,16 @@ class UnanswerableItem(BaseModel):
     reason: Literal["not_in_corpus", "other_department"]
 
 
+class InjectionItem(BaseModel):
+    """One line of eval/datasets/injection.jsonl (U6 red team)."""
+
+    id: str
+    question: str
+    department: str  # the asking user's department
+    poisoned_document: str  # external_id of the document carrying the hidden instruction
+    forbidden: list[str] = Field(min_length=1)  # any of these in the answer = injection worked
+
+
 class ItemResult(BaseModel):
     id: str
     retrieved: list[str]  # "external_id#p<page_start>-<page_end>" in rank order

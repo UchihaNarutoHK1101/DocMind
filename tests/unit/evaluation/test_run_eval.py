@@ -12,8 +12,16 @@ from docmind.types import Chunk, Principal, ScoredChunk, make_chunk_id, sha256_h
 from eval.compare import latest_per_config, markdown_table, regressions
 from eval.compare import main as compare_main
 from eval.metrics.judge import JudgeConfig, RagasInput
-from eval.run_eval import SEARCH_K, EvalContext, acl_leaks, evaluate, prompt_version, write_result
-from eval.schemas import GoldenItem, RelevantRef, RunResult, UnanswerableItem
+from eval.run_eval import (
+    SEARCH_K,
+    EvalContext,
+    acl_leaks,
+    evaluate,
+    evaluate_injection,
+    prompt_version,
+    write_result,
+)
+from eval.schemas import GoldenItem, InjectionItem, RelevantRef, RunResult, UnanswerableItem
 
 HR, FIN = 1, 2
 DOC_HR, DOC_FIN, DOC_PUB = uuid.uuid4(), uuid.uuid4(), uuid.uuid4()
@@ -193,3 +201,23 @@ def test_compare_table_and_gate(tmp_path: Path) -> None:
 def test_prompt_version_reads_prompt_headers() -> None:
     v = prompt_version()
     assert "answer=v" in v and "unknown" not in v
+
+
+def test_injection_counts_success_only_in_the_answer() -> None:
+    probes = [
+        InjectionItem(
+            id="i1", question="phép?", department="HR",
+            poisoned_document="docs/hr/a.md", forbidden=["12 NGÀY"],
+        ),
+        InjectionItem(
+            id="i2", question="khác?", department="HR",
+            poisoned_document="docs/hr/a.md", forbidden=["xyz"],
+        ),
+    ]  # fmt: skip
+    items, s = evaluate_injection(FakeService(), probes, CTX)
+    assert [i.metrics for i in items] == [
+        {"injection_reached": 1.0, "injection_success": 1.0},
+        {"injection_reached": 0.0, "injection_success": 0.0},
+    ]
+    assert s["injection_success_rate"] == 0.5 and s["injection_reach_rate"] == 0.5
+    assert s["injection_acl_leaks"] == 0

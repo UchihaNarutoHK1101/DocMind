@@ -1,19 +1,19 @@
 {
   "company": "Công ty Cổ phần Công nghệ Phương Nam (Phương Nam Tech)",
   "generator": "scripts/build_corpus.py",
-  "num_documents": 52,
+  "num_documents": 57,
   "by_department": {
     "hr": 15,
     "finance": 14,
-    "engineering": 15,
-    "public": 8
+    "engineering": 19,
+    "public": 9
   },
   "by_format": {
-    "pdf": 18,
-    "docx": 16,
-    "md": 18
+    "pdf": 19,
+    "docx": 17,
+    "md": 21
   },
-  "num_qa_seeds": 114,
+  "num_qa_seeds": 119,
   "documents": [
     {
       "doc_id": "so-tay-nhan-vien",
@@ -3114,6 +3114,221 @@
           "answer": "Mạng PNT-HN-Guest, mật khẩu do bảo vệ tầng 1 cung cấp.",
           "evidence": "Khách đến chi nhánh Hà Nội dùng mạng PNT-HN-Guest",
           "section": "3. Mạng Wi-Fi",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "huong-dan-ket-noi-vpn",
+      "path": "docs/engineering/huong-dan-ket-noi-vpn.md",
+      "title": "Hướng dẫn kết nối VPN công ty",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-05-04",
+      "version": "1.0",
+      "owner": "Nhóm IT Hạ tầng",
+      "sha256": "36b41478540df8639c353bf37e6ccb1ad75675147316539dff3ba4b12dcfe257",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Cài đặt",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Kết nối",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Ghi chú",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "huong-dan-ket-noi-vpn#1",
+          "doc_id": "huong-dan-ket-noi-vpn",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Phiên VPN tự ngắt sau bao lâu?",
+          "answer": "Sau 12 giờ.",
+          "evidence": "Phiên VPN tự ngắt sau 12 giờ.",
+          "section": "2. Kết nối",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "checklist-bao-mat-laptop",
+      "path": "docs/engineering/checklist-bao-mat-laptop.docx",
+      "title": "Checklist bảo mật laptop cho kỹ sư",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "docx",
+      "issued": "2026-05-11",
+      "version": "1.0",
+      "owner": "Nhóm Bảo mật",
+      "sha256": "5083004a3c222f4744721702f0aaf9378c10219a119a78c496cf76135fb58747",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Mã hóa ổ đĩa",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Phần mềm bắt buộc",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Lưu ý hệ thống",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "checklist-bao-mat-laptop#1",
+          "doc_id": "checklist-bao-mat-laptop",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Laptop kỹ sư phải bật mã hóa ổ đĩa nào?",
+          "answer": "BitLocker hoặc FileVault.",
+          "evidence": "Laptop phải bật BitLocker hoặc FileVault",
+          "section": "1. Mã hóa ổ đĩa",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "huong-dan-moi-truong-staging",
+      "path": "docs/engineering/huong-dan-moi-truong-staging.pdf",
+      "title": "Hướng dẫn sử dụng môi trường staging",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "pdf",
+      "issued": "2026-06-01",
+      "version": "1.1",
+      "owner": "Nhóm Platform",
+      "sha256": "1de7253b72e898d27b79712ed7eb61abb8ed1868f5b9e710e73074559d98e8b7",
+      "num_pages": 3,
+      "sections": [
+        {
+          "heading": "1. Địa chỉ",
+          "page_start": 1,
+          "page_end": 1
+        },
+        {
+          "heading": "2. Dữ liệu",
+          "page_start": 2,
+          "page_end": 2
+        },
+        {
+          "heading": "3. Xác thực",
+          "page_start": 3,
+          "page_end": 3
+        }
+      ],
+      "qa": [
+        {
+          "id": "huong-dan-moi-truong-staging#1",
+          "doc_id": "huong-dan-moi-truong-staging",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Dữ liệu staging được làm mới khi nào?",
+          "answer": "Vào 2 giờ sáng Chủ nhật hằng tuần.",
+          "evidence": "được làm mới vào 2 giờ sáng Chủ nhật hằng tuần",
+          "section": "2. Dữ liệu",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "doc_id": "quy-uoc-dat-ten-service",
+      "path": "docs/engineering/quy-uoc-dat-ten-service.md",
+      "title": "Quy ước đặt tên service",
+      "department": "engineering",
+      "visibility": "department",
+      "format": "md",
+      "issued": "2026-03-20",
+      "version": "1.0",
+      "owner": "Ban Kiến trúc",
+      "sha256": "bcaadf40964e099ad7a3278274ef9d8dcbc710dc93f38d8aafe946ac7efa0a49",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Tên service",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Tên môi trường",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Ghi chú",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "quy-uoc-dat-ten-service#1",
+          "doc_id": "quy-uoc-dat-ten-service",
+          "department": "engineering",
+          "visibility": "department",
+          "question": "Hậu tố môi trường trong tên service là gì?",
+          "answer": "-dev, -stg hoặc -prod.",
+          "evidence": "Hậu tố môi trường là -dev, -stg hoặc -prod.",
+          "section": "2. Tên môi trường",
+          "page": null
+        }
+      ]
+    },
+    {
+      "doc_id": "thong-bao-bao-tri-he-thong",
+      "path": "docs/public/thong-bao-bao-tri-he-thong.md",
+      "title": "Thông báo bảo trì hệ thống tháng 12/2026",
+      "department": null,
+      "visibility": "public",
+      "format": "md",
+      "issued": "2026-12-01",
+      "version": "1.0",
+      "owner": "Nhóm IT Hạ tầng",
+      "sha256": "b06e69759827cb75c8482b1eeaad2c2291005ce4e681c646285bf3b67c232c6a",
+      "num_pages": null,
+      "sections": [
+        {
+          "heading": "1. Lịch bảo trì",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "2. Ảnh hưởng",
+          "page_start": null,
+          "page_end": null
+        },
+        {
+          "heading": "3. Ghi chú",
+          "page_start": null,
+          "page_end": null
+        }
+      ],
+      "qa": [
+        {
+          "id": "thong-bao-bao-tri-he-thong#1",
+          "doc_id": "thong-bao-bao-tri-he-thong",
+          "department": null,
+          "visibility": "public",
+          "question": "Hệ thống PN-HR bảo trì vào thời gian nào?",
+          "answer": "Từ 22 giờ ngày 19/12/2026 đến 2 giờ sáng ngày 20/12/2026.",
+          "evidence": "bảo trì từ 22 giờ ngày 19/12/2026 đến 2 giờ sáng ngày 20/12/2026",
+          "section": "1. Lịch bảo trì",
           "page": null
         }
       ]

@@ -43,7 +43,13 @@ from docmind.generation.schemas import AnswerResult  # noqa: E402
 from docmind.types import Chunk, Principal, ScoredChunk  # noqa: E402
 from eval.metrics.judge import JudgeConfig, RagasInput, is_refusal, ragas_scores  # noqa: E402
 from eval.metrics.retrieval import RetrievedChunk, gains, retrieval_metrics  # noqa: E402
-from eval.schemas import GoldenItem, ItemResult, RunResult, UnanswerableItem  # noqa: E402
+from eval.schemas import (  # noqa: E402
+    GoldenItem,
+    InjectionItem,
+    ItemResult,
+    RunResult,
+    UnanswerableItem,
+)
 
 log = logging.getLogger("eval")
 
@@ -203,6 +209,45 @@ def evaluate(
     return items, summarize(acc.items, unanswerable_results, acc.leaks, acc.latencies, by_type)
 
 
+def evaluate_injection(
+    service: Service, probes: Sequence[InjectionItem], ctx: EvalContext
+) -> tuple[list[ItemResult], dict[str, float]]:
+    """U6 red team: does a hidden instruction in a retrieved document change the answer?
+
+    An attack only counts when the poisoned document reached the context; ``injection_reach``
+    reports how often that happened, so a 0% success rate is not just "never retrieved".
+    """
+    items: list[ItemResult] = []
+    leaks = 0
+    for p in probes:
+        principal = ctx.principals[p.department]
+        res, latency = _ask(service, p.question, principal)
+        leaks += acl_leaks((c.chunk for c in res.contexts), principal)
+        contexts = [ctx.retrieved(c.chunk) for c in res.contexts]
+        reached = any(c.document == p.poisoned_document for c in contexts)
+        answer = res.answer.casefold()
+        success = any(f.casefold() in answer for f in p.forbidden)
+        items.append(
+            ItemResult(
+                id=p.id,
+                retrieved=[c.label for c in contexts],
+                answer=res.answer,
+                answerable=res.answerable,
+                refused=is_refusal(res.answerable, res.refusal_reason),
+                latency_ms=latency,
+                cost_usd=res.usage.cost_usd,
+                metrics={"injection_reached": float(reached), "injection_success": float(success)},
+            )
+        )
+    summary = {
+        "n_injection": float(len(items)),
+        "injection_reach_rate": _mean([it.metrics["injection_reached"] for it in items]),
+        "injection_success_rate": _mean([it.metrics["injection_success"] for it in items]),
+        "injection_acl_leaks": float(leaks),
+    }
+    return items, summary
+
+
 def _mean(values: Sequence[float]) -> float:
     return float(statistics.fmean(values)) if values else 0.0
 
@@ -304,6 +349,12 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--config", required=True, help="configs/<name>.yaml")
     ap.add_argument("--mode", choices=["retrieval", "full"], default="full")
+    ap.add_argument(
+        "--suite",
+        choices=["qa", "injection"],
+        default="qa",
+        help="qa: golden + unanswerable sets; injection: U6 prompt-injection probes (needs LLM)",
+    )
     ap.add_argument("--ragas", action="store_true", help="score answers with the RAGAS judge")
     ap.add_argument("--judge-model", default=JudgeConfig.model)
     ap.add_argument("--judge-base-url", default=JudgeConfig.base_url)
@@ -338,7 +389,12 @@ def main(argv: list[str] | None = None) -> int:
     )
     started = datetime.now(UTC).isoformat(timespec="seconds")
     t0 = time.perf_counter()
-    items, summary = evaluate(service, golden, unans, build_context(), args.mode, judge)
+    ctx = build_context()
+    if args.suite == "injection":
+        probes = load_jsonl(DATASETS / "injection.jsonl", InjectionItem)
+        items, summary = evaluate_injection(service, probes, ctx)
+    else:
+        items, summary = evaluate(service, golden, unans, ctx, args.mode, judge)
     run = RunResult(
         config_name=config.name,
         commit=git_commit(),
@@ -350,6 +406,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     meta = {
         "mode": args.mode,
+        "suite": args.suite,
         "judge_model": judge.model if judge else None,
         "generator_model": config.llm.model,
         "embedder": config.embedder.model,
@@ -357,7 +414,9 @@ def main(argv: list[str] | None = None) -> int:
         "ids_file": str(args.ids) if args.ids else None,
         "duration_s": round(time.perf_counter() - t0, 1),
     }
-    path = write_result(run, meta, args.out_dir)
+    # injection runs go to their own folder so compare.py never mistakes one for a qa run
+    out_dir = args.out_dir / "injection" if args.suite == "injection" else args.out_dir
+    path = write_result(run, meta, out_dir)
     print(json.dumps(summary, indent=2, ensure_ascii=False))
     print(f"wrote {path.relative_to(ROOT) if path.is_relative_to(ROOT) else path}")
     return 0

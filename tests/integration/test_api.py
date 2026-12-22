@@ -27,6 +27,7 @@ from docmind.generation.schemas import AnswerEvent, AnswerResult, FinalEvent, To
 from docmind.types import Principal
 from docmind.worker import jobs
 from scripts.seed_users import DEFAULT_PASSWORD, seed
+from tests.unit.gen_fixtures import scored
 
 pytestmark = pytest.mark.integration
 
@@ -34,10 +35,12 @@ pytestmark = pytest.mark.integration
 class FakeRag:
     def __init__(self) -> None:
         self.principals: list[Principal] = []
+        self.last_contexts = [scored("Được 12 ngày phép."), scored("Cộng 1 ngày mỗi 5 năm.")]
 
     def _result(self, query: str) -> AnswerResult:
         return AnswerResult(
             query=query, answer="12 ngày [1]", answerable=True, confidence="high",
+            contexts=self.last_contexts,
             usage=Usage(prompt_tokens=100, completion_tokens=10, cost_usd=0.0012),
             latency_ms=42, config_name="fake", trace_id="trace-1",
         )  # fmt: skip
@@ -139,7 +142,10 @@ def test_chat_stream_stores_messages(client: tuple[TestClient, Session, FakeRag]
         100,
         0.0012,
     )
-    assert db.query(AuditLog).filter(AuditLog.action == "chat").count() >= 1
+    audit = db.query(AuditLog).filter(AuditLog.action == "chat").order_by(AuditLog.id.desc())
+    assert audit.first().details["context_chunks"] == [  # type: ignore[union-attr]
+        str(c.chunk.chunk_id) for c in rag.last_contexts
+    ]
 
 
 def test_chat_non_stream_and_conversation_ownership(

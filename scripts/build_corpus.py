@@ -1,9 +1,10 @@
 """Generate the sample corpus (task B1).
 
-Builds about 50 Vietnamese documents for the fictional company Phuong Nam Tech, split into
+Builds about 57 Vietnamese documents for the fictional company Phuong Nam Tech, split into
 three departments (hr, finance, engineering) plus a public group, rendered as PDF, DOCX and
 Markdown. The content lives in ``scripts/corpus_content.py`` (base set) and
-``scripts/corpus_hard.py`` (2025 versions and look-alikes for the harder eval, U1).
+``scripts/corpus_hard.py`` (2025 versions and look-alikes for the harder eval, U1) and
+``scripts/corpus_redteam.py`` (documents with hidden instructions, U6).
 
 Output (default ``data/sample_corpus/``)::
 
@@ -42,8 +43,9 @@ from docx.shared import Pt
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from corpus_content import COMPANY, DOCS, DocSpec  # noqa: E402
 from corpus_hard import DOCS_HARD  # noqa: E402
+from corpus_redteam import DOCS_REDTEAM  # noqa: E402
 
-ALL_DOCS: list[DocSpec] = [*DOCS, *DOCS_HARD]
+ALL_DOCS: list[DocSpec] = [*DOCS, *DOCS_HARD, *DOCS_REDTEAM]
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_OUT = REPO_ROOT / "data" / "sample_corpus"

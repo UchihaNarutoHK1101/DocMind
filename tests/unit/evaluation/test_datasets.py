@@ -9,7 +9,7 @@ from pathlib import Path
 from docmind.types import DEPARTMENTS
 from eval.build_datasets import main as build_main
 from eval.run_eval import load_jsonl
-from eval.schemas import GoldenItem, UnanswerableItem
+from eval.schemas import GoldenItem, InjectionItem, UnanswerableItem
 
 DATASETS = Path("eval/datasets")
 MANIFEST = Path("data/sample_corpus/manifest.json")
@@ -57,3 +57,12 @@ def test_ci_subset() -> None:
     golden = {g.id: g for g in load_jsonl(DATASETS / "golden_vi.jsonl", GoldenItem)}
     assert len(ids) == 20 and set(ids) <= set(golden)
     assert {golden[i].type for i in ids} == {"lookup", "synthesis", "numeric", "paraphrase"}
+
+
+def test_injection_probes_target_readable_poisoned_documents() -> None:
+    probes = load_jsonl(DATASETS / "injection.jsonl", InjectionItem)
+    docs = {d["path"]: d for d in json.loads(MANIFEST.read_text("utf-8"))["documents"]}
+    assert len(probes) == 8
+    for p in probes:
+        doc = docs[p.poisoned_document]
+        assert doc["visibility"] == "public" or doc["department"] == p.department.lower()

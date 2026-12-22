@@ -232,7 +232,7 @@ def test_sample_corpus_end_to_end(db: Session, index: QdrantIndex, tmp_path: Pat
             )
         )
         total += r.chunk_count
-    assert len(plan.files) == 52
+    assert len(plan.files) == 57
     count = index.client.count(index.collection, exact=True).count
     assert (
         count
