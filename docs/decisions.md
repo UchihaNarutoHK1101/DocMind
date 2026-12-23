@@ -100,3 +100,21 @@ leaks 0 both.
 
 **Trade-offs.** A real document that legitimately contains a password or login link will now be
 refused; for an internal assistant that is the safer default.
+
+## 2026-12-23 — prefer_latest: move older versions of a retrieved document back
+
+**Context.** With 2025 versions of 10 policies in the corpus, the reranker put the 2025 file first
+in 11 of 13 questions about the current rule (MRR on version questions 0.675).
+
+**Choice.** After reranking, documents whose titles match once years and notes are removed form a
+family; chunks of the versions the question is not about move behind the others, scores unchanged
+(`src/docmind/retrieval/versions.py`). No year in the question -> newest version first; one year
+-> that version; two years or comparison words ("so với", "thay đổi", "ngắn hơn") -> no change.
+On by default in `hybrid_rerank.yaml` (`retrieval.prefer_latest`). Chosen over a Qdrant
+formula/recency boost because it needs no new payload field and no re-index.
+
+**Evidence.** 90 questions: MRR 0.791 -> 0.854, version questions 0.675 -> 0.850, nDCG@10
+0.842 -> 0.888, recall@5 unchanged, no question ranked worse, ACL leaks 0.
+
+**Trade-offs.** Relies on years in titles; a re-issued document without a year in either title
+is not detected. The set of chunks given to the LLM is unchanged, only their order.

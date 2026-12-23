@@ -43,3 +43,5 @@ def test_comparison_and_unknown_year_change_nothing() -> None:
     chunks = [sc(OLD, 0.9), sc(NEW, 0.8)]
     assert prefer_current("2026 so với 2025?", chunks) == chunks
     assert prefer_current("Năm 2023 thì sao?", chunks) == chunks
+    assert prefer_current("Hiện nay ngắn hơn quy trình 2025 mấy ngày?", chunks) == chunks
+    assert prefer_current("Ngưỡng đã thay đổi thế nào so với năm 2025?", chunks) == chunks

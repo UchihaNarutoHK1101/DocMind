@@ -1,9 +1,9 @@
 {
   "config_name": "hybrid_rerank",
-  "commit": "59fc3c8",
+  "commit": "f4c1e4c",
   "prompt_version": "answer=v2,answer_stream=v2",
   "seed": 0,
-  "started_at": "2026-12-22T23:51:56+00:00",
+  "started_at": "2026-12-23T06:28:47+00:00",
   "items": [
     {
       "id": "lookup-so-tay-nhan-vien#1",
@@ -15,14 +15,14 @@
         "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p2-2",
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
         "docs/hr/chinh-sach-lam-viec-tu-xa-2025.pdf#p2-2",
-        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
         "docs/hr/chinh-sach-lam-viec-tu-xa.pdf#p1-1",
-        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1"
+        "docs/public/huong-dan-van-phong-chi-nhanh-ha-noi.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 5983,
+      "latency_ms": 7460,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -38,17 +38,17 @@
         "docs/hr/quy-trinh-onboarding.docx#p1-1",
         "docs/hr/quy-trinh-nghi-viec.md#p1-1",
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
-        "docs/hr/quy-trinh-onboarding.docx#p1-1",
-        "docs/hr/quy-trinh-onboarding.docx#p1-1",
         "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
         "docs/hr/quy-trinh-nghi-viec.md#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
         "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
         "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2613,
+      "latency_ms": 5464,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -63,18 +63,18 @@
         "docs/hr/danh-gia-hieu-suat.md#p1-1",
         "docs/hr/danh-gia-hieu-suat.md#p1-1",
         "docs/hr/danh-gia-hieu-suat.md#p1-1",
-        "docs/hr/quy-trinh-onboarding.docx#p1-1",
         "docs/hr/khung-luong-2026.pdf#p2-2",
+        "docs/hr/quy-trinh-onboarding.docx#p1-1",
         "docs/hr/quy-tac-ung-xu.docx#p1-1",
-        "docs/hr/khung-luong-2025.pdf#p2-2",
         "docs/hr/khung-luong-2026.pdf#p1-1",
-        "docs/hr/chinh-sach-phuc-loi.pdf#p1-1",
-        "docs/hr/quy-trinh-tuyen-dung.md#p1-1"
+        "docs/hr/quy-trinh-tuyen-dung.md#p1-1",
+        "docs/public/chinh-sach-phan-loai-du-lieu.pdf#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p3-3"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2284,
+      "latency_ms": 3053,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -87,20 +87,20 @@
       "id": "lookup-quy-trinh-hoan-ung-chi-phi#3",
       "retrieved": [
         "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
-        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
-        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
         "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
         "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
         "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
         "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
         "docs/finance/huong-dan-xuat-hoa-don.md#p1-1",
         "docs/finance/chinh-sach-tam-ung.pdf#p4-4",
-        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1"
+        "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 1862,
+      "latency_ms": 2513,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -126,7 +126,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2058,
+      "latency_ms": 2775,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -152,7 +152,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 1804,
+      "latency_ms": 2472,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -178,7 +178,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2465,
+      "latency_ms": 3378,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -204,7 +204,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2703,
+      "latency_ms": 3524,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -219,18 +219,18 @@
         "docs/hr/so-tay-nhan-vien.pdf#p2-2",
         "docs/public/lich-nghi-le-2027.md#p1-1",
         "docs/hr/danh-gia-hieu-suat.md#p1-1",
-        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
         "docs/public/cau-hoi-thuong-gap.md#p1-1",
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
         "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/hr/khung-luong-2025.pdf#p3-3",
         "docs/hr/danh-gia-hieu-suat.md#p1-1",
-        "docs/hr/khung-luong-2025.pdf#p3-3"
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2513,
+      "latency_ms": 3456,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -256,7 +256,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2629,
+      "latency_ms": 3490,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -282,7 +282,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 1513,
+      "latency_ms": 2199,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -300,15 +300,15 @@
         "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
         "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p1-1",
         "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
-        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
         "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
         "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
-        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1"
+        "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 1604,
+      "latency_ms": 2233,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -321,20 +321,20 @@
       "id": "paraphrase-chinh-sach-nghi-phep#1",
       "retrieved": [
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
-        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
         "docs/hr/quy-trinh-nghi-viec.md#p1-1",
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
-        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
         "docs/public/cau-hoi-thuong-gap.md#p1-1",
         "docs/hr/chinh-sach-nghi-phep.docx#p1-1",
-        "docs/public/lich-nghi-le-2027.md#p1-1"
+        "docs/public/lich-nghi-le-2027.md#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1",
+        "docs/hr/chinh-sach-nghi-phep-2025.docx#p1-1"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2396,
+      "latency_ms": 3254,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -350,17 +350,17 @@
         "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
         "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
         "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
-        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
-        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
         "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
-        "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
+        "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
         "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p3-3",
-        "docs/finance/chinh-sach-tam-ung.pdf#p3-3"
+        "docs/finance/chinh-sach-cong-tac-phi-2025.docx#p1-1",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p3-3",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 1616,
+      "latency_ms": 2536,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -386,7 +386,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2635,
+      "latency_ms": 3522,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -412,7 +412,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2809,
+      "latency_ms": 3738,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -438,7 +438,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2576,
+      "latency_ms": 3391,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -451,20 +451,20 @@
       "id": "synthesis-07",
       "retrieved": [
         "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
-        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
         "docs/finance/chinh-sach-tam-ung.pdf#p3-3",
+        "docs/finance/chinh-sach-tam-ung.pdf#p2-2",
         "docs/finance/chinh-sach-tam-ung-2025.md#p1-1",
         "docs/finance/quy-dinh-thanh-toan-nha-cung-cap.md#p1-1",
-        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2",
         "docs/finance/chinh-sach-tam-ung.pdf#p1-1",
         "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p2-2",
         "docs/finance/chinh-sach-cong-tac-phi.docx#p1-1",
-        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4"
+        "docs/finance/quy-trinh-hoan-ung-chi-phi.pdf#p4-4",
+        "docs/finance/quy-trinh-hoan-ung-chi-phi-2025.pdf#p2-2"
       ],
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 1672,
+      "latency_ms": 2343,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -490,7 +490,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2356,
+      "latency_ms": 3110,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -516,7 +516,7 @@
       "answer": "",
       "answerable": true,
       "refused": false,
-      "latency_ms": 2975,
+      "latency_ms": 3628,
       "cost_usd": 0.0,
       "metrics": {
         "recall@5": 1.0,
@@ -538,8 +538,8 @@
     "recall@5/paraphrase": 1.0,
     "recall@5/synthesis": 1.0,
     "acl_leaks": 0.0,
-    "latency_p50_ms": 2465.0,
-    "latency_p95_ms": 2975.0,
+    "latency_p50_ms": 3378.0,
+    "latency_p95_ms": 5464.0,
     "cost_usd_per_question": 0.0
   },
   "meta": {
@@ -550,6 +550,6 @@
     "embedder": "bge-m3",
     "reranker": "BAAI/bge-reranker-v2-m3-int8",
     "ids_file": "eval\\datasets\\ci_ids.txt",
-    "duration_s": 50.0
+    "duration_s": 69.2
   }
 }

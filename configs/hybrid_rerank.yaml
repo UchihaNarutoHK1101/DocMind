@@ -16,6 +16,7 @@ retrieval:
   fusion_k: 30
   rrf_k: 60
   top_k: 5
+  prefer_latest: true     # older versions of a retrieved document move back, docs/decisions.md
 reranker:
   provider: fastembed     # ONNX on CPU; full-precision: BAAI/bge-reranker-v2-m3 (2.3 GB)
   model: BAAI/bge-reranker-v2-m3-int8   # 0.6 GB, faster on CPU

@@ -12,7 +12,8 @@ Within a family, chunks of the version the question is *not* about move behind t
 * no year in the question: everything but the newest version moves back;
 * one year in the question: everything but that year's version moves back; a year newer than
   every dated title means the undated (current) one; no change when no such version was retrieved;
-* two or more years: the question compares versions, nothing moves.
+* two or more years, or comparison words ("so với", "thay đổi", "ngắn hơn"): the question
+  compares versions, nothing moves.
 
 A title without a year counts as the newest version of its family.
 """
@@ -27,6 +28,8 @@ from docmind.types import ScoredChunk
 _YEAR = re.compile(r"\b(20\d{2})\b")
 _PARENS = re.compile(r"\([^)]*\)")
 _NOISE = re.compile(r"\bnăm\b|[^\w\s]")
+# "so với 2025", "thay đổi thế nào", "ngắn hơn ... bao nhiêu": the question compares versions
+_COMPARE = re.compile(r"so với|thay đổi|khác (gì|nhau|so)|(nhiều|ít|ngắn|dài|cao|thấp) hơn")
 CURRENT = 10_000  # sort key for titles without a year
 
 
@@ -45,7 +48,7 @@ def title_year(title: str) -> int:
 
 def prefer_current(query: str, chunks: Sequence[ScoredChunk]) -> list[ScoredChunk]:
     asked = {int(y) for y in _YEAR.findall(query)}
-    if len(asked) > 1:
+    if len(asked) > 1 or _COMPARE.search(query.casefold()):
         return list(chunks)
     years_by_family: dict[str, set[int]] = {}
     for sc in chunks:

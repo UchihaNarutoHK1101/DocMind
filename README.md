@@ -32,8 +32,9 @@ Retrieval (`uv run python eval/run_eval.py --config configs/<tên>.yaml --mode r
 | baseline (dense) | 0.989 | 0.777 | 0.662 | 0.825 | 0 |
 | hybrid (dense + BM25, RRF) | 0.972 | 0.818 | 0.717 | 0.855 | 0 |
 | hybrid_rerank | 0.994 | 0.791 | 0.675 | 0.842 | 0 |
+| hybrid_rerank + ưu tiên bản mới (mặc định) | 0.994 | 0.854 | 0.850 | 0.888 | 0 |
 
-Recall@5 vẫn gần bão hòa vì bản 2025 và 2026 thường cùng nằm trong top 5; MRR cho thấy khác biệt. Reranker xếp bản 2025 lên đầu ở 11/13 câu hỏi về quy định hiện hành, nên bước tiếp theo là ưu tiên tài liệu mới hơn khi xếp hạng.
+Recall@5 vẫn gần bão hòa vì bản 2025 và 2026 thường cùng nằm trong top 5; MRR cho thấy khác biệt. Reranker một mình xếp bản 2025 lên đầu ở 11/13 câu hỏi về quy định hiện hành. Bước `prefer_latest` (`src/docmind/retrieval/versions.py`) đưa bản cũ của cùng tài liệu ra sau, trừ khi câu hỏi nêu năm hoặc so sánh hai phiên bản; không câu nào bị tụt hạng.
 
 End-to-end `hybrid_rerank` với Qwen 3.5 9B local, prompt v2:
 
@@ -41,7 +42,7 @@ End-to-end `hybrid_rerank` với Qwen 3.5 9B local, prompt v2:
 |---|---|---|---|---|---|
 | 3/90 | 24/25 | 0/8 | 0 | 6.8 s / 8.9 s | 0 |
 
-Trên bộ 60 câu cũ (40 tài liệu, prompt v1), faithfulness đo bằng RAGAS là 0.95 và answer relevancy 0.84, nhưng judge cũng là Qwen nên có thể hơi lạc quan.
+Faithfulness (RAGAS) chấm bằng `gemma3:4b`, khác họ với model trả lời: 0.89 trên 90 câu (Qwen tự chấm bộ 60 câu cũ: 0.95). Answer relevancy với Gemma 4B không dùng được (56/87 câu bị chấm 0, phần lớn do judge sinh câu hỏi tiếng Việt kém), nên chưa đưa vào bảng. 30 câu đã xuất ra `eval/review/human_review_30.csv` để chấm tay và tính Cohen's kappa với judge (`eval/human_review.py`).
 
 ## Quick start
 ```bash
