@@ -5,7 +5,10 @@ versions carry their year in the title ("Chính sách nghỉ phép năm 2025") w
 has a newer year or none ("Quy trình hoàn ứng chi phí"). Both match a question about the rule
 equally well, so rerank scores alone pick the old one about as often as the new one.
 
-Documents whose titles are equal once years, parentheses and "năm" are removed form a family.
+Chunks with the same ``series`` (set at ingestion from the source's manifest) form a family;
+without a series, documents whose titles are equal once years, parentheses and "năm" are removed
+do. The series catches re-issues whose titles differ by more than the year ("Chính sách phúc lợi
+2025" vs "Chính sách phúc lợi nhân viên 2026").
 Within a family, chunks of the version the question is *not* about move behind the others
 (stable, scores unchanged, so the refusal guard sees the same best score):
 
@@ -23,7 +26,7 @@ from __future__ import annotations
 import re
 from collections.abc import Sequence
 
-from docmind.types import ScoredChunk
+from docmind.types import Chunk, ScoredChunk
 
 _YEAR = re.compile(r"\b(20\d{2})\b")
 _PARENS = re.compile(r"\([^)]*\)")
@@ -39,6 +42,10 @@ def family(title: str) -> str:
     t = _YEAR.sub(" ", t)
     t = _NOISE.sub(" ", t)
     return " ".join(t.split())
+
+
+def chunk_family(chunk: Chunk) -> str:
+    return f"series:{chunk.series}" if chunk.series else family(chunk.title)
 
 
 def title_year(title: str) -> int:
@@ -65,10 +72,10 @@ def split_versions(
         return list(chunks), []
     years_by_family: dict[str, set[int]] = {}
     for sc in chunks:
-        years_by_family.setdefault(family(sc.chunk.title), set()).add(title_year(sc.chunk.title))
+        years_by_family.setdefault(chunk_family(sc.chunk), set()).add(title_year(sc.chunk.title))
 
     def wanted(sc: ScoredChunk) -> bool:
-        years = years_by_family[family(sc.chunk.title)]
+        years = years_by_family[chunk_family(sc.chunk)]
         if len(years) == 1:
             return True
         year = title_year(sc.chunk.title)

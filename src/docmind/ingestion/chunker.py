@@ -47,6 +47,7 @@ class DocumentMeta:
     title: str
     department_id: int | None
     visibility: Visibility
+    series: str | None = None
 
 
 def count_tokens(text: str) -> int:
@@ -241,6 +242,7 @@ def chunk_document(doc: ParsedDocument, meta: DocumentMeta, cfg: ChunkingConfig)
                     title=meta.title,
                     department_id=meta.department_id,
                     visibility=meta.visibility,
+                    series=meta.series,
                     heading_path=_common_prefix([u.path for u in units]),
                     page_start=min(u.page for u in units),
                     page_end=max(u.page for u in units),

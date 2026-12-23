@@ -53,6 +53,19 @@ def scan(root: Path) -> Iterator[LocalFile]:
             yield LocalFile(path, external_id, _DEPARTMENT_BY_FOLDER[folder], "department")
 
 
+def manifest_series(root: Path) -> dict[str, str]:
+    """``external_id -> series`` from ``manifest.json``: versions of one document share it."""
+    path = root / "manifest.json"
+    if not path.exists():
+        return {}
+    data: dict[str, Any] = json.loads(path.read_text(encoding="utf-8"))
+    return {
+        str(d["path"]): str(d["series"])
+        for d in data.get("documents", [])
+        if d.get("path") and d.get("series")
+    }
+
+
 def manifest_titles(root: Path) -> dict[str, str]:
     """``external_id -> title`` from ``manifest.json`` (empty when there is none)."""
     path = root / "manifest.json"

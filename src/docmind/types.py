@@ -55,6 +55,7 @@ class Chunk(BaseModel):
     text: str
     token_count: int = Field(ge=0)
     content_hash: str = Field(pattern=r"^[0-9a-f]{64}$")  # sha256_hex(text)
+    series: str | None = None  # versions of one document share it, e.g. "chinh-sach-nghi-phep"
 
     @model_validator(mode="after")
     def _check(self) -> Chunk:

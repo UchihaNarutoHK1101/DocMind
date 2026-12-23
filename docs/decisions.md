@@ -136,3 +136,23 @@ metrics unchanged (the dropped chunks were ranked last already).
 the year ("Chính sách phúc lợi 2025" vs "Chính sách phúc lợi nhân viên 2026"), so they are not
 recognised as one document. Fixing that needs a document-level version link at ingestion
 rather than title matching.
+
+## 2026-12-24 — Document series: link versions at ingestion
+
+**Context.** `drop_older` grouped versions by title. Three re-issued policies still leaked the
+2025 rule because their titles differ by more than the year ("Chính sách phúc lợi 2025" vs
+"Chính sách phúc lợi nhân viên 2026").
+
+**Choice.** A `series` key per document: read from the source's `manifest.json` (the corpus
+builder sets it to the slug without a trailing year), stored in `documents.series` (migration
+`c7d2a91e5f30`) and in the Qdrant payload, and copied onto `Chunk.series` (new optional field in
+the frozen `docmind.types.Chunk`; default `None`, so older points and other callers are
+unaffected). `versions.py` groups by series when present and falls back to title matching.
+A changed series re-indexes the document, like a changed title.
+
+**Trade-offs.** Sources without a manifest (uploads, Drive) still rely on titles until they get a
+way to declare the series.
+
+**Evidence.** Year-less answers that still quote the 2025 rule 3 -> 0; retrieval MRR 0.854 ->
+0.950 (version questions 0.850 -> 1.000); false refusal 3/90 and unanswerable refusal 24/25
+unchanged; ACL leaks 0.

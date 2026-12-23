@@ -34,9 +34,10 @@ Retrieval (`uv run python eval/run_eval.py --config configs/<tên>.yaml --mode r
 | baseline (dense) | 0.989 | 0.777 | 0.662 | 0.825 | 0 |
 | hybrid (dense + BM25, RRF) | 0.972 | 0.818 | 0.717 | 0.855 | 0 |
 | hybrid_rerank | 0.994 | 0.791 | 0.675 | 0.842 | 0 |
-| hybrid_rerank + ưu tiên bản mới (mặc định) | 0.994 | 0.854 | 0.850 | 0.888 | 0 |
+| hybrid_rerank + ưu tiên bản mới (theo tên) | 0.994 | 0.854 | 0.850 | 0.888 | 0 |
+| hybrid_rerank + ưu tiên bản mới (theo series, mặc định) | 0.994 | 0.950 | 1.000 | 0.956 | 0 |
 
-Recall@5 vẫn gần bão hòa vì bản 2025 và 2026 thường cùng nằm trong top 5; MRR cho thấy khác biệt. Reranker một mình xếp bản 2025 lên đầu ở 11/13 câu hỏi về quy định hiện hành. Bước `prefer_latest` (`src/docmind/retrieval/versions.py`) đưa bản cũ của cùng tài liệu ra sau, trừ khi câu hỏi nêu năm hoặc so sánh hai phiên bản; không câu nào bị tụt hạng. Bản cũ cũng bị bỏ khỏi context gửi cho LLM (`drop_older`): số câu không nêu năm mà câu trả lời vẫn nhắc bản 2025 giảm từ 8 xuống 3.
+Recall@5 vẫn gần bão hòa vì bản 2025 và 2026 thường cùng nằm trong top 5; MRR cho thấy khác biệt. Reranker một mình xếp bản 2025 lên đầu ở 11/13 câu hỏi về quy định hiện hành. Bước `prefer_latest` (`src/docmind/retrieval/versions.py`) đưa bản cũ của cùng tài liệu ra sau, trừ khi câu hỏi nêu năm hoặc so sánh hai phiên bản; không câu nào bị tụt hạng. Bản cũ cũng bị bỏ khỏi context gửi cho LLM (`drop_older`): số câu không nêu năm mà câu trả lời vẫn nhắc bản 2025 giảm từ 8 xuống 3. Các phiên bản của cùng chính sách được gắn chung `series` lúc nạp tài liệu (từ `manifest.json`), nên cả những bản đổi tên cũng được nhận ra: còn 0 câu.
 
 End-to-end `hybrid_rerank` với Qwen 3.5 9B local, prompt v2:
 

@@ -15,7 +15,12 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from docmind.db.models import Department, Document, DocumentStatus, Source, SourceKind
-from docmind.ingestion.connectors.local_folder import LocalFile, manifest_titles, scan
+from docmind.ingestion.connectors.local_folder import (
+    LocalFile,
+    manifest_series,
+    manifest_titles,
+    scan,
+)
 from docmind.types import DEPARTMENTS
 
 
@@ -48,6 +53,7 @@ class PlannedFile:
     file: LocalFile
     department_id: int | None
     title: str | None
+    series: str | None = None
 
 
 @dataclass(frozen=True)
@@ -59,11 +65,12 @@ class SyncPlan:
 def plan_local_sync(session: Session, source: Source, root: Path) -> SyncPlan:
     departments = ensure_departments(session)
     titles = manifest_titles(root)
+    series = manifest_series(root)
     files: list[PlannedFile] = []
     for f in scan(root):
         dept_id = departments[f.department] if f.department is not None else None
         # manifest paths are relative to root, like external_id
-        files.append(PlannedFile(f, dept_id, titles.get(f.external_id)))
+        files.append(PlannedFile(f, dept_id, titles.get(f.external_id), series.get(f.external_id)))
     present = {p.file.external_id for p in files}
     removed = [
         d.id

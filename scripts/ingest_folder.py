@@ -66,6 +66,7 @@ def main(argv: list[str] | None = None) -> int:
                         department_id=f.department_id,
                         visibility=f.file.visibility,
                         title=f.title,
+                        series=f.series,
                     )
                 )
             except Exception as exc:

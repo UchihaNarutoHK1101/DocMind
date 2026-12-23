@@ -11,9 +11,10 @@ NEW = "Quy trình hoàn ứng chi phí (expense reimbursement)"
 OTHER = "Quy trình hoàn ứng chi phí dịch vụ cloud cho kỹ sư"
 
 
-def sc(title: str, score: float) -> ScoredChunk:
+def sc(title: str, score: float, series: str | None = None) -> ScoredChunk:
     base = scored("x", score)
-    return base.model_copy(update={"chunk": base.chunk.model_copy(update={"title": title})})
+    chunk = base.chunk.model_copy(update={"title": title, "series": series})
+    return base.model_copy(update={"chunk": chunk})
 
 
 def titles(chunks: list[ScoredChunk]) -> list[str]:
@@ -52,3 +53,12 @@ def test_latest_only_drops_other_versions() -> None:
     assert titles(latest_only("Hạn nộp hoàn ứng?", chunks)) == [OTHER, NEW]
     assert titles(latest_only("Năm 2025 hạn nộp hoàn ứng?", chunks)) == [OLD, OTHER]
     assert latest_only("Hiện nay khác gì so với 2025?", chunks) == chunks
+
+
+def test_series_groups_titles_that_differ_beyond_the_year() -> None:
+    old = sc("Chính sách phúc lợi 2025", 0.9, "chinh-sach-phuc-loi")
+    new = sc("Chính sách phúc lợi nhân viên 2026", 0.8, "chinh-sach-phuc-loi")
+    assert titles(latest_only("Hạn mức bảo hiểm nội trú?", [old, new])) == [new.chunk.title]
+    # without a series the titles are two different documents
+    plain = [sc(old.chunk.title, 0.9), sc(new.chunk.title, 0.8)]
+    assert latest_only("Hạn mức bảo hiểm nội trú?", plain) == plain
