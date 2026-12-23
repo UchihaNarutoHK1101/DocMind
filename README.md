@@ -8,6 +8,8 @@ Chatbot hỏi đáp trên tài liệu nội bộ: hybrid search + reranker, trí
 
 Cùng một hệ thống, mỗi phòng ban chỉ thấy tài liệu của mình và tài liệu public. Phân quyền áp bằng filter Qdrant ở tầng retrieval.
 
+Video 2 phút 44 giây quay từ giao diện thật, đi qua cả 4 tài khoản: [docs/demo/docmind-demo.mp4](docs/demo/docmind-demo.mp4).
+
 | | |
 |---|---|
 | ![Đăng nhập](docs/screenshots/01-login.jpg) | ![HR: trả lời có trích dẫn tới trang](docs/screenshots/02-answer-citation.jpg) |

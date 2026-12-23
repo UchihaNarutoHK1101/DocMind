@@ -71,8 +71,8 @@ def _logout() -> None:
 
 
 def _with_markers(text: str) -> str:
-    """Make [n] citation markers stand out."""
-    return re.sub(r"\[(\d+)\]", r"**[\1]**", text)
+    """Make [n] citation markers stand out; adjacent ones ("[1][5]") share one bold run."""
+    return re.sub(r"((?:\[\d+\])+)", r"**\1**", text)
 
 
 def _pages(start: int, end: int) -> str:
@@ -167,7 +167,7 @@ def sidebar() -> None:
         depts = ", ".join(user.get("departments") or []) or "chỉ tài liệu công khai"
         st.caption(f"Phòng ban: {depts}" + (" · admin" if user.get("admin") else ""))
         c1, c2 = st.columns(2)
-        c1.button("Cuộc trò chuyện mới", on_click=_new_conversation, use_container_width=True)
+        c1.button("Hỏi mới", on_click=_new_conversation, use_container_width=True)
         c2.button("Đăng xuất", on_click=_logout, use_container_width=True)
         with st.expander("Tài liệu bạn được xem"):
             try:
