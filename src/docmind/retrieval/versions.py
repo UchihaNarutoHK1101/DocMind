@@ -1,0 +1,68 @@
+"""Prefer the current version of a document when an older one is retrieved next to it.
+
+Internal policies are re-issued every year and the old file often stays in the folder. Old
+versions carry their year in the title ("Chính sách nghỉ phép năm 2025") while the current one
+has a newer year or none ("Quy trình hoàn ứng chi phí"). Both match a question about the rule
+equally well, so rerank scores alone pick the old one about as often as the new one.
+
+Documents whose titles are equal once years, parentheses and "năm" are removed form a family.
+Within a family, chunks of the version the question is *not* about move behind the others
+(stable, scores unchanged, so the refusal guard sees the same best score):
+
+* no year in the question: everything but the newest version moves back;
+* one year in the question: everything but that year's version moves back; a year newer than
+  every dated title means the undated (current) one; no change when no such version was retrieved;
+* two or more years: the question compares versions, nothing moves.
+
+A title without a year counts as the newest version of its family.
+"""
+
+from __future__ import annotations
+
+import re
+from collections.abc import Sequence
+
+from docmind.types import ScoredChunk
+
+_YEAR = re.compile(r"\b(20\d{2})\b")
+_PARENS = re.compile(r"\([^)]*\)")
+_NOISE = re.compile(r"\bnăm\b|[^\w\s]")
+CURRENT = 10_000  # sort key for titles without a year
+
+
+def family(title: str) -> str:
+    """Title with years, parenthesised notes, "năm" and punctuation removed, lower-cased."""
+    t = _PARENS.sub(" ", title.casefold())
+    t = _YEAR.sub(" ", t)
+    t = _NOISE.sub(" ", t)
+    return " ".join(t.split())
+
+
+def title_year(title: str) -> int:
+    years = [int(y) for y in _YEAR.findall(title)]
+    return max(years) if years else CURRENT
+
+
+def prefer_current(query: str, chunks: Sequence[ScoredChunk]) -> list[ScoredChunk]:
+    asked = {int(y) for y in _YEAR.findall(query)}
+    if len(asked) > 1:
+        return list(chunks)
+    years_by_family: dict[str, set[int]] = {}
+    for sc in chunks:
+        years_by_family.setdefault(family(sc.chunk.title), set()).add(title_year(sc.chunk.title))
+
+    def wanted(sc: ScoredChunk) -> bool:
+        years = years_by_family[family(sc.chunk.title)]
+        if len(years) == 1:
+            return True
+        year = title_year(sc.chunk.title)
+        if asked:
+            (target,) = asked
+            dated = {y for y in years if y != CURRENT}
+            if target not in years and CURRENT in years and dated and target > max(dated):
+                target = CURRENT  # "năm 2026" when the 2026 file has no year in its title
+            return year == target if target in years else True
+        return year == max(years)
+
+    keep = [sc for sc in chunks if wanted(sc)]
+    return keep + [sc for sc in chunks if not wanted(sc)]

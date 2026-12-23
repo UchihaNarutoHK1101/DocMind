@@ -119,6 +119,7 @@ class RetrievalConfig(_Strict):
     fusion_k: int = Field(default=30, gt=0)  # candidates kept after RRF (input to reranker)
     rrf_k: int = Field(default=60, gt=0)  # RRF constant
     top_k: int = Field(default=5, gt=0)  # chunks passed to the LLM
+    prefer_latest: bool = False  # move older versions of a retrieved document back (U1)
 
 
 class RerankerConfig(_Strict):
