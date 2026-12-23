@@ -30,7 +30,7 @@ from docmind.generation.schemas import (
 from docmind.observability.tracing import Tracer, build_tracer, compute_cost
 from docmind.retrieval.hybrid import Retriever
 from docmind.retrieval.reranker import Reranker, build_reranker
-from docmind.retrieval.versions import prefer_current
+from docmind.retrieval.versions import latest_only, prefer_current
 from docmind.types import Principal, ScoredChunk
 
 
@@ -106,7 +106,10 @@ class RagService:
         with clock.step("rerank"), self.tracer.span("rerank") as sp:
             contexts = self.reranker.rerank(query, candidates, top_k)
             if self.config.retrieval.prefer_latest:
-                contexts = prefer_current(query, contexts)
+                if self.config.retrieval.drop_older:
+                    contexts = latest_only(query, contexts)
+                else:
+                    contexts = prefer_current(query, contexts)
             sp.update(output={"scores": [round(c.score, 4) for c in contexts]})
         return contexts
 

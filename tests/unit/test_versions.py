@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from docmind.retrieval.versions import family, prefer_current, title_year
+from docmind.retrieval.versions import family, latest_only, prefer_current, title_year
 from docmind.types import ScoredChunk
 from tests.unit.gen_fixtures import scored
 
@@ -45,3 +45,10 @@ def test_comparison_and_unknown_year_change_nothing() -> None:
     assert prefer_current("Năm 2023 thì sao?", chunks) == chunks
     assert prefer_current("Hiện nay ngắn hơn quy trình 2025 mấy ngày?", chunks) == chunks
     assert prefer_current("Ngưỡng đã thay đổi thế nào so với năm 2025?", chunks) == chunks
+
+
+def test_latest_only_drops_other_versions() -> None:
+    chunks = [sc(OLD, 0.9), sc(OTHER, 0.8), sc(NEW, 0.7)]
+    assert titles(latest_only("Hạn nộp hoàn ứng?", chunks)) == [OTHER, NEW]
+    assert titles(latest_only("Năm 2025 hạn nộp hoàn ứng?", chunks)) == [OLD, OTHER]
+    assert latest_only("Hiện nay khác gì so với 2025?", chunks) == chunks

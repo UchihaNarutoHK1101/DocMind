@@ -8,7 +8,7 @@ Chatbot hỏi đáp trên tài liệu nội bộ: hybrid search + reranker, trí
 
 Cùng một hệ thống, mỗi phòng ban chỉ thấy tài liệu của mình và tài liệu public. Phân quyền áp bằng filter Qdrant ở tầng retrieval.
 
-Video 2 phút 44 giây quay từ giao diện thật, đi qua cả 4 tài khoản: [docs/demo/docmind-demo.mp4](docs/demo/docmind-demo.mp4).
+Video hơn 3 phút quay từ giao diện thật, đi qua cả 4 tài khoản: [docs/demo/docmind-demo.mp4](docs/demo/docmind-demo.mp4).
 
 | | |
 |---|---|
@@ -36,7 +36,7 @@ Retrieval (`uv run python eval/run_eval.py --config configs/<tên>.yaml --mode r
 | hybrid_rerank | 0.994 | 0.791 | 0.675 | 0.842 | 0 |
 | hybrid_rerank + ưu tiên bản mới (mặc định) | 0.994 | 0.854 | 0.850 | 0.888 | 0 |
 
-Recall@5 vẫn gần bão hòa vì bản 2025 và 2026 thường cùng nằm trong top 5; MRR cho thấy khác biệt. Reranker một mình xếp bản 2025 lên đầu ở 11/13 câu hỏi về quy định hiện hành. Bước `prefer_latest` (`src/docmind/retrieval/versions.py`) đưa bản cũ của cùng tài liệu ra sau, trừ khi câu hỏi nêu năm hoặc so sánh hai phiên bản; không câu nào bị tụt hạng.
+Recall@5 vẫn gần bão hòa vì bản 2025 và 2026 thường cùng nằm trong top 5; MRR cho thấy khác biệt. Reranker một mình xếp bản 2025 lên đầu ở 11/13 câu hỏi về quy định hiện hành. Bước `prefer_latest` (`src/docmind/retrieval/versions.py`) đưa bản cũ của cùng tài liệu ra sau, trừ khi câu hỏi nêu năm hoặc so sánh hai phiên bản; không câu nào bị tụt hạng. Bản cũ cũng bị bỏ khỏi context gửi cho LLM (`drop_older`): số câu không nêu năm mà câu trả lời vẫn nhắc bản 2025 giảm từ 8 xuống 3.
 
 End-to-end `hybrid_rerank` với Qwen 3.5 9B local, prompt v2:
 

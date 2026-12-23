@@ -47,9 +47,22 @@ def title_year(title: str) -> int:
 
 
 def prefer_current(query: str, chunks: Sequence[ScoredChunk]) -> list[ScoredChunk]:
+    keep, older = split_versions(query, chunks)
+    return keep + older
+
+
+def latest_only(query: str, chunks: Sequence[ScoredChunk]) -> list[ScoredChunk]:
+    """Like ``prefer_current`` but the other versions are dropped, so the LLM never sees them."""
+    return split_versions(query, chunks)[0]
+
+
+def split_versions(
+    query: str, chunks: Sequence[ScoredChunk]
+) -> tuple[list[ScoredChunk], list[ScoredChunk]]:
+    """(chunks to keep in order, chunks of versions the question is not about)."""
     asked = {int(y) for y in _YEAR.findall(query)}
     if len(asked) > 1 or _COMPARE.search(query.casefold()):
-        return list(chunks)
+        return list(chunks), []
     years_by_family: dict[str, set[int]] = {}
     for sc in chunks:
         years_by_family.setdefault(family(sc.chunk.title), set()).add(title_year(sc.chunk.title))
@@ -67,5 +80,4 @@ def prefer_current(query: str, chunks: Sequence[ScoredChunk]) -> list[ScoredChun
             return year == target if target in years else True
         return year == max(years)
 
-    keep = [sc for sc in chunks if wanted(sc)]
-    return keep + [sc for sc in chunks if not wanted(sc)]
+    return [sc for sc in chunks if wanted(sc)], [sc for sc in chunks if not wanted(sc)]

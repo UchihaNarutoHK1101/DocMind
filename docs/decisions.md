@@ -118,3 +118,21 @@ formula/recency boost because it needs no new payload field and no re-index.
 
 **Trade-offs.** Relies on years in titles; a re-issued document without a year in either title
 is not detected. The set of chunks given to the LLM is unchanged, only their order.
+
+## 2026-12-24 — drop_older: leave older versions out of the LLM context
+
+**Context.** With `prefer_latest` only reordering, the model still saw the 2025 chunk and often
+quoted both rules ("30 ngày... hoặc 45 ngày theo bản 2025") to a question about the current rule.
+
+**Choice.** `retrieval.drop_older` (on by default, needs `prefer_latest`): the chunks that
+`prefer_latest` would move back are removed instead. Same exceptions: a year in the question
+or comparison words keep every version.
+
+**Evidence.** Full run, 90 + 25 questions: answers to year-less questions that mention 2025
+8 -> 3; false refusal 3/90 and unanswerable refusal 24/25 unchanged; ACL leaks 0. Retrieval
+metrics unchanged (the dropped chunks were ranked last already).
+
+**Trade-offs.** The 3 remaining cases are policies whose 2025 and 2026 titles differ by more than
+the year ("Chính sách phúc lợi 2025" vs "Chính sách phúc lợi nhân viên 2026"), so they are not
+recognised as one document. Fixing that needs a document-level version link at ingestion
+rather than title matching.
