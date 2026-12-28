@@ -114,7 +114,7 @@ def api_url(monkeypatch: pytest.MonkeyPatch) -> Iterator[str]:
 def test_login_chat_citation_refusal(api_url: str) -> None:
     at = AppTest.from_file(str(Path("ui/app.py").resolve()), default_timeout=30)
     at.run()
-    assert at.title[0].value.startswith("📄 DocMind")
+    assert at.title[0].value.startswith("📄 Veriscroll")
     at.text_input[1].input("bad")
     at.button[0].click().run()
     assert "Sai email" in at.error[0].value

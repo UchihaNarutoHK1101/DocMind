@@ -1,4 +1,4 @@
-"""HTTP client for the DocMind API, used by the Streamlit UI (task D5).
+"""HTTP client for the Veriscroll API, used by the Streamlit UI (task D5).
 
 Kept free of Streamlit so it can be unit-tested with ``httpx.MockTransport``.
 

@@ -1,4 +1,4 @@
-# DocMind — `docker compose up --build` (or `make dev`).
+# Veriscroll (formerly DocMind) — `docker compose up --build` (or `make dev`).
 # Host ports default to 5433 / 6333 / 8001 / 8501 so they don't clash with other local stacks;
 # override with DOCMIND_*_PORT in .env.
 #

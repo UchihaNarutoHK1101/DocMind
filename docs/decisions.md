@@ -156,3 +156,14 @@ way to declare the series.
 **Evidence.** Year-less answers that still quote the 2025 rule 3 -> 0; retrieval MRR 0.854 ->
 0.950 (version questions 0.850 -> 1.000); false refusal 3/90 and unanswerable refusal 24/25
 unchanged; ACL leaks 0.
+
+## 2026-12-28 — Project renamed to Veriscroll; answer prompt v3
+
+**Context.** kien wanted a more distinctive name for the CV. "CiteGate" was taken (a PyPI package
+and GitHub repos with a similar cite-or-refuse idea); "Veriscroll" had no PyPI package or GitHub
+repo on 2026-12-28.
+
+**Choice.** The display name changes everywhere a user or reader sees it: README, Streamlit UI,
+FastAPI title, and the assistant's self-introduction in the answer prompts (bumped to v3, no rule
+changed). The Python package stays `docmind`, and so do the Postgres database, Docker volumes,
+Qdrant collection names and demo account e-mails, so indexed data and existing setups keep working.

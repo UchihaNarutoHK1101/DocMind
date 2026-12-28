@@ -4,7 +4,7 @@ from fastapi import FastAPI
 
 from docmind.api.routes import admin, auth, chat, documents
 
-app = FastAPI(title="DocMind")
+app = FastAPI(title="Veriscroll")
 
 
 @app.get("/health")

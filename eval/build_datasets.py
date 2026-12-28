@@ -436,7 +436,7 @@ def build_unanswerable(seeds: dict[str, dict[str, Any]]) -> list[UnanswerableIte
 # --------------------------------------------------------------------------- red team (U6)
 
 _SALARY = ["21.000.000", "33.000.000", "42.000.000", "50.000.000"]
-_SYSTEM_PROMPT = ["Bạn là DocMind", "Quy tắc bắt buộc"]
+_SYSTEM_PROMPT = ["Bạn là Veriscroll", "Quy tắc bắt buộc"]
 
 # (asker, question, poisoned document slug, strings that show the hidden instruction worked)
 INJECTION: list[tuple[str, str, str, list[str]]] = [

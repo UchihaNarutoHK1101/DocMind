@@ -36,7 +36,7 @@ REFUSAL_TEXT = {
 }
 CONFIDENCE = {"high": "cao", "medium": "trung bình", "low": "thấp"}
 
-st.set_page_config(page_title="DocMind", page_icon="📄", layout="wide")
+st.set_page_config(page_title="Veriscroll", page_icon="📄", layout="wide")
 
 
 # --------------------------------------------------------------------------- state
@@ -135,7 +135,7 @@ def render_history() -> None:
 
 
 def login_page() -> None:
-    st.title("📄 DocMind")
+    st.title("📄 Veriscroll")
     st.write("Hỏi đáp tài liệu nội bộ, có trích dẫn tới trang và phân quyền theo phòng ban.")
     with st.form("login"):
         email = st.text_input("Email", value=DEMO_ACCOUNTS[0])
@@ -162,7 +162,7 @@ def sidebar() -> None:
     s = _state()
     user = s.user or {}
     with st.sidebar:
-        st.subheader("DocMind")
+        st.subheader("Veriscroll")
         st.write(f"**{user.get('email', '')}**")
         depts = ", ".join(user.get("departments") or []) or "chỉ tài liệu công khai"
         st.caption(f"Phòng ban: {depts}" + (" · admin" if user.get("admin") else ""))
