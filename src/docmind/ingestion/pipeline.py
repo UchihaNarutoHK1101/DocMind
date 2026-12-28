@@ -12,7 +12,7 @@ complete. On failure the new version's points are removed and the document is ma
 ``failed`` (the worker retries the job).
 
 A document whose content is unchanged is re-indexed anyway (version += 1) when its title,
-department or visibility changed, or when the last attempt did not finish (status not
+department, visibility or series changed, or when the last attempt did not finish (status not
 ``indexed``), so the Qdrant payload used by the ACL filter always matches Postgres.
 
 The pipeline commits the session itself: Qdrant writes cannot be rolled back, so Postgres must
@@ -52,6 +52,7 @@ class IngestRequest:
     department_id: int | None
     visibility: Visibility = "department"
     title: str | None = None  # defaults to the parsed title
+    series: str | None = None  # groups the versions of one document (manifest "series")
     force: bool = False  # skip the "unchanged" short-cut (re-embed after a model change)
 
 
@@ -120,6 +121,7 @@ class IngestionPipeline:
                 source_id=req.source_id,
                 external_id=req.external_id,
                 title=title,
+                series=req.series,
                 mime=mime,
                 department_id=req.department_id,
                 visibility=req.visibility,
@@ -138,12 +140,13 @@ class IngestionPipeline:
         try:
             chunks = chunk_document(
                 parsed,
-                DocumentMeta(doc_id, version, title, req.department_id, req.visibility),
+                DocumentMeta(doc_id, version, title, req.department_id, req.visibility, req.series),
                 self.config.chunking,
             )
             self._index(chunks)
             doc = self.session.get_one(Document, doc_id, with_for_update=True)
             doc.title = title
+            doc.series = req.series
             doc.mime = mime
             doc.department_id = req.department_id
             doc.visibility = req.visibility
@@ -183,6 +186,7 @@ class IngestionPipeline:
             and doc.department_id == req.department_id
             and doc.visibility == req.visibility
             and (req.title is None or req.title.strip() == doc.title)
+            and doc.series == req.series
         )
 
     def _chunk_count(self, document_id: uuid.UUID) -> int:

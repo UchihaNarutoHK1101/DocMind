@@ -1,4 +1,4 @@
-# CLAUDE.md — DocMind
+# CLAUDE.md — Veriscroll (package `docmind`)
 
 RAG nội bộ: hybrid search (dense + BM25, RRF) → reranker → Claude trả lời có trích dẫn tới trang, phân quyền theo phòng ban.
 Nguồn sự thật: `PLAN.md` (kiến trúc, data model, danh sách task A/B/C/..., lịch). Đọc phần liên quan trước khi làm.

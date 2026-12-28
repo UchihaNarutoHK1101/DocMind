@@ -118,3 +118,52 @@ formula/recency boost because it needs no new payload field and no re-index.
 
 **Trade-offs.** Relies on years in titles; a re-issued document without a year in either title
 is not detected. The set of chunks given to the LLM is unchanged, only their order.
+
+## 2026-12-24 — drop_older: leave older versions out of the LLM context
+
+**Context.** With `prefer_latest` only reordering, the model still saw the 2025 chunk and often
+quoted both rules ("30 ngày... hoặc 45 ngày theo bản 2025") to a question about the current rule.
+
+**Choice.** `retrieval.drop_older` (on by default, needs `prefer_latest`): the chunks that
+`prefer_latest` would move back are removed instead. Same exceptions: a year in the question
+or comparison words keep every version.
+
+**Evidence.** Full run, 90 + 25 questions: answers to year-less questions that mention 2025
+8 -> 3; false refusal 3/90 and unanswerable refusal 24/25 unchanged; ACL leaks 0. Retrieval
+metrics unchanged (the dropped chunks were ranked last already).
+
+**Trade-offs.** The 3 remaining cases are policies whose 2025 and 2026 titles differ by more than
+the year ("Chính sách phúc lợi 2025" vs "Chính sách phúc lợi nhân viên 2026"), so they are not
+recognised as one document. Fixing that needs a document-level version link at ingestion
+rather than title matching.
+
+## 2026-12-24 — Document series: link versions at ingestion
+
+**Context.** `drop_older` grouped versions by title. Three re-issued policies still leaked the
+2025 rule because their titles differ by more than the year ("Chính sách phúc lợi 2025" vs
+"Chính sách phúc lợi nhân viên 2026").
+
+**Choice.** A `series` key per document: read from the source's `manifest.json` (the corpus
+builder sets it to the slug without a trailing year), stored in `documents.series` (migration
+`c7d2a91e5f30`) and in the Qdrant payload, and copied onto `Chunk.series` (new optional field in
+the frozen `docmind.types.Chunk`; default `None`, so older points and other callers are
+unaffected). `versions.py` groups by series when present and falls back to title matching.
+A changed series re-indexes the document, like a changed title.
+
+**Trade-offs.** Sources without a manifest (uploads, Drive) still rely on titles until they get a
+way to declare the series.
+
+**Evidence.** Year-less answers that still quote the 2025 rule 3 -> 0; retrieval MRR 0.854 ->
+0.950 (version questions 0.850 -> 1.000); false refusal 3/90 and unanswerable refusal 24/25
+unchanged; ACL leaks 0.
+
+## 2026-12-28 — Project renamed to Veriscroll; answer prompt v3
+
+**Context.** kien wanted a more distinctive name for the CV. "CiteGate" was taken (a PyPI package
+and GitHub repos with a similar cite-or-refuse idea); "Veriscroll" had no PyPI package or GitHub
+repo on 2026-12-28.
+
+**Choice.** The display name changes everywhere a user or reader sees it: README, Streamlit UI,
+FastAPI title, and the assistant's self-introduction in the answer prompts (bumped to v3, no rule
+changed). The Python package stays `docmind`, and so do the Postgres database, Docker volumes,
+Qdrant collection names and demo account e-mails, so indexed data and existing setups keep working.

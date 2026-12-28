@@ -35,6 +35,7 @@ P_HEADING_PATH = "heading_path"
 P_TEXT = "text"
 P_TOKEN_COUNT = "token_count"
 P_CONTENT_HASH = "content_hash"
+P_SERIES = "series"
 
 PAYLOAD_INDEXES: dict[str, models.PayloadSchemaType] = {
     P_DEPARTMENT_ID: models.PayloadSchemaType.INTEGER,
@@ -67,6 +68,7 @@ def chunk_payload(chunk: Chunk) -> dict[str, Any]:
         P_TEXT: chunk.text,
         P_TOKEN_COUNT: chunk.token_count,
         P_CONTENT_HASH: chunk.content_hash,
+        P_SERIES: chunk.series,
     }
 
 
@@ -86,6 +88,7 @@ def chunk_from_payload(payload: dict[str, Any]) -> Chunk:
         text=payload[P_TEXT],
         token_count=payload[P_TOKEN_COUNT],
         content_hash=payload[P_CONTENT_HASH],
+        series=payload.get(P_SERIES),  # absent in points written before 2026-12-24
     )
 
 

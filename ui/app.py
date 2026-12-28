@@ -36,7 +36,7 @@ REFUSAL_TEXT = {
 }
 CONFIDENCE = {"high": "cao", "medium": "trung bình", "low": "thấp"}
 
-st.set_page_config(page_title="DocMind", page_icon="📄", layout="wide")
+st.set_page_config(page_title="Veriscroll", page_icon="📄", layout="wide")
 
 
 # --------------------------------------------------------------------------- state
@@ -71,8 +71,8 @@ def _logout() -> None:
 
 
 def _with_markers(text: str) -> str:
-    """Make [n] citation markers stand out."""
-    return re.sub(r"\[(\d+)\]", r"**[\1]**", text)
+    """Make [n] citation markers stand out; adjacent ones ("[1][5]") share one bold run."""
+    return re.sub(r"((?:\[\d+\])+)", r"**\1**", text)
 
 
 def _pages(start: int, end: int) -> str:
@@ -135,7 +135,7 @@ def render_history() -> None:
 
 
 def login_page() -> None:
-    st.title("📄 DocMind")
+    st.title("📄 Veriscroll")
     st.write("Hỏi đáp tài liệu nội bộ, có trích dẫn tới trang và phân quyền theo phòng ban.")
     with st.form("login"):
         email = st.text_input("Email", value=DEMO_ACCOUNTS[0])
@@ -162,12 +162,12 @@ def sidebar() -> None:
     s = _state()
     user = s.user or {}
     with st.sidebar:
-        st.subheader("DocMind")
+        st.subheader("Veriscroll")
         st.write(f"**{user.get('email', '')}**")
         depts = ", ".join(user.get("departments") or []) or "chỉ tài liệu công khai"
         st.caption(f"Phòng ban: {depts}" + (" · admin" if user.get("admin") else ""))
         c1, c2 = st.columns(2)
-        c1.button("Cuộc trò chuyện mới", on_click=_new_conversation, use_container_width=True)
+        c1.button("Hỏi mới", on_click=_new_conversation, use_container_width=True)
         c2.button("Đăng xuất", on_click=_logout, use_container_width=True)
         with st.expander("Tài liệu bạn được xem"):
             try:

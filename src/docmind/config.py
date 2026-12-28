@@ -120,6 +120,7 @@ class RetrievalConfig(_Strict):
     rrf_k: int = Field(default=60, gt=0)  # RRF constant
     top_k: int = Field(default=5, gt=0)  # chunks passed to the LLM
     prefer_latest: bool = False  # move older versions of a retrieved document back (U1)
+    drop_older: bool = False  # with prefer_latest: drop them from the LLM context instead
 
 
 class RerankerConfig(_Strict):

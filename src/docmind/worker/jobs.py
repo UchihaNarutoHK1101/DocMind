@@ -48,6 +48,7 @@ class IngestPayload(BaseModel):
     department_id: int | None
     visibility: str = "department"
     title: str | None = None  # optional; defaults to the parsed title
+    series: str | None = None  # versions of one document share it
     force: bool = False  # re-index even if unchanged (e.g. after an embedding model change)
 
 
@@ -211,6 +212,7 @@ class IngestionHandlers:
                 department_id=p.department_id,
                 visibility=visibility,
                 title=p.title,
+                series=p.series,
                 force=p.force,
             )
         )
@@ -240,6 +242,7 @@ class IngestionHandlers:
                     department_id=f.department_id,
                     visibility=f.file.visibility,
                     title=f.title,
+                    series=f.series,
                 ),
             )
         for doc_id in plan.removed:

@@ -5,7 +5,10 @@ versions carry their year in the title ("Chính sách nghỉ phép năm 2025") w
 has a newer year or none ("Quy trình hoàn ứng chi phí"). Both match a question about the rule
 equally well, so rerank scores alone pick the old one about as often as the new one.
 
-Documents whose titles are equal once years, parentheses and "năm" are removed form a family.
+Chunks with the same ``series`` (set at ingestion from the source's manifest) form a family;
+without a series, documents whose titles are equal once years, parentheses and "năm" are removed
+do. The series catches re-issues whose titles differ by more than the year ("Chính sách phúc lợi
+2025" vs "Chính sách phúc lợi nhân viên 2026").
 Within a family, chunks of the version the question is *not* about move behind the others
 (stable, scores unchanged, so the refusal guard sees the same best score):
 
@@ -23,7 +26,7 @@ from __future__ import annotations
 import re
 from collections.abc import Sequence
 
-from docmind.types import ScoredChunk
+from docmind.types import Chunk, ScoredChunk
 
 _YEAR = re.compile(r"\b(20\d{2})\b")
 _PARENS = re.compile(r"\([^)]*\)")
@@ -41,21 +44,38 @@ def family(title: str) -> str:
     return " ".join(t.split())
 
 
+def chunk_family(chunk: Chunk) -> str:
+    return f"series:{chunk.series}" if chunk.series else family(chunk.title)
+
+
 def title_year(title: str) -> int:
     years = [int(y) for y in _YEAR.findall(title)]
     return max(years) if years else CURRENT
 
 
 def prefer_current(query: str, chunks: Sequence[ScoredChunk]) -> list[ScoredChunk]:
+    keep, older = split_versions(query, chunks)
+    return keep + older
+
+
+def latest_only(query: str, chunks: Sequence[ScoredChunk]) -> list[ScoredChunk]:
+    """Like ``prefer_current`` but the other versions are dropped, so the LLM never sees them."""
+    return split_versions(query, chunks)[0]
+
+
+def split_versions(
+    query: str, chunks: Sequence[ScoredChunk]
+) -> tuple[list[ScoredChunk], list[ScoredChunk]]:
+    """(chunks to keep in order, chunks of versions the question is not about)."""
     asked = {int(y) for y in _YEAR.findall(query)}
     if len(asked) > 1 or _COMPARE.search(query.casefold()):
-        return list(chunks)
+        return list(chunks), []
     years_by_family: dict[str, set[int]] = {}
     for sc in chunks:
-        years_by_family.setdefault(family(sc.chunk.title), set()).add(title_year(sc.chunk.title))
+        years_by_family.setdefault(chunk_family(sc.chunk), set()).add(title_year(sc.chunk.title))
 
     def wanted(sc: ScoredChunk) -> bool:
-        years = years_by_family[family(sc.chunk.title)]
+        years = years_by_family[chunk_family(sc.chunk)]
         if len(years) == 1:
             return True
         year = title_year(sc.chunk.title)
@@ -67,5 +87,4 @@ def prefer_current(query: str, chunks: Sequence[ScoredChunk]) -> list[ScoredChun
             return year == target if target in years else True
         return year == max(years)
 
-    keep = [sc for sc in chunks if wanted(sc)]
-    return keep + [sc for sc in chunks if not wanted(sc)]
+    return [sc for sc in chunks if wanted(sc)], [sc for sc in chunks if not wanted(sc)]

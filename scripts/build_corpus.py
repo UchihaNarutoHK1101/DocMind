@@ -379,6 +379,7 @@ def build_document(spec: DocSpec, docs_dir: Path) -> dict[str, Any]:
         "doc_id": spec.slug,
         "path": rel.as_posix(),
         "title": spec.title,
+        "series": re.sub(r"-20\d{2}$", "", spec.slug),  # versions of one policy share it
         "department": spec.department,
         "visibility": spec.visibility,
         "format": spec.fmt,

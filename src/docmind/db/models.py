@@ -182,6 +182,7 @@ class Document(Base):
     source_id: Mapped[int] = mapped_column(ForeignKey("sources.id", ondelete="CASCADE"))
     external_id: Mapped[str] = mapped_column(String(512))  # path / Drive file id
     title: Mapped[str] = mapped_column(String(512))
+    series: Mapped[str | None] = mapped_column(String(255))  # shared by versions of one document
     mime: Mapped[str] = mapped_column(String(128))
     department_id: Mapped[int | None] = mapped_column(
         ForeignKey("departments.id", ondelete="RESTRICT")

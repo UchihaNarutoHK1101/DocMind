@@ -43,7 +43,7 @@ def _result(query: str) -> AnswerResult:
     )
     return AnswerResult(
         query=query,
-        answer="Bạn có 12 ngày phép năm [1].",
+        answer="Bạn có 12 ngày phép năm [1][1].",
         answerable=True,
         confidence="high",
         citations=[cite],
@@ -114,7 +114,7 @@ def api_url(monkeypatch: pytest.MonkeyPatch) -> Iterator[str]:
 def test_login_chat_citation_refusal(api_url: str) -> None:
     at = AppTest.from_file(str(Path("ui/app.py").resolve()), default_timeout=30)
     at.run()
-    assert at.title[0].value.startswith("📄 DocMind")
+    assert at.title[0].value.startswith("📄 Veriscroll")
     at.text_input[1].input("bad")
     at.button[0].click().run()
     assert "Sai email" in at.error[0].value
@@ -126,7 +126,7 @@ def test_login_chat_citation_refusal(api_url: str) -> None:
 
     at.chat_input[0].set_value("Bao nhiêu ngày phép?").run()
     md = " ".join(m.value for m in at.markdown)
-    assert "**[1]**" in md and "12 ngày phép năm" in md
+    assert "**[1][1]**" in md and "****" not in md and "12 ngày phép năm" in md
     assert any("Chính sách nghỉ phép năm 2026 · trang 1" in e.label for e in at.expander)
     assert any("độ tin cậy cao" in c.value for c in at.caption)
 
